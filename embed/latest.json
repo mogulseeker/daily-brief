@@ -1,213 +1,229 @@
 {
-  "date": "2026-11-28",
-  "dateLabel": "Saturday, November 28, 2026",
-  "generated": "2026-11-28T13:19:25Z",
+  "date": "2026-11-29",
+  "dateLabel": "Sunday, November 29, 2026",
+  "generated": "2026-11-29T13:15:09Z",
   "tldr": [
-    "AI INDUSTRY - OpenAI countersued Apple in San Jose federal court, naming three files it says Apple took and alleging Apple squeezed shared factories.",
-    "INTERNATIONAL AFFAIRS - Russia hit Ukrainian energy, fuel and rail targets across nine regions as Kyiv tabled Black Sea ceasefire terms and waited for an answer.",
-    "ECONOMICS - Black Friday online spending ran 12.8% ahead of last year, and Adobe raised its full-day estimate to $13 billion to $13.4 billion.",
-    "HEALTHCARE - CMS's plan to cut Medicare Advantage quality bonuses by $107 billion over a decade reaches the Federal Register today.",
-    "WILDCARD / AI INDUSTRY - Jensen Huang faces closed questioning by three House committees on Tuesday and a public Senate hearing on December 3.",
-    "WILDCARD / INTERNATIONAL AFFAIRS - Japan's coast guard ordered two Chinese ships away from a fishing boat near the Senkakus, the fifth such approach this year.",
-    "WILDCARD / ECONOMICS - Tokyo core inflation hit 2.9%, the fastest in 16 months, three weeks before the Bank of Japan's December decision.",
-    "WILDCARD / AI INDUSTRY - Canada took its AI compute fund to C$1 billion and will cover 80% of costs only for Canadian-owned, Canada-hosted compute.",
-    "TECH - Hackers breached the US Air Force's Cloud One platform, which hosts a munitions tracking system used at more than 200 locations.",
-    "TRUMP NEWS - Trump told deployed troops \"we have victory at hand\" in Iran, then said victory would come \"sort of whenever I want it to be.\""
+    "Nvidia halts AI server shipments to Malaysia, Singapore, Thailand and Indonesia under a new US licence rule.",
+    "US forces disable a 15th ship running the Iran blockade as Hormuz traffic falls about 40 percent.",
+    "Regulators close $5.9 billion United Fidelity Bank, the costliest US bank failure since 2024.",
+    "Medicare sets 2028 prices for 13 more drugs and reaches into doctors' offices for the first time.",
+    "Zelensky says Ukraine will accept a ceasefire along the current front line.",
+    "Loan filings place a restricted Nvidia Blackwell rack inside a Shanghai data centre.",
+    "Stocks post their best week since April 2025 while inflation accelerates to 3.8 percent.",
+    "Spain votes in a snap election that could put Vox in national government.",
+    "Hackers breached the Air Force's main cloud platform, Reuters reports.",
+    "Trump calls for an investigation into a GDP number that was revised upward."
   ],
   "items": [
     {
       "slot": 1,
       "category": "AI Industry",
-      "headline": "OpenAI countersues Apple over trade secrets and pressure on shared suppliers",
-      "body": "OpenAI filed counterclaims against Apple on Friday in federal court in San Jose, bringing federal trade-secret claims plus California claims for contract interference and unfair competition, and naming three files it says Apple obtained: \"structure.zip,\" \"CPK_GRR.zip\" and \"Color Data Template Resin (2).xlsx.\" It also alleges Apple pressured hardware suppliers the two companies share, in one case confining OpenAI's work to night shifts and in another inducing a manufacturer to cancel planned work. The filing answers Apple's own trade-secrets suit against OpenAI, its io Products hardware unit and former Apple employees Chang Liu and Tang Tan, which is set for trial on July 19, 2027; Apple told CBS News the countersuit is an attempt to distract from the substance of its case, and OpenAI denies taking Apple's secrets.",
-      "plain": "OpenAI is building a physical device, not just chatbots, and hardware needs factories - and the handful of factories that can do this precision work already build Apple's products. Apple sued first, saying OpenAI hired away its people and took its designs. OpenAI's answer flips it: Apple took OpenAI's files and leaned on those shared factories to slow OpenAI down, including by pushing its work to night shifts. A trade secret is just confidential know-how a company guards instead of patenting. Nothing has been proven; each side denies the other's claims.",
-      "why": "The fight is over the contract manufacturers any new AI device has to pass through, which makes supplier access rather than model quality the chokepoint for OpenAI's hardware plans.",
+      "headline": "Nvidia stops AI server shipments to four Southeast Asian countries",
+      "body": "Nvidia has told the partners that package its chips into servers, including Dell and Super Micro Computer, to stop shipping them to Malaysia, Singapore, Thailand and Indonesia, the Financial Times reported on November 26; the Wall Street Journal reported the same pause. It follows a US rule that took effect on November 19 requiring export licences for advanced chips sent to those four countries and Brazil, which the Commerce Department described as carrying an unacceptable risk of diversion. Neither Nvidia nor its partners have said whether the halt is temporary.",
+      "plain": "Nvidia makes the chips that almost all advanced AI is trained on, and US law controls which countries they can be sold to. Chinese companies had found a legal-looking way around that: instead of buying chips, rent time on them inside data centres in nearby countries, over the internet. A new US rule now requires a government licence to send top-end chips to four of those countries, so Nvidia has simply stopped the shipments while it works out what it is allowed to do. The catch is that the pause hits every buyer in those countries, not only the ones the rule is aimed at.",
+      "why": "Remote access to data centres in countries like these supplies about 24 percent of China's AI computing power, by a think-tank estimate cited by the Wall Street Journal, so closing that door also strands legitimate customers across four of Asia's fastest-growing markets.",
       "sources": [
         {
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/openai-countersues-apple-trade-secrets-lawsuit/"
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
         },
         {
-          "outlet": "Reuters",
-          "url": "https://finance.yahoo.com/technology/ai/articles/openai-countersues-apple-over-trade-193855054.html"
+          "outlet": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/27/2003868455"
         },
         {
-          "outlet": "CNN",
-          "url": "https://www.cnn.com/2026/11/27/tech/openai-apple-countersuit"
+          "outlet": "The National",
+          "url": "https://www.thenationalnews.com/future/technology/2026/11/26/nvidia-halts-chip-shipments-to-south-east-asia-amid-us-crackdown/"
         }
       ]
     },
     {
       "slot": 2,
       "category": "International Affairs",
-      "headline": "Russia hits Ukraine's energy and rail network as Kyiv tables Black Sea ceasefire terms",
-      "body": "Russian strikes hit civilian energy, fuel and transport infrastructure across nine Ukrainian regions on Friday, Prime Minister Sergey Koretsky said, and Russia's Defence Ministry claimed on Saturday to have struck such targets in 156 areas, a claim not independently verified. Russia has carried out more than 1,000 strikes on Ukraine's energy system since September, and Ukraine has halted all electricity exports. Foreign Minister Andrii Sybiha said Kyiv has submitted Black Sea ceasefire proposals and is awaiting Russia's response, while Moscow has accepted European participation in a possible four-party round - Ukraine, the United States, Europe and Russia - in early December, with no date or venue set.",
-      "plain": "Russia is less focused on taking ground right now than on switching off Ukraine's lights and heat going into winter. Power plants and the substations that move electricity are easy to hit and slow to rebuild, and Ukraine has stopped selling power abroad because it needs all of it at home. Meanwhile Ukraine has put a narrower offer on the table: stop shooting in the Black Sea, where grain ships sail, rather than everywhere at once. Russia has not replied. The 156 figure comes from Russia's own military, so treat it as a claim, not a count.",
-      "why": "A Black Sea-only truce is the kind of partial deal both sides can sign without conceding territory, which makes it the likeliest first agreement to come out of the December talks.",
+      "headline": "US disables a 15th ship running the Iran blockade as Hormuz traffic drops about 40 percent",
+      "body": "US Central Command said it disabled the merchant vessel Pacific Archer in the Gulf of Oman on November 27, at least the 15th ship it has acknowledged disabling since the blockade of Iranian ports began in April and the sixth since the blockade resumed on July 14. Al Jazeera counted 125 vessels entering or leaving the Gulf in the week to November 23, against 226 three weeks earlier. Iran's Revolutionary Guard navy said two tankers struck mines and caught fire, a claim not independently verified; Brent crude traded at $88.35 a barrel.",
+      "plain": "The Strait of Hormuz is a narrow channel at the mouth of the Persian Gulf that a large share of the world's seaborne oil has to pass through. Since April the US Navy has been stopping ships from reaching Iranian ports, and Iran has answered by making the whole strait dangerous for everyone, using mines and drones against tankers. The result is that traffic through the strait is down about 40 percent without either side firing at the other's territory. Oil is still cheaper than it was in the spring because supply from elsewhere has recovered, which is why a shooting conflict in the world's most important oil chokepoint is not showing up at the pump.",
+      "why": "Both sides have moved the fight from strikes on land to attrition at sea, where the costs land on insurers, shipowners and oil importers rather than on either government.",
       "sources": [
         {
-          "outlet": "Euronews",
-          "url": "https://www.euronews.com/2026/11/27/russian-drone-strikes-hit-ukraines-energy-rail-and-civilian-infrastructure-causing-deaths"
+          "outlet": "Military.com",
+          "url": "https://www.military.com/us-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian-ports"
         },
         {
-          "outlet": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-58-across-ukraine-over-past-day-strike-kyiv-with-ballistic-missiles/"
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/24/hormuz-oil-traffic-is-down-40-percent-are-irans-tanker-attacks-working"
         }
       ]
     },
     {
       "slot": 3,
       "category": "Economics",
-      "headline": "Black Friday online spending runs 12.8% ahead of last year",
-      "body": "US shoppers spent $9.7 billion online by 6:30 p.m. ET on Black Friday, up 12.8% year on year, and Adobe Analytics raised its full-day estimate to between $13 billion and $13.4 billion, against $11.8 billion last year and its own September forecast of $12.9 billion. Salesforce, which tracks a different set of sites, counted $5.9 billion in US sales in the first half of the day and $30.7 billion globally, and projects $18.7 billion in the US for the day, up 4%. Adobe also reported a record $7.1 billion on Thanksgiving Day, up 10.4%, with mobile devices accounting for 63.2% of that spending, and forecasts $15.1 billion for Cyber Monday on November 30.",
-      "plain": "These are not store receipts. Adobe watches checkout pages on retail websites and adds up dollars; Salesforce watches a different set of sites, which is why the two numbers differ so much. The part worth noticing is that spending is up about 13% while inflation runs near 3.8%, so people are genuinely buying more rather than just paying more. That matters because this is the first big holiday weekend with new tariffs raising the price of imported goods, and the early read says shoppers absorbed it. Final figures land later.",
-      "why": "Consumer spending this strong removes the last argument against a Fed rate increase on December 9, which traders already price at better than 94%.",
+      "headline": "Regulators close $5.9 billion United Fidelity Bank in the costliest US failure since 2024",
+      "body": "The Office of the Comptroller of the Currency closed United Fidelity Bank of Evansville, Indiana, on Friday, saying it was in an unsafe or unsound condition, and named the FDIC receiver. First-Citizens Bank and Trust agreed to assume substantially all of its $5.4 billion in deposits and buy substantially all of its $5.9 billion in assets, taking on $3.1 billion of loans with a $2.6 billion discount. The FDIC put the cost to its Deposit Insurance Fund at about $1.83 billion, roughly 31 percent of the bank's assets, making this the largest US bank failure since April 2024 and the seventh of 2026.",
+      "plain": "When a bank's loans turn out to be worth less than it claimed, it can no longer cover what depositors are owed, and regulators shut it down over a weekend so savers never notice a gap. Here the FDIC, the government fund that insures deposits, is eating a $1.83 billion loss, which is about 31 cents of every dollar the bank said it had in assets. That is the number worth staring at: it means the loan book was wildly overvalued, not slightly. Reporting ties the trouble to loans on apartment buildings, a category many mid-sized US banks hold a lot of.",
+      "why": "A loss rate near a third of assets says the carrying value of the loan book was fiction, which is a question for every mid-sized multifamily lender rather than for one bank in Indiana.",
       "sources": [
         {
-          "outlet": "Reuters",
-          "url": "https://money.usnews.com/investing/news/articles/2026-11-27/us-black-friday-online-sales-to-cross-13-billion-adobe-says"
+          "outlet": "FDIC",
+          "url": "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes"
         },
         {
-          "outlet": "Adobe Analytics",
-          "url": "https://www.thestar.com.my/tech/tech-news/2026/11/28/us-black-friday-online-sales-to-cross-13-billion-adobe-says"
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html"
+        },
+        {
+          "outlet": "ABC7 Chicago",
+          "url": "https://abc7chicago.com/post/united-fidelity-bank-failure-news-fdic-says-first-citizens-agrees-assume-deposits-assets-feds-shut-6b-indiana-lender/20096669/"
         }
       ]
     },
     {
       "slot": 4,
       "category": "Healthcare",
-      "headline": "CMS plan to cut $107 billion from Medicare Advantage bonuses reaches the Federal Register",
-      "body": "The Centers for Medicare and Medicaid Services' proposed rule for contract year 2028 Medicare Advantage and Part D plans, released November 20, is scheduled to publish in the Federal Register today, opening the comment period. It would cut the Star Ratings system to 15 measures weighted toward clinical outcomes and patient experience, eliminate the \"Reward Factor\" that lifts plans sitting just below a bonus threshold, and change how bonuses are calculated - reducing payments to insurers by about $107 billion over ten years, by CMS's own estimate. CMS simulations show roughly 20% of contracts losing quality bonus payments outright and about 58% of Medicare Advantage plans with drug coverage scoring lower; UnitedHealth and Humana shares fell 19% and 16% in the week after the proposals, which also include a separate anti-fraud rule CMS projects will save $90 billion over a decade.",
-      "plain": "More than half of people on Medicare now get it through a private insurer rather than from the government directly - that is Medicare Advantage. The government grades those plans one to five stars and pays a bonus to the high scorers, so stars are worth money, not just reputation. CMS wants to judge plans on fewer things, mostly whether patients actually got better, and to delete a rule that rounds borderline plans up. By CMS's own math, most plans that include drug coverage would score worse. This is a proposal: insurers get to comment, and will almost certainly sue.",
-      "why": "Quality bonuses are where the margin in Medicare Advantage lives, so a cut this size shows up first as thinner extra benefits and fewer plan choices for seniors in 2028.",
+      "headline": "Medicare sets 2028 prices for 13 more drugs and reaches into doctors' offices for the first time",
+      "body": "CMS announced negotiated Medicare prices for 13 more drugs on November 23, bringing the programme total to 37 and covering Part B drugs, those infused or injected in clinics and hospitals, for the first time. Cuts average about 45 percent, ranging from 34 percent on Takeda's Entyvio to 84 percent on Eli Lilly's Trulicity, for an estimated $9.2 billion in savings once the prices take effect on January 1, 2028. On November 28 the Philadelphia Inquirer reported that independent practices that infuse those drugs expect their own revenue to fall with the prices, because Medicare pays them an add-on set as a percentage of each drug's cost.",
+      "plain": "Medicare is the US government health plan for people over 65, and a 2022 law lets it negotiate prices on the drugs it spends the most on instead of paying whatever is asked. Until now that only covered pills you pick up at a pharmacy. This round adds drugs a nurse infuses into your arm at a clinic, and that is where the awkward part is. Medicare pays the clinic a fee set as a percentage of the drug's price, so cutting the price by half also cuts the clinic's payment by half, for the same hour of work. Doctors who support lower prices are warning they could be the collateral damage.",
+      "why": "Cheaper drugs shrink the fee that keeps independent infusion practices solvent, pushing that care toward hospital systems that bill more for the same treatment.",
       "sources": [
         {
-          "outlet": "CMS",
-          "url": "https://www.hhs.gov/press-room/cms-proposes-medicare-advantage-reforms-competition-quality-beneficiary-choice.html"
+          "outlet": "American Hospital Association",
+          "url": "https://www.aha.org/news/headline/2026-11-24-cms-announces-lower-drug-prices-select-drugs-begin-2028"
         },
         {
-          "outlet": "Fierce Healthcare",
-          "url": "https://www.fiercehealthcare.com/regulatory/unpacking-implications-cms-latest-proposed-medicare-advantage-changes"
-        },
-        {
-          "outlet": "Healthcare Dive",
-          "url": "https://www.healthcaredive.com/news/cms-proposes-100b-cut-to-medicare-advantage-star-ratings-pay/875441/"
+          "outlet": "Philadelphia Inquirer",
+          "url": "https://inquirer.com/health/medicare-drug-price-negotiations-physician-impact-20261128.html"
         }
       ]
     },
     {
       "slot": 5,
-      "category": "Wildcard - AI Industry",
-      "headline": "Huang faces House questioning Tuesday over chip exports to China",
-      "body": "Jensen Huang is scheduled to sit for a closed, transcribed interview on Tuesday with the House Foreign Affairs and Intelligence committees and the Select Committee on the Chinese Communist Party, which first requested his appearance in a November 12 letter warning that refusal would bring a subpoena; Nvidia general counsel Tim Teter is scheduled the next day, and Huang is the only listed witness at a public Senate Banking Committee hearing on export controls on December 3. The schedule survived his reinstatement as Nvidia chief executive on November 23, which the board said followed \"input from senior levels of the United States government\" and which Trump said he influenced \"directly and indirectly.\" A House Intelligence spokesperson said the reinstatement \"changes nothing\"; Republican senators Kevin Cramer, John Curtis, Pete Ricketts and Tom Cotton criticized it, and Representative Raja Krishnamoorthi cited Nvidia's $25 million donation to the White House ballroom project.",
-      "plain": "Nvidia makes the chips that AI runs on, and US law restricts selling the best ones to China. Huang was out as chief executive, then back three weeks later after the White House weighed in with the company's board, which is unusual: presidents do not normally help pick who runs a public company. Congress separately wants to know whether Nvidia chips have been reaching China anyway, routed through other countries or rented out as computing time. A \"transcribed interview\" is private questioning with a written record lawmakers can quote later. Republicans, not only Democrats, are the ones objecting.",
-      "why": "Putting Nvidia's China exposure into a congressional transcript rather than a press story is what turns export-control complaints into subpoenas and legislation.",
+      "category": "Wildcard - International Affairs",
+      "headline": "Zelensky says Ukraine will accept a ceasefire along the current front line",
+      "body": "In an Al Jazeera interview reported on November 28 and 29, President Volodymyr Zelensky said Ukraine is ready to stop fighting along the existing line of contact and \"go to diplomacy\", calling it a \"very big compromise\" that would not renounce Ukraine's claim to occupied territory. He said Vladimir Putin has given no indication he will withdraw forces, and asked Washington for further sanctions on Moscow and a new military aid package. US-mediated talks in Abu Dhabi on November 10 and 11, the first direct Russian-Ukrainian meetings in about nine months, ended without agreement.",
+      "plain": "A ceasefire \"along the line of contact\" means both armies stop where they currently stand, without anyone signing away who legally owns the ground. Ukraine has resisted that for most of the war because it freezes Russian troops inside Ukrainian territory. Zelensky is now saying he would accept it, which is a real shift, but he is pairing it with a request for more sanctions and weapons rather than offering anything else. Note what has not changed: Russia has not agreed, and has previously rejected even narrower ceasefires covering energy sites and Black Sea shipping.",
+      "why": "Kyiv has now put a freeze on the public record, which moves the burden of refusing a ceasefire onto Moscow ahead of the next round of US-brokered talks.",
       "sources": [
         {
-          "outlet": "NBC News",
-          "url": "https://www.nbcnews.com/politics/congress/congress-criticism-jensen-huang-nvidia-reinstated-ceo-trump-rcna610926"
+          "outlet": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/eurasia/zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line/4141880"
         },
         {
-          "outlet": "Reuters",
-          "url": "https://www.yahoo.com/news/politics/articles/former-nvidia-ceo-appear-us-152549463.html"
+          "outlet": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/91521"
         }
       ]
     },
     {
       "slot": 6,
-      "category": "Wildcard - International Affairs",
-      "headline": "Japan orders Chinese ships away from a fishing boat near disputed islands",
-      "body": "Japan's coast guard said two Chinese government vessels approached a Japanese fishing boat in waters near the Senkaku islands, which China calls the Diaoyu, and that it repeatedly warned them to leave - the fifth time this year a Chinese vessel has approached a Japanese fishing boat there, by the coast guard's count. Chinese Foreign Ministry spokesman Guo Jiakun said Beijing had lodged \"serious representations\" with Tokyo. Relations have been at their lowest in years since Prime Minister Sanae Takaichi told the Diet in November 2025 that a Taiwan contingency could be a \"survival-threatening situation\" for Japan, after which China curbed tourism to Japan and banned Japanese seafood imports.",
-      "plain": "The Senkakus are five uninhabited islands that Japan administers and China claims. Neither country wants a war over rocks, so the dispute is fought with ships: coast guard vessels shadow fishing boats, each side radios the other to leave, and both file protests. This is the fifth such approach this year, and the pattern is the message. The deeper quarrel is Taiwan - Japan's prime minister said last year that an attack on Taiwan could threaten Japan's survival, which in Japanese law is the phrase that permits fighting alongside an ally. Beijing has punished Japan economically ever since.",
-      "why": "Each repetition raises the odds of a collision between armed government ships, which is how a quarrel over uninhabited rocks becomes a test of the US-Japan security treaty.",
+      "category": "Wildcard - AI Industry",
+      "headline": "Loan filings place a restricted Nvidia Blackwell rack inside a Shanghai data centre",
+      "body": "Bloomberg reported on November 27 that Chinese loan-collateral filings describe a 1.5-tonne Nvidia GB300 NVL72 rack, which holds 72 Blackwell Ultra chips, pledged by Shanghai Shuoyao to secure a $14 million loan, and said it traced the rack's serial number through a public warranty database to the Taiwanese server assembler Gigabyte Technology. Blackwell chips have always required a US export licence to be shipped to China. The site is linked to Megaspeed, a cloud provider the US blacklisted last week, and to its former chief executive Alice Huang; Megaspeed denies wrongdoing. Bloomberg alone has the filings.",
+      "plain": "A GB300 rack is a refrigerator-sized machine holding 72 of Nvidia's best chips, and sending one to China without a US licence is illegal. Nvidia's chief executive has argued these are too big to smuggle. The evidence here is indirect but hard to wave away: Chinese companies posted the machines as collateral for bank loans, which means they had to describe them in public filings, and the serial number traces back to the Taiwanese factory that built it. One news organisation has the documents and nobody has confirmed how the hardware got there, so this is a strong lead rather than a proven case.",
+      "why": "Serial numbers in public filings are the kind of evidence export-control hearings act on, and Nvidia's chief executive is due before three House committees on December 1.",
       "sources": [
         {
-          "outlet": "Taipei Times",
-          "url": "https://taipeitimes.com/News/front/archives/2026/11/27/2003868473"
+          "outlet": "Bloomberg via StockAnalysis",
+          "url": "https://stockanalysis.com/news/nvidia-blackwell-chips-shanghai-site-alice-huang/"
         },
         {
-          "outlet": "AFP",
-          "url": "https://manilatimes.net/2026/11/27/world/asia-oceania/japan-warns-china-ships-to-leave-waters-near-disputed-islands/2478686"
+          "outlet": "International Business Times UK",
+          "url": "https://www.ibtimes.co.uk/nvidia-blackwell-servers-shanghai-megaspeed-links-1835285"
+        },
+        {
+          "outlet": "Daily Caller",
+          "url": "https://dailycaller.com/2026/11/27/nvidia-chips-us-exports-megaspeed-alice-huang-shanghai-data-center/"
         }
       ]
     },
     {
       "slot": 7,
       "category": "Wildcard - Economics",
-      "headline": "Tokyo core inflation hits 2.9%, the fastest in 16 months",
-      "body": "Core consumer prices in Tokyo, which exclude fresh food, rose 2.9% in November from a year earlier, Japan's Statistics Bureau reported Friday - up from 2.6% in October and the fastest pace in 16 months, but below the 3.0% economists expected. Headline inflation held at 2.8%, while the measure excluding both fresh food and energy slowed to 2.5%, its weakest in three months. Part of the core increase reflects the expiry of government utility subsidies, which lowered the year-earlier base rather than raising current prices; the Bank of Japan's policy board meets December 17 and 18.",
-      "plain": "Tokyo's price data arrives about three weeks before the national figures, so economists treat it as an early look. Core inflation leaves out fresh food because vegetable prices swing with the weather and drown out the trend. The 2.9% looks alarming until you see why: the government was subsidising electricity and gas bills a year ago, so last year's prices were artificially low, which makes this year's look high by comparison. The measure that ignores energy altogether actually slowed. So the number argues for a rate rise, but less strongly than the headline suggests.",
-      "why": "Japan still has the world's cheapest money, and every Bank of Japan increase pulls Japanese savings home out of foreign bond markets, raising borrowing costs elsewhere.",
+      "headline": "Stocks post their best week since April 2025 while inflation accelerates to 3.8 percent",
+      "body": "The S&P 500 rose 5.6 percent on the week to 7,297.49 in Friday's shortened session, its best week since April 2025, while the Nasdaq Composite gained about 6.7 percent and the Dow about 5.5 percent, its largest weekly advance since October 2022. All three indexes are still down for November. The rebound began on Monday, when Nvidia rose about 31 percent after its board reinstated Jensen Huang as chief executive. October PCE inflation, released on November 25, came in at 3.8 percent with the core measure at 3.3 percent, and futures put the odds of a rate increase at the Federal Reserve's December 8 and 9 meeting at about 97 percent.",
+      "plain": "The PCE price index is the inflation measure the Federal Reserve actually targets, and 3.8 percent is close to double the 2 percent it aims for. So the Fed is expected to raise interest rates next month, which normally hurts share prices, because higher rates make safe bonds more attractive and make companies' future profits worth less today. Shares went up anyway, hard, mostly because one chipmaker's chief executive got his job back and AI stocks had been beaten down. Note the gap: the week was great, the month was still negative.",
+      "why": "Equities are now rallying into a tightening cycle, a trade that only works if AI-driven earnings grow faster than rising rates discount them.",
       "sources": [
         {
-          "outlet": "Statistics Bureau of Japan",
-          "url": "https://www.fxstreet.com/news/breaking-japans-tokyo-cpi-inflation-climbs-28-in-november-202611262331"
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html"
         },
         {
-          "outlet": "FX.co",
-          "url": "https://www.fx.co/en/forex-news/3306156"
+          "outlet": "Morningstar",
+          "url": "https://www.morningstar.com/economy/october-pce-report-pce-inflation-index-up-38-line-with-expectations"
+        },
+        {
+          "outlet": "Quartz",
+          "url": "https://qz.com/stocks-rise-black-friday-shortened-volatile-week-112726"
         }
       ]
     },
     {
       "slot": 8,
-      "category": "Wildcard - AI Industry",
-      "headline": "Canada takes its AI compute fund to C$1 billion and ties the biggest subsidies to Canadian ownership",
-      "body": "Canada added C$700 million to its AI Compute Access Fund, bringing the total to C$1 billion, on top of the original C$300 million committed under its Sovereign AI Compute Strategy. The fund will now cover up to 80% of eligible compute costs bought from a \"sovereign\" provider - one incorporated in Canada with ultimate Canadian ownership and decision-making that runs its infrastructure and processes data in Canada - and up to 50% from other Canadian-based providers, with compute hosted outside Canada ineligible. It targets projects with compute costs of roughly C$100,000 to C$5 million, mainly small and medium-sized firms, runs through March 2030, and opens with a call for health and life sciences; Budget 2026 separately committed to bringing 500 megawatts of sovereign AI compute online.",
-      "plain": "Training an AI model means renting time on racks of expensive chips, and almost all of those racks belong to American companies. Canada is offering to pay most of the bill, but only if a Canadian company rents Canadian-owned machines sitting on Canadian soil. Rent from a US cloud and you get nothing. The reasoning is partly jobs and partly law: data on servers in another country can be reached by that country's government. The catch is that Canada does not yet have much of this capacity, which is why the same budget promises to build 500 megawatts of it.",
-      "why": "Tying subsidies to ownership and location rather than price is the mechanism by which \"sovereign AI\" stops being rhetoric and starts splitting the cloud market along national lines.",
+      "category": "Wildcard - International Affairs",
+      "headline": "Spain votes in a snap election that could put Vox in national government",
+      "body": "Polls opened across Spain on Sunday, with about 38.6 million people eligible to vote, after Prime Minister Pedro Sanchez called an early election when parliament rejected his decrees on rents and evictions on October 2. The last polling average Spanish law allowed to be published, on November 24, put the conservative People's Party at 31.4 percent, Sanchez's Socialists at 29.1 percent and the hard-right Vox at 17.9 percent, projecting 190 combined seats for the People's Party and Vox against the 176 needed for a majority. The state-run Centre for Sociological Research was the outlier, putting the Socialists first.",
+      "plain": "Spain's parliament has 350 seats and you need 176 to govern, which almost always means two parties agreeing to work together. The polls that could still legally be published pointed to the mainstream conservatives plus Vox, a hard-right party, clearing that line together. If it happens, it would be the first time the hard right sits in a Spanish national government since the country stopped being a dictatorship in the 1970s, which is why this vote is being watched well beyond Spain. One government-run pollster disagrees with everyone else, and polling bans mean the last week of the campaign is invisible.",
+      "why": "A People's Party and Vox government would hand the European Union another member sceptical of its climate and migration rules, and move Madrid closer to Washington on NATO spending.",
       "sources": [
         {
-          "outlet": "Innovation, Science and Economic Development Canada",
-          "url": "https://www.bctechnology.com/news/2026/11/27/Government-of-Canada-Announces-700-Million-Expansion-of-AI-Compute-Access-Fund-to-Boost-AI-Innovation-From-Canadian-SMEs.cfm?id=51191"
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
         },
         {
-          "outlet": "Digital Watch",
-          "url": "https://dig.watch/updates/canada-ai-compute-access-fund-expansion"
+          "outlet": "International Business Times",
+          "url": "https://www.ibtimes.com/spain-snap-election-housing-crisis-sanchez-future-3810278"
         }
       ]
     },
     {
       "slot": 9,
       "category": "Tech",
-      "headline": "Hackers breached the Air Force's main cloud platform",
-      "body": "Hackers broke into Cloud One, the US Air Force's flagship cloud computing platform, Reuters reported Friday, citing three people familiar with the matter; one said the attackers exploited a software flaw to reach the platform's control plane, the administrative layer used to manage cloud resources. The intrusion was discovered within the past month during system upgrades. Cloud One hosts the Cloud-Based Command and Control system, which collates North American air defense radar feeds, and the Theater Integrated Combat Munitions System, which tracks bombs and missiles at more than 200 Air Force locations; updates to applications running on it were blocked, leaving personnel unable to apply fixes. An Air Force spokesperson would neither confirm nor deny the breach, operator Leidos referred questions to the Air Force, and Reuters could not establish who the hackers are, how far they got, or whether data was taken.",
-      "plain": "Cloud One is where the Air Force runs its software instead of owning the servers itself. The control plane is the master switchboard - not the files, but the panel that decides who may see and change them, which is why reaching it is worse than reaching any single application. Two things living there matter most: one feeds radar pictures of North American airspace, the other is the inventory list for bombs and missiles at over 200 bases. Nobody has said what was taken, and the Air Force will not confirm the break-in. The known damage so far is that patching stopped.",
-      "why": "Knowing where munitions are stored is an intelligence prize on its own, whether or not anything was destroyed or altered.",
+      "headline": "Hackers breached the Air Force's main cloud platform, Reuters reports",
+      "body": "Reuters reported on November 27, citing three unnamed sources, that intruders exploited a software vulnerability to reach the control plane of Cloud One, the US Air Force's flagship cloud computing platform, which hosts personnel, pay and logistics systems along with Cloud-Based Command and Control, used for North American air defence. Reuters could not establish who the hackers are, how far the intrusion went, whether data was taken, or which vulnerability was used. Updates to programmes already on the platform are blocked and migrations are paused, and Cyber Command has been brought in. The Air Force said it does not comment on the security posture of specific systems.",
+      "plain": "A cloud platform's control plane is the layer that creates, configures and deletes everything running on it, so reaching it is closer to holding the keys to the building than to breaking into one room. Nobody outside the investigation knows what the intruders actually touched. The concrete damage reported so far is procedural rather than dramatic: with updates frozen, the Air Force cannot patch the software it runs on that platform, which leaves known holes open while the clean-up proceeds. This rests on three anonymous sources at one news organisation, and the Air Force will neither confirm nor deny it, so treat the scope as unknown.",
+      "why": "The frozen update pipeline is the measurable harm, because an air force that cannot patch its own systems stays exposed to flaws it already knows about.",
       "sources": [
         {
-          "outlet": "Reuters",
-          "url": "https://www.militarytimes.com/news/your-military/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/"
+          "outlet": "Reuters via The Spokesman-Review",
+          "url": "https://www.spokesman.com/stories/2026/nov/27/hackers-breach-us-air-force-flagship-cloud-one-com/"
         },
         {
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/u-s-air-force-cloud-platform-breached-by-hackers/"
+          "outlet": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/"
         },
         {
-          "outlet": "The Hill",
-          "url": "https://thehill.com/policy/defense/6245197-air-force-cloud-one-hack/"
+          "outlet": "Forbes",
+          "url": "https://www.forbes.com/sites/saradorn/2026/11/27/air-forces-cloud-one-platform-hacked-report-says/"
         }
       ]
     },
     {
       "slot": 10,
       "category": "Trump News",
-      "headline": "Trump told deployed troops victory in Iran will come \"whenever I want it to be\"",
-      "body": "On a Thanksgiving call to deployed troops from Mar-a-Lago on November 26, Trump told a service member, \"You're going to continue that deployment, and we have victory at hand,\" and when asked when that victory would arrive said it would come \"sort of whenever I want it to be.\" The war with Iran is in its ninth month; Pentagon deputy comptroller Arthur Miller told the Senate Armed Services Committee that its cost had reached $48.3 billion as of November 13, up from about $47 billion in October, a figure that excludes repairs to US bases damaged in the fighting, which lawmakers have requested and not received. Trump told the New York Post this week that operations are funded through late January and acknowledged that the incoming Democratic-controlled Congress could constrain him; he gave the troops no timetable for coming home.",
-      "plain": "American troops have been fighting Iran for nine months. On a holiday call home, one of them effectively asked the president when it ends, and the answer was that he will decide - and that victory is already \"at hand.\" Two numbers sit against that. The Pentagon's own accountant told the Senate the war has cost $48.3 billion so far, and that total leaves out repairing the American bases Iran hit, which Congress has asked for and not been given. Trump also said the money runs out in late January, the same month a Congress controlled by the other party arrives.",
-      "why": "Funding expires in late January and the Congress that must renew it changes hands that month, so \"whenever I want it to be\" describes a decision he may no longer control.",
+      "headline": "Trump calls for an investigation into a GDP figure that was revised upward",
+      "body": "The Bureau of Economic Analysis raised its estimate of third-quarter real GDP growth to a 4.3 percent annual rate on November 25, from the 3.4 percent advance estimate of October 29, attributing the revision to fuller data on investment, consumer spending, software prices and retail sales. In Thanksgiving Truth Social posts the next day, Trump called the earlier figure \"FAKE\", described the revision as \"a massive, and purposeful, error\" and \"A RECORD SETTING ERROR\" corrected \"three weeks late\", demanded \"an immediate investigation of this situation\", and asked why the higher number had not been released before the November 3 midterms. The October 29 release, still posted on bea.gov, had listed November 25 as the scheduled date of the second estimate. At 1:37 p.m. he reposted a message from Commerce Secretary Howard Lutnick, whose department houses the BEA, celebrating the revision and crediting exports; the BEA report shows exports decreased.",
+      "plain": "GDP is the total value of everything a country produces, and the US government publishes an early estimate first and a more complete one about a month later, on dates announced in advance. The second estimate came out on schedule and said the economy grew faster than first thought, which is good news for a sitting president. Trump's response was to call the first number fake, say the correction was deliberate, and ask for an investigation into his own Commerce Department, while separately resharing his commerce secretary's celebration of that same corrected number. The export detail is the tell: the message he amplified credits exports for the growth, and the report says exports fell.",
+      "why": "The demand targets the agency whose figures the Federal Reserve and the bond market price off, two weeks before a Fed meeting at which a rate increase is near-universally expected.",
       "sources": [
         {
-          "outlet": "The Hill",
-          "url": "https://thehill.com/homenews/administration/6245034-trump-says-iran-war-ends-whenever/"
+          "outlet": "Axios",
+          "url": "https://www.axios.com/2026/11/26/trump-gdp-investigation-economy-statistics"
         },
         {
-          "outlet": "International Business Times UK",
-          "url": "https://www.ibtimes.co.uk/trump-troops-iran-war-deployment-victory-1835269"
+          "outlet": "The Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/11/27/trumps-thanksgiving-message-attacks-adversaries-migrants-economic-data/"
         },
         {
-          "outlet": "Daily Sabah",
-          "url": "https://www.dailysabah.com/world/americas/us-iran-war-costs-reach-483b-excluding-damaged-base-repairs"
+          "outlet": "Newsweek",
+          "url": "https://www.newsweek.com/trump-calls-gdp-fake-his-white-house-called-it-a-surge-in-october-12772108"
+        },
+        {
+          "outlet": "Quartz",
+          "url": "https://qz.com/trump-gdp-revision-investigation-record-error-112726"
         }
       ]
     }
