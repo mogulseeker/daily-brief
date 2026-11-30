@@ -1,229 +1,237 @@
 {
-  "date": "2026-11-29",
-  "dateLabel": "Sunday, November 29, 2026",
-  "generated": "2026-11-29T13:15:09Z",
+  "date": "2026-11-30",
+  "dateLabel": "Monday, November 30, 2026",
+  "generated": "2026-11-30T13:04:58Z",
   "tldr": [
-    "Nvidia halts AI server shipments to Malaysia, Singapore, Thailand and Indonesia under a new US licence rule.",
-    "US forces disable a 15th ship running the Iran blockade as Hormuz traffic falls about 40 percent.",
-    "Regulators close $5.9 billion United Fidelity Bank, the costliest US bank failure since 2024.",
-    "Medicare sets 2028 prices for 13 more drugs and reaches into doctors' offices for the first time.",
-    "Zelensky says Ukraine will accept a ceasefire along the current front line.",
-    "Loan filings place a restricted Nvidia Blackwell rack inside a Shanghai data centre.",
-    "Stocks post their best week since April 2025 while inflation accelerates to 3.8 percent.",
-    "Spain votes in a snap election that could put Vox in national government.",
-    "Hackers breached the Air Force's main cloud platform, Reuters reports.",
-    "Trump calls for an investigation into a GDP number that was revised upward."
+    "A CBS News investigation found Nvidia's most advanced AI chips were sold to two California companies owned by Chinese parents; the White House says controls will tighten.",
+    "Spain's conservative Popular Party and the far-right Vox together won a parliamentary majority, ending Pedro Sanchez's eight years in power.",
+    "Iran's rial hit a record low near 3 million to the dollar as a 137-day US naval blockade and inflation near 90 percent squeeze the economy.",
+    "CMS proposed rewriting Medicare Advantage star ratings in a way its own estimates put at roughly $107 billion less in insurer payments over a decade.",
+    "Zelensky offered to stop fighting along the current front line to open talks, while refusing to recognize Russian annexation; the Kremlin has not accepted.",
+    "Amazon will start selling its Trainium AI chips for use in other companies' data centers, with first deliveries in late 2027.",
+    "Core PCE inflation rose to 3.3 percent and all 100 economists in a Reuters poll now expect a Fed rate increase on December 9.",
+    "The US recorded 6,039 measles cases in 2026, the most since 1991, and lost the elimination status it had held for 26 years.",
+    "The FCC authorized SpaceX to deploy up to one million satellites to host data centers in orbit, against roughly 17,000 in orbit today.",
+    "The Trump family's World Liberty Financial token fell about 50 percent to a record low after the project sold $20 million of ether at a reported $19.3 million loss to defend a loan."
   ],
   "items": [
     {
       "slot": 1,
       "category": "AI Industry",
-      "headline": "Nvidia stops AI server shipments to four Southeast Asian countries",
-      "body": "Nvidia has told the partners that package its chips into servers, including Dell and Super Micro Computer, to stop shipping them to Malaysia, Singapore, Thailand and Indonesia, the Financial Times reported on November 26; the Wall Street Journal reported the same pause. It follows a US rule that took effect on November 19 requiring export licences for advanced chips sent to those four countries and Brazil, which the Commerce Department described as carrying an unacceptable risk of diversion. Neither Nvidia nor its partners have said whether the halt is temporary.",
-      "plain": "Nvidia makes the chips that almost all advanced AI is trained on, and US law controls which countries they can be sold to. Chinese companies had found a legal-looking way around that: instead of buying chips, rent time on them inside data centres in nearby countries, over the internet. A new US rule now requires a government licence to send top-end chips to four of those countries, so Nvidia has simply stopped the shipments while it works out what it is allowed to do. The catch is that the pause hits every buyer in those countries, not only the ones the rule is aimed at.",
-      "why": "Remote access to data centres in countries like these supplies about 24 percent of China's AI computing power, by a think-tank estimate cited by the Wall Street Journal, so closing that door also strands legitimate customers across four of Asia's fastest-growing markets.",
+      "headline": "Nvidia's top AI chips reached Chinese-owned companies inside the US, and the White House says the rules will tighten",
+      "body": "A CBS News investigation found that at least two California buyers of Nvidia's most advanced AI processors are controlled by Chinese parents: RiCloud AI, a San Jose data-center operator, and Aivres, formerly named for its Chinese parent, Inspur. The US government has not accused either of wrongdoing. On CNN's \"State of the Union\" on November 29, National Economic Council director Kevin Hassett said that if the newest chips \"indirectly got them into bad hands\" through data centers, \"that has to be tightened up if that's true.\" Jensen Huang, reinstated as Nvidia's chief executive this month after resigning, testifies to three House committees and a Senate committee this week.",
+      "plain": "Nvidia makes the chips nearly all advanced AI is trained on, and US law bars selling the best ones to China. The rules track where a chip is shipped, not who ultimately owns the company receiving it, so a firm registered in California with a Beijing parent can buy them legally. That is the loophole CBS found: the paperwork says America, the owner is abroad. Note what Hassett did not say - he promised tightening only \"if\" this happened, and no new rule has been written.",
+      "why": "Export controls are the main lever the US holds over Chinese AI progress, and an ownership loophole inside the US makes the shipping-address test they rest on close to unenforceable.",
       "sources": [
         {
-          "outlet": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/"
         },
         {
-          "outlet": "Taipei Times",
-          "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/27/2003868455"
+          "outlet": "The Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/11/29/us-should-tighten-access-ai-chips-if-theyre-bad-hands-trump-adviser-says/"
         },
         {
-          "outlet": "The National",
-          "url": "https://www.thenationalnews.com/future/technology/2026/11/26/nvidia-halts-chip-shipments-to-south-east-asia-amid-us-crackdown/"
+          "outlet": "The Hill",
+          "url": "https://thehill.com/policy/technology/6243816-jensen-huang-congress-nvidia-conference/"
         }
       ]
     },
     {
       "slot": 2,
       "category": "International Affairs",
-      "headline": "US disables a 15th ship running the Iran blockade as Hormuz traffic drops about 40 percent",
-      "body": "US Central Command said it disabled the merchant vessel Pacific Archer in the Gulf of Oman on November 27, at least the 15th ship it has acknowledged disabling since the blockade of Iranian ports began in April and the sixth since the blockade resumed on July 14. Al Jazeera counted 125 vessels entering or leaving the Gulf in the week to November 23, against 226 three weeks earlier. Iran's Revolutionary Guard navy said two tankers struck mines and caught fire, a claim not independently verified; Brent crude traded at $88.35 a barrel.",
-      "plain": "The Strait of Hormuz is a narrow channel at the mouth of the Persian Gulf that a large share of the world's seaborne oil has to pass through. Since April the US Navy has been stopping ships from reaching Iranian ports, and Iran has answered by making the whole strait dangerous for everyone, using mines and drones against tankers. The result is that traffic through the strait is down about 40 percent without either side firing at the other's territory. Oil is still cheaper than it was in the spring because supply from elsewhere has recovered, which is why a shooting conflict in the world's most important oil chokepoint is not showing up at the pump.",
-      "why": "Both sides have moved the fight from strikes on land to attrition at sea, where the costs land on insurers, shipowners and oil importers rather than on either government.",
+      "headline": "Spain's right wins a governing majority as Vox adds 19 seats",
+      "body": "Spain's conservative Popular Party won 132 of 350 parliamentary seats on Sunday and the far-right Vox rose from 33 seats to 52, putting the bloc at 184 to 186 against the 176 needed, with counting at 99.99 percent. Pedro Sanchez's Socialists fell five seats to 116 and become the opposition, ending eight years of Socialist-led government, with Alberto Nunez Feijoo positioned to be prime minister. Outlets differ on the bloc's exact total depending on how the Navarrese UPN-PP seat is counted.",
+      "plain": "Spain's parliament has 350 seats, and whoever can command 176 votes chooses the prime minister. The Popular Party is the mainstream conservative party; Vox sits well to its right on immigration and Spanish nationalism. Neither cleared 176 alone, so Vox now has leverage over what the next government can do. The campaign was fought largely over housing costs. The number that matters is Vox going from 33 seats to 52 - its best result ever.",
+      "why": "It hands the EU's fourth-largest economy a government that depends on far-right votes, adding Spain to the bloc's growing group of capitals resistant to EU climate and migration policy.",
       "sources": [
         {
-          "outlet": "Military.com",
-          "url": "https://www.military.com/us-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian-ports"
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
         },
         {
-          "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade"
+          "outlet": "Catalan News",
+          "url": "https://www.catalannews.com/politics/item/spanish-election-results-november-29-2026"
         },
         {
-          "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/24/hormuz-oil-traffic-is-down-40-percent-are-irans-tanker-attacks-working"
+          "outlet": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains"
         }
       ]
     },
     {
       "slot": 3,
       "category": "Economics",
-      "headline": "Regulators close $5.9 billion United Fidelity Bank in the costliest US failure since 2024",
-      "body": "The Office of the Comptroller of the Currency closed United Fidelity Bank of Evansville, Indiana, on Friday, saying it was in an unsafe or unsound condition, and named the FDIC receiver. First-Citizens Bank and Trust agreed to assume substantially all of its $5.4 billion in deposits and buy substantially all of its $5.9 billion in assets, taking on $3.1 billion of loans with a $2.6 billion discount. The FDIC put the cost to its Deposit Insurance Fund at about $1.83 billion, roughly 31 percent of the bank's assets, making this the largest US bank failure since April 2024 and the seventh of 2026.",
-      "plain": "When a bank's loans turn out to be worth less than it claimed, it can no longer cover what depositors are owed, and regulators shut it down over a weekend so savers never notice a gap. Here the FDIC, the government fund that insures deposits, is eating a $1.83 billion loss, which is about 31 cents of every dollar the bank said it had in assets. That is the number worth staring at: it means the loan book was wildly overvalued, not slightly. Reporting ties the trouble to loans on apartment buildings, a category many mid-sized US banks hold a lot of.",
-      "why": "A loss rate near a third of assets says the carrying value of the loan book was fiction, which is a question for every mid-sized multifamily lender rather than for one bank in Indiana.",
+      "headline": "Iran's currency hits a record low as the US blockade passes four months",
+      "body": "Iran's rial weakened to a record of roughly 3 million to the dollar, Bloomberg reported Monday, after falling more than 10 percent last week following a month of relative stability. The US naval blockade of Iranian oil exports has run 137 consecutive days, and US Central Command says it has stopped more than $25 billion of crude exports, a figure that has not been independently verified. Inflation is reported near 90 percent, and Tehran has announced electricity rationing and cuts to food and fuel subsidies.",
+      "plain": "An exchange rate is how much local currency buys one dollar, and Iran now needs about three million rials. Iran earns most of its foreign currency by selling oil; the US Navy is stopping those tankers from leaving, so the dollars stop arriving while the government keeps printing rials to pay its bills. That combination is what drives prices up roughly 90 percent a year. Rationing electricity and cutting bread and fuel subsidies is what a government does once the other options are gone.",
+      "why": "Pressure this severe usually resolves into either a negotiated deal or an internal crisis, and Tehran's answer so far has been to threaten Gulf shipping rather than to concede.",
       "sources": [
         {
-          "outlet": "FDIC",
-          "url": "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes"
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/iran-s-currency-weakens-to-fresh-record-as-us-blockade-bites"
         },
         {
-          "outlet": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html"
+          "outlet": "The National",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/11/30/plunging-rial-deepens-irans-economic-crisis-as-us-blockade-and-sanctions-bite/"
         },
         {
-          "outlet": "ABC7 Chicago",
-          "url": "https://abc7chicago.com/post/united-fidelity-bank-failure-news-fdic-says-first-citizens-agrees-assume-deposits-assets-feds-shut-6b-indiana-lender/20096669/"
+          "outlet": "Semafor",
+          "url": "https://www.semafor.com/article/11/29/2026/irans-currency-collapses-as-us-sanctions-inflation-bite"
         }
       ]
     },
     {
       "slot": 4,
       "category": "Healthcare",
-      "headline": "Medicare sets 2028 prices for 13 more drugs and reaches into doctors' offices for the first time",
-      "body": "CMS announced negotiated Medicare prices for 13 more drugs on November 23, bringing the programme total to 37 and covering Part B drugs, those infused or injected in clinics and hospitals, for the first time. Cuts average about 45 percent, ranging from 34 percent on Takeda's Entyvio to 84 percent on Eli Lilly's Trulicity, for an estimated $9.2 billion in savings once the prices take effect on January 1, 2028. On November 28 the Philadelphia Inquirer reported that independent practices that infuse those drugs expect their own revenue to fall with the prices, because Medicare pays them an add-on set as a percentage of each drug's cost.",
-      "plain": "Medicare is the US government health plan for people over 65, and a 2022 law lets it negotiate prices on the drugs it spends the most on instead of paying whatever is asked. Until now that only covered pills you pick up at a pharmacy. This round adds drugs a nurse infuses into your arm at a clinic, and that is where the awkward part is. Medicare pays the clinic a fee set as a percentage of the drug's price, so cutting the price by half also cuts the clinic's payment by half, for the same hour of work. Doctors who support lower prices are warning they could be the collateral damage.",
-      "why": "Cheaper drugs shrink the fee that keeps independent infusion practices solvent, pushing that care toward hospital systems that bill more for the same treatment.",
+      "headline": "A CMS proposal would cut about $107 billion from Medicare Advantage quality bonuses",
+      "body": "The Centers for Medicare and Medicaid Services has proposed rewriting the star-ratings system that sets quality bonuses for Medicare Advantage plans. CMS estimates relayed by TD Cowen put the reduction at roughly $107 billion between 2028 and 2037, including $11.5 billion in 2031. Mizuho analyst Ann Hynes estimated the share of enrollment in plans rated four stars or better - the bonus threshold - would fall to 28 percent for 2031 bonuses, from 51.5 percent under current rules. UnitedHealth fell 6.4 percent and Molina 7.8 percent premarket; the rule is open for public comment for 60 days.",
+      "plain": "Medicare Advantage is the version of Medicare run by private insurers. The government pays them a fixed sum per enrollee, plus a bonus if the plan scores four stars or better out of five on quality measures, and those bonuses are a large share of the industry's profit. CMS wants to make four stars harder to reach, which analysts think would roughly halve how many enrollees sit in bonus-earning plans. Insurers would then trim extras like dental and vision, raise prices, or accept thinner margins. Nothing is settled: this is a proposal in a comment window.",
+      "why": "Star-rating bonuses are the mechanism that made Medicare Advantage more profitable than ordinary insurance, so halving them changes what tens of millions of seniors' plans actually cover.",
       "sources": [
         {
-          "outlet": "American Hospital Association",
-          "url": "https://www.aha.org/news/headline/2026-11-24-cms-announces-lower-drug-prices-select-drugs-begin-2028"
+          "outlet": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/health-insurer-stocks-slide-as-medicare-advantage-proposal-threatens-payments-5045476"
         },
         {
-          "outlet": "Philadelphia Inquirer",
-          "url": "https://inquirer.com/health/medicare-drug-price-negotiations-physician-impact-20261128.html"
+          "outlet": "Quartz",
+          "url": "https://qz.com/unitedhealth-humana-cvs-stocks-medicare-advantage-ratings-112326"
+        },
+        {
+          "outlet": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-humana-cvs-shares-fall-135537293.html"
         }
       ]
     },
     {
       "slot": 5,
       "category": "Wildcard - International Affairs",
-      "headline": "Zelensky says Ukraine will accept a ceasefire along the current front line",
-      "body": "In an Al Jazeera interview reported on November 28 and 29, President Volodymyr Zelensky said Ukraine is ready to stop fighting along the existing line of contact and \"go to diplomacy\", calling it a \"very big compromise\" that would not renounce Ukraine's claim to occupied territory. He said Vladimir Putin has given no indication he will withdraw forces, and asked Washington for further sanctions on Moscow and a new military aid package. US-mediated talks in Abu Dhabi on November 10 and 11, the first direct Russian-Ukrainian meetings in about nine months, ended without agreement.",
-      "plain": "A ceasefire \"along the line of contact\" means both armies stop where they currently stand, without anyone signing away who legally owns the ground. Ukraine has resisted that for most of the war because it freezes Russian troops inside Ukrainian territory. Zelensky is now saying he would accept it, which is a real shift, but he is pairing it with a request for more sanctions and weapons rather than offering anything else. Note what has not changed: Russia has not agreed, and has previously rejected even narrower ceasefires covering energy sites and Black Sea shipping.",
-      "why": "Kyiv has now put a freeze on the public record, which moves the burden of refusing a ceasefire onto Moscow ahead of the next round of US-brokered talks.",
+      "headline": "Zelensky offers to freeze the war at the current front line",
+      "body": "In an Al Jazeera interview broadcast November 29, President Volodymyr Zelensky said Ukraine is ready to halt fighting along the existing contact line and move to negotiations, calling it \"a very big compromise,\" while refusing to recognize Russia's annexation of occupied territory. President Trump called the shift progress and said \"we'll see what happens.\" The Kremlin has not accepted; spokesman Dmitry Peskov said only that another round of US-mediated talks is planned in Abu Dhabi, with no date set. Zelensky said Russia fired more than 1,960 attack drones and 1,600 aerial bombs at Ukraine last week.",
+      "plain": "Freezing the front line means both armies stop where they stand, leaving Russia holding the Ukrainian land it occupies without Ukraine agreeing in law that the land is Russian. That distinction is the entire negotiation: Russia wants the territory recognized on paper, Ukraine will concede only the facts on the ground. Calling it a big compromise is Zelensky telling Ukrainians he is giving something up. Russia has not said yes, and the only thing on the record from the Kremlin is a reference to future talks.",
+      "why": "Kyiv has now named a concession it will make, which shifts the burden of refusing a ceasefire onto Moscow.",
       "sources": [
-        {
-          "outlet": "Anadolu Agency",
-          "url": "https://www.aa.com.tr/en/eurasia/zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line/4141880"
-        },
         {
           "outlet": "Kyiv Post",
           "url": "https://www.kyivpost.com/post/91521"
+        },
+        {
+          "outlet": "Meduza",
+          "url": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/world/zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line/4141880"
         }
       ]
     },
     {
       "slot": 6,
       "category": "Wildcard - AI Industry",
-      "headline": "Loan filings place a restricted Nvidia Blackwell rack inside a Shanghai data centre",
-      "body": "Bloomberg reported on November 27 that Chinese loan-collateral filings describe a 1.5-tonne Nvidia GB300 NVL72 rack, which holds 72 Blackwell Ultra chips, pledged by Shanghai Shuoyao to secure a $14 million loan, and said it traced the rack's serial number through a public warranty database to the Taiwanese server assembler Gigabyte Technology. Blackwell chips have always required a US export licence to be shipped to China. The site is linked to Megaspeed, a cloud provider the US blacklisted last week, and to its former chief executive Alice Huang; Megaspeed denies wrongdoing. Bloomberg alone has the filings.",
-      "plain": "A GB300 rack is a refrigerator-sized machine holding 72 of Nvidia's best chips, and sending one to China without a US licence is illegal. Nvidia's chief executive has argued these are too big to smuggle. The evidence here is indirect but hard to wave away: Chinese companies posted the machines as collateral for bank loans, which means they had to describe them in public filings, and the serial number traces back to the Taiwanese factory that built it. One news organisation has the documents and nobody has confirmed how the hardware got there, so this is a strong lead rather than a proven case.",
-      "why": "Serial numbers in public filings are the kind of evidence export-control hearings act on, and Nvidia's chief executive is due before three House committees on December 1.",
+      "headline": "Amazon will sell its own AI chips for use in other companies' data centers",
+      "body": "Bloomberg reported on November 29 that Amazon is building a business to sell its Trainium AI chips for use in data centers it does not operate, citing chip and AI chief Peter DeSantis. Amazon will start with complete turnkey systems rather than bare chips, with first deliveries to customer-run sites expected in late 2027. Chief executive Andy Jassy has said the company will decide each year how to split limited supply from manufacturer TSMC between outside buyers and its own cloud. No customer, price or chip generation has been named. AWS re:Invent opens Monday.",
+      "plain": "Until now Amazon designed its own AI chips only to rent out inside its own cloud, which meant the chips never left Amazon's buildings. Selling them means competing directly with Nvidia for the customers who buy hardware and run it themselves. The catch is manufacturing: Amazon does not make chips, TSMC in Taiwan does, and TSMC's capacity is already oversubscribed, so every chip sold to an outsider is one Amazon cannot put in its own cloud. That tradeoff, not the design, is what limits how big this gets.",
+      "why": "Nvidia's pricing power rests on being the only credible supplier at scale, and the biggest cloud companies turning their in-house silicon into merchant products is the one development that erodes it from the demand side.",
       "sources": [
         {
-          "outlet": "Bloomberg via StockAnalysis",
-          "url": "https://stockanalysis.com/news/nvidia-blackwell-chips-shanghai-site-alice-huang/"
+          "outlet": "Bloomberg via Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4677164-amazon-said-to-target-nvidia-with-new-ai-chip-business"
         },
         {
-          "outlet": "International Business Times UK",
-          "url": "https://www.ibtimes.co.uk/nvidia-blackwell-servers-shanghai-megaspeed-links-1835285"
+          "outlet": "Quartz",
+          "url": "https://qz.com/amazon-ai-chips-sales-outside-companies-nvidia-113026"
         },
         {
-          "outlet": "Daily Caller",
-          "url": "https://dailycaller.com/2026/11/27/nvidia-chips-us-exports-megaspeed-alice-huang-shanghai-data-center/"
+          "outlet": "Dataconomy",
+          "url": "https://dataconomy.com/2026/11/30/amazon-plans-to-sell-trainium-ai-chips-externally-by-late/"
         }
       ]
     },
     {
       "slot": 7,
       "category": "Wildcard - Economics",
-      "headline": "Stocks post their best week since April 2025 while inflation accelerates to 3.8 percent",
-      "body": "The S&P 500 rose 5.6 percent on the week to 7,297.49 in Friday's shortened session, its best week since April 2025, while the Nasdaq Composite gained about 6.7 percent and the Dow about 5.5 percent, its largest weekly advance since October 2022. All three indexes are still down for November. The rebound began on Monday, when Nvidia rose about 31 percent after its board reinstated Jensen Huang as chief executive. October PCE inflation, released on November 25, came in at 3.8 percent with the core measure at 3.3 percent, and futures put the odds of a rate increase at the Federal Reserve's December 8 and 9 meeting at about 97 percent.",
-      "plain": "The PCE price index is the inflation measure the Federal Reserve actually targets, and 3.8 percent is close to double the 2 percent it aims for. So the Fed is expected to raise interest rates next month, which normally hurts share prices, because higher rates make safe bonds more attractive and make companies' future profits worth less today. Shares went up anyway, hard, mostly because one chipmaker's chief executive got his job back and AI stocks had been beaten down. Note the gap: the week was great, the month was still negative.",
-      "why": "Equities are now rallying into a tightening cycle, a trade that only works if AI-driven earnings grow faster than rising rates discount them.",
+      "headline": "A December Fed rate increase is now near-unanimously expected after core inflation rose again",
+      "body": "The Bureau of Economic Analysis reported on November 25 that the Fed's preferred inflation gauge rose 3.8 percent in the year to October, with core PCE climbing to 3.3 percent from 3.1 percent against a 3.2 percent consensus. All 100 economists in a Reuters poll expect a quarter-point increase when the Federal Open Market Committee meets December 8 and 9, and futures put the odds at 95 percent or higher. Of 101 forecasters, 56 expect December to end the cycle; Governor Christopher Waller has argued for a half-point move.",
+      "plain": "The Fed's job is to keep inflation near 2 percent, and it raises interest rates to get there by making borrowing more expensive, which cools spending. Core inflation strips out food and fuel because those swing on weather and war, so it shows the trend more clearly - and it went up, not down. That is why a hike went from likely to near-certain. The open question is not December but January: just over half of forecasters think December is the last one, which means just under half do not.",
+      "why": "Rate expectations, not AI earnings, are what repriced equities this month, and a cycle that extends past December is the scenario markets have not priced.",
       "sources": [
         {
           "outlet": "CNBC",
           "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html"
         },
         {
-          "outlet": "Morningstar",
-          "url": "https://www.morningstar.com/economy/october-pce-report-pce-inflation-index-up-38-line-with-expectations"
+          "outlet": "Fox Business",
+          "url": "https://www.foxbusiness.com/economy/october-2026-pce-inflation"
         },
         {
-          "outlet": "Quartz",
-          "url": "https://qz.com/stocks-rise-black-friday-shortened-volatile-week-112726"
+          "outlet": "Reuters via Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/fed-raise-rates-once-more-124512933.html"
         }
       ]
     },
     {
       "slot": 8,
-      "category": "Wildcard - International Affairs",
-      "headline": "Spain votes in a snap election that could put Vox in national government",
-      "body": "Polls opened across Spain on Sunday, with about 38.6 million people eligible to vote, after Prime Minister Pedro Sanchez called an early election when parliament rejected his decrees on rents and evictions on October 2. The last polling average Spanish law allowed to be published, on November 24, put the conservative People's Party at 31.4 percent, Sanchez's Socialists at 29.1 percent and the hard-right Vox at 17.9 percent, projecting 190 combined seats for the People's Party and Vox against the 176 needed for a majority. The state-run Centre for Sociological Research was the outlier, putting the Socialists first.",
-      "plain": "Spain's parliament has 350 seats and you need 176 to govern, which almost always means two parties agreeing to work together. The polls that could still legally be published pointed to the mainstream conservatives plus Vox, a hard-right party, clearing that line together. If it happens, it would be the first time the hard right sits in a Spanish national government since the country stopped being a dictatorship in the 1970s, which is why this vote is being watched well beyond Spain. One government-run pollster disagrees with everyone else, and polling bans mean the last week of the campaign is invisible.",
-      "why": "A People's Party and Vox government would hand the European Union another member sceptical of its climate and migration rules, and move Madrid closer to Washington on NATO spending.",
+      "category": "Wildcard - Healthcare",
+      "headline": "The US has lost measles elimination status with 6,039 cases this year",
+      "body": "The CDC reports 6,039 confirmed US measles cases in 2026 as of November 24, across 47 jurisdictions and the most since 1991, with 671 patients hospitalized. The World Health Organization this month named the United States, Mexico and Bolivia as having lost measles elimination status, which a country forfeits when one viral lineage circulates continuously for 12 months; the US had held it since 2000. Pennsylvania alone recorded more than 1,470 cases. The CDC lists nine measles-related deaths, drawn from federal vital-statistics records, while state health departments using a broader definition report at least 10.",
+      "plain": "Measles is one of the most contagious diseases known, and two doses of vaccine stop it almost completely. \"Elimination\" does not mean no cases - it means no chain of infection survives inside the country for a year, because enough people are vaccinated to break it. The US lost that this month, meaning the virus now has a permanent foothold again. The reason the death count is argued over is bureaucratic: federal statisticians only count a death once the paperwork names measles, while states count faster and more broadly.",
+      "why": "Elimination status takes a year of zero continuous transmission to regain, so the practical consequence is that every future outbreak starts from a domestic reservoir rather than an imported case.",
       "sources": [
         {
-          "outlet": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
+          "outlet": "CDC",
+          "url": "https://www.cdc.gov/measles/data-research/index.html"
         },
         {
-          "outlet": "International Business Times",
-          "url": "https://www.ibtimes.com/spain-snap-election-housing-crisis-sanchez-future-3810278"
+          "outlet": "UN News",
+          "url": "https://news.un.org/en/story/2026/11/1168894"
+        },
+        {
+          "outlet": "Reuters via WHBL",
+          "url": "https://whbl.com/2026/11/25/us-cdc-reports-nine-measles-related-deaths-in-2026/"
         }
       ]
     },
     {
       "slot": 9,
       "category": "Tech",
-      "headline": "Hackers breached the Air Force's main cloud platform, Reuters reports",
-      "body": "Reuters reported on November 27, citing three unnamed sources, that intruders exploited a software vulnerability to reach the control plane of Cloud One, the US Air Force's flagship cloud computing platform, which hosts personnel, pay and logistics systems along with Cloud-Based Command and Control, used for North American air defence. Reuters could not establish who the hackers are, how far the intrusion went, whether data was taken, or which vulnerability was used. Updates to programmes already on the platform are blocked and migrations are paused, and Cyber Command has been brought in. The Air Force said it does not comment on the security posture of specific systems.",
-      "plain": "A cloud platform's control plane is the layer that creates, configures and deletes everything running on it, so reaching it is closer to holding the keys to the building than to breaking into one room. Nobody outside the investigation knows what the intruders actually touched. The concrete damage reported so far is procedural rather than dramatic: with updates frozen, the Air Force cannot patch the software it runs on that platform, which leaves known holes open while the clean-up proceeds. This rests on three anonymous sources at one news organisation, and the Air Force will neither confirm nor deny it, so treat the scope as unknown.",
-      "why": "The frozen update pipeline is the measurable harm, because an air force that cannot patch its own systems stays exposed to flaws it already knows about.",
+      "headline": "The FCC cleared SpaceX to put up to a million satellites in orbit to host data centers",
+      "body": "The Federal Communications Commission authorized SpaceX on November 25 to deploy up to one million satellites carrying orbital data centers, the first constellation it has approved for computing rather than communications; roughly 17,000 satellites are in orbit today. The approval is conditional: SpaceX has seven years to launch its first operational satellite and 14 to deploy the rest. The FCC has not yet ruled on debris handling above 600 kilometers, where SpaceX has asked to waive existing deorbit-timeline rules. Amazon, Viasat and the American Astronomical Society opposed the filing.",
+      "plain": "A data center is a warehouse of computers, and the hard limits on building more are electricity and cooling. In orbit, sunlight is constant and space is cold, so the pitch is that both problems get easier. The number to be skeptical about is one million: operators routinely request far more satellites than they build, and the FCC's clock gives SpaceX 14 years. The unresolved question is debris - above 600 kilometers a dead satellite takes centuries to fall, which is exactly the altitude SpaceX wants a rule waiver for.",
+      "why": "The binding constraint on AI capacity is power and permits on the ground, and this is the first regulatory step toward an alternative that no national grid can throttle.",
       "sources": [
         {
-          "outlet": "Reuters via The Spokesman-Review",
-          "url": "https://www.spokesman.com/stories/2026/nov/27/hackers-breach-us-air-force-flagship-cloud-one-com/"
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html"
         },
         {
-          "outlet": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/"
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/spacex-fcc-approval-data-centers-space/"
         },
         {
-          "outlet": "Forbes",
-          "url": "https://www.forbes.com/sites/saradorn/2026/11/27/air-forces-cloud-one-platform-hacked-report-says/"
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/"
         }
       ]
     },
     {
       "slot": 10,
       "category": "Trump News",
-      "headline": "Trump calls for an investigation into a GDP figure that was revised upward",
-      "body": "The Bureau of Economic Analysis raised its estimate of third-quarter real GDP growth to a 4.3 percent annual rate on November 25, from the 3.4 percent advance estimate of October 29, attributing the revision to fuller data on investment, consumer spending, software prices and retail sales. In Thanksgiving Truth Social posts the next day, Trump called the earlier figure \"FAKE\", described the revision as \"a massive, and purposeful, error\" and \"A RECORD SETTING ERROR\" corrected \"three weeks late\", demanded \"an immediate investigation of this situation\", and asked why the higher number had not been released before the November 3 midterms. The October 29 release, still posted on bea.gov, had listed November 25 as the scheduled date of the second estimate. At 1:37 p.m. he reposted a message from Commerce Secretary Howard Lutnick, whose department houses the BEA, celebrating the revision and crediting exports; the BEA report shows exports decreased.",
-      "plain": "GDP is the total value of everything a country produces, and the US government publishes an early estimate first and a more complete one about a month later, on dates announced in advance. The second estimate came out on schedule and said the economy grew faster than first thought, which is good news for a sitting president. Trump's response was to call the first number fake, say the correction was deliberate, and ask for an investigation into his own Commerce Department, while separately resharing his commerce secretary's celebration of that same corrected number. The export detail is the tell: the message he amplified credits exports for the growth, and the report says exports fell.",
-      "why": "The demand targets the agency whose figures the Federal Reserve and the bond market price off, two weeks before a Fed meeting at which a rate increase is near-universally expected.",
+      "headline": "The Trump family's crypto token fell by half after the project sold ether at a $19 million loss to defend a loan from its own CTO's protocol",
+      "body": "WLFI, the token of World Liberty Financial, the crypto venture the Trump family co-founded and holds a stake in, fell from about $0.037 to a record low near $0.0158 on November 27 and 28, and its USD1 stablecoin briefly traded at $0.94 rather than $1.00. On-chain records show the project's reserve wallet sold roughly $20 million of ether to pay down a loan, which the analyst EmberCN calculated as a realized loss of $19.3 million. That loan sits on Dolomite, a lending protocol co-founded by Corey Caplan, whom World Liberty's own documents list as its chief technology officer, and was taken in April by pledging about 5 billion WLFI for $75 million. World Liberty said the sale cut the loan's liquidation price from above $0.02 to about $0.00631. Justin Sun, who sued the company for fraud in April and was countersued in May, called it \"insider circular lending to cash out\"; he offered no evidence, World Liberty called the claims \"entirely meritless,\" and no regulator has made a finding.",
+      "plain": "World Liberty Financial issues a token, WLFI, and a stablecoin, USD1, that is supposed to always be worth a dollar. The company borrowed $75 million by putting up 5 billion of its own tokens as collateral - and as the token's price fell, the loan came close to being seized, so it sold ether at a large loss to shore things up. The detail that stands out in the public record is who the lender was: a protocol co-founded by World Liberty's own chief technology officer. Sun's fraud accusation is an allegation with no evidence attached and the company denies it; the loss, the loan and the overlapping officer are documented on-chain and in the company's own filings.",
+      "why": "The president's family business is now running leveraged positions against its own token, which means its solvency depends on a price that its own selling moves.",
       "sources": [
         {
-          "outlet": "Axios",
-          "url": "https://www.axios.com/2026/11/26/trump-gdp-investigation-economy-statistics"
+          "outlet": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50"
         },
         {
-          "outlet": "The Washington Post",
-          "url": "https://www.washingtonpost.com/politics/2026/11/27/trumps-thanksgiving-message-attacks-adversaries-migrants-economic-data/"
+          "outlet": "The Block",
+          "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602"
         },
         {
-          "outlet": "Newsweek",
-          "url": "https://www.newsweek.com/trump-calls-gdp-fake-his-white-house-called-it-a-surge-in-october-12772108"
-        },
-        {
-          "outlet": "Quartz",
-          "url": "https://qz.com/trump-gdp-revision-investigation-record-error-112726"
+          "outlet": "Gizmodo",
+          "url": "https://gizmodo.com/trumps-wlfi-crypto-token-crashes-50-as-world-libertys-ftx-esque-loan-nearly-blows-up-2000846556"
         }
       ]
     }
