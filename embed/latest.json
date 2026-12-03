@@ -1,233 +1,237 @@
 {
-  "date": "2026-12-02",
-  "dateLabel": "Wednesday, December 2, 2026",
-  "generated": "2026-12-02T13:12:55Z",
+  "date": "2026-12-03",
+  "dateLabel": "Thursday, December 3, 2026",
+  "generated": "2026-12-03T13:16:01Z",
   "tldr": [
-    "The Justice Department has subpoenaed Nvidia for information in criminal investigations into AI chips smuggled to China, a day after Jensen Huang spent nearly 12 hours in closed-door questioning.",
-    "A UN report found reasonable grounds to believe Israel committed war crimes and possibly crimes against humanity in Lebanon, and that Hezbollah committed war crimes.",
-    "Markets price an 88 percent chance the Fed raises rates on December 9, with the dollar at a 21-month high and the yen past 161.",
-    "Average ACA silver premiums rise 14 percent to $856 a month for 2027, with increases in 48 states and only two weeks of open enrollment left.",
-    "Three tankers struck sea mines leaving the Strait of Hormuz and Brent crude traded above $96, with regional loadings down to about 9 million barrels a day.",
-    "Jared Kushner told senators Russia rejected a ceasefire and rebuffed US requests to stop bombing Ukrainian civilians, while calling the talks very positive.",
-    "OpenAI is struggling to fill a scaled-back $20 billion round at a $1.25 trillion valuation after Anthropic's listing reset what investors will pay.",
-    "Anthropic, OpenAI and Google DeepMind all called for binding limits on frontier AI within three days of each other, and disagree on who should enforce them.",
-    "Canada says hackers using AI tools breached the system companies use to apply for military export permits, with reports of 125,000 files taken.",
-    "A judge ordered Trump deposed by January 22 in the $10 billion case Trump himself filed against the BBC, rejecting the claim that the Secret Service controls his calendar."
+    "Eight major tech companies and the NSA called for an immediate move to post-quantum encryption after Anthropic published a theoretical attack on the math under the new standards.",
+    "Russian drones hit central Kyiv in daylight, damaging the German embassy and the National Opera and killing at least nine in the capital, as Rubio told NATO the risk of the war spreading had grown.",
+    "ADP says private employers added 76,000 jobs in November and cut its October figure to 67,000, two days before the government's own report and a week before an expected Fed rate rise.",
+    "The FDA approved a 25 mg Ozempic pill, the strongest oral semaglutide yet, which lowered HbA1c by 1.9 percentage points at one year in its trial.",
+    "Jensen Huang's written Senate testimony says he “did not believe” Megaspeed was diverting chips to China, a narrower claim than the denial he filed with the House two days earlier.",
+    "Xi Jinping and Kim Jong Un agreed to deepen cooperation as Kim closed the first North Korean state visit to China since 1982.",
+    "Character.AI's app and the accounts of 21 million users sold at bankruptcy auction for $24.7 million in cash, over the objections of 42 state attorneys general.",
+    "The House passed a bill giving Medicare Advantage plans seven days to answer prior authorization requests and 72 hours for urgent ones, starting in 2029.",
+    "Reuters reported China tested a satellite-attacking weapon in low-Earth orbit in late October, and a Pentagon official confirmed the department knew of a test.",
+    "Congress sent Trump a second Epstein files bill, passed 419-4 and then by unanimous consent, written because his Justice Department withheld and redacted records under the first one."
   ],
   "items": [
     {
       "slot": 1,
       "category": "AI Industry",
-      "headline": "The Justice Department subpoenas Nvidia in criminal investigations into chips smuggled to China",
-      "body": "Bloomberg reported on December 1, and Reuters confirmed, that the Justice Department has served Nvidia with subpoenas seeking information for criminal investigations into export-restricted AI chips reaching China through intermediaries, including alleged diversion of Super Micro products and of the Singapore-based cloud firm Megaspeed, which Reuters has reported booked $13.3 billion in contracts for controlled Nvidia hardware. People familiar with the matter said Nvidia is a witness rather than a target and has complied. The subpoenas surfaced a day after Jensen Huang spent nearly 12 hours in closed-door questioning before two House committees, after which Foreign Affairs Chairman Brian Mast said Huang had shown \"willful blindness\" toward national security risks. Huang said Nvidia complied with all applicable export-control laws and did not knowingly sell to buyers it expected to divert.",
-      "plain": "The US bars Nvidia from selling its best AI chips to China. Chips are physical objects, so the usual way around that rule is a middleman: a buyer in a third country orders them legally, then passes them on. A subpoena is a court-backed order to hand over documents. The important detail is that prosecutors are treating Nvidia as a witness, not a suspect, which means they are building a case against the middlemen and want Nvidia's paperwork to do it. Nvidia's problem is reputational and political rather than legal so far.",
-      "why": "A criminal case against intermediaries would establish whether export controls on chips can be enforced at all, which matters more to the policy than any single company's compliance record.",
+      "headline": "Eight tech companies and the NSA called for an immediate switch to post-quantum encryption",
+      "body": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said in a rare joint statement on December 2 that they “strongly support” the US call to adopt NIST's post-quantum cryptography standards “as soon as possible,” after an NSA advisory said frontier AI companies had reported discoveries affecting some cryptography in use today. The trigger was four Anthropic papers published November 30 describing a quantum algorithm against the lattice math under those standards that beats known methods only at key sizes nobody deploys. The NSA, CISA and the Office of the National Cyber Director said the advances “do not present an immediate and widespread threat.”",
+      "plain": "Nearly everything private online is protected by math problems too slow for today's computers to solve. A future quantum computer could crack some of them, so the US standards body picked replacements built on lattices, grids of points in very high-dimensional space. Anthropic found a faster attack on those problems, but only at key sizes far larger than anyone uses. Nothing is broken. Swapping out encryption everywhere takes years, which is why the warning comes before the practical attack exists.",
+      "why": "Replacing encryption across banks, governments and cloud providers is a multi-year engineering job, so the value of a joint statement is the deadline pressure it creates rather than the math it describes.",
       "sources": [
         {
-          "outlet": "Reuters via Finwire",
-          "url": "https://finwire.io/news/stock-markets-news/nvidia-gets-doj-subpoenas-as-china-chip-diversion-probe-escalates"
+          "outlet": "The Record",
+          "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
         },
         {
-          "outlet": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+          "outlet": "Fox Business",
+          "url": "https://www.foxbusiness.com/technology/major-tech-companies-urge-immediate-action-following-alarming-nsa-advisory"
         },
         {
-          "outlet": "NBC News",
-          "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061"
+          "outlet": "The National",
+          "url": "https://www.thenationalnews.com/future/technology/2026/12/03/us-tech-companies-call-for-adoption-of-advanced-encryption-as-soon-as-possible/"
         }
       ]
     },
     {
       "slot": 2,
       "category": "International Affairs",
-      "headline": "A UN report finds reasonable grounds to believe Israel committed war crimes in Lebanon",
-      "body": "The UN human rights office published a report on December 1 covering the conflict in Lebanon since March 2026, finding reasonable grounds to believe Israel committed war crimes and possibly crimes against humanity, and that Hezbollah committed war crimes by deliberately targeting Israeli civilian population centres. On December 2 High Commissioner Volker Turk told states to make military support conditional on compliance with international law and to weigh the findings in decisions about UNIFIL, which the Security Council last year instructed to begin withdrawing at the end of 2026. Israel's foreign ministry called the report biased; its Geneva ambassador, Jonathan Peled, called it a politicised and libellous narrative.",
-      "plain": "The UN human rights office investigates conflicts and publishes findings, but it is not a court and cannot punish anyone. \"Reasonable grounds to believe\" is its standard of proof: enough evidence to warrant a prosecution somewhere, not a verdict. The leverage is in the recommendation, not the finding. Turk is asking the countries that sell Israel weapons to attach conditions, which is something they can do without any court involved. The timing matters because the UN peacekeeping force in southern Lebanon is scheduled to start leaving this month.",
-      "why": "The finding turns arms sales into a documented legal exposure for supplier governments, which is where a report with no enforcement power can still change behaviour.",
+      "headline": "Russian drones hit central Kyiv in daylight, damaging the German embassy and the National Opera",
+      "body": "Ukraine's air force said Russia fired 29 jet-powered drones at Kyiv between 1pm and 6pm on December 2, killing at least nine people in the capital; officials put the nationwide toll at 21 and later at least 25. One drone came down beside the German embassy, and Foreign Minister Johann Wadephul reported “heavy damage” nearby and summoned the Russian ambassador. The National Opera cancelled performances after its building was struck and its 80-year-old double bass player, Oleksandr Melnyk, was killed.",
+      "plain": "Shahed-type drones are small aircraft packed with explosives, cheap enough to launch in dozens at once. The unusual part is the timing: an afternoon attack rather than a night one puts people on the street and makes embassies and theatres likelier to be hit. Damaging a foreign embassy is diplomatically serious because embassy grounds are treated in law as the other country's territory, which is why Germany summoned Russia's ambassador instead of just issuing a statement.",
+      "why": "The attack lands while Washington is pressing Kyiv to accept a deal, and it gives European governments a concrete reason to doubt that Russia is winding the war down.",
       "sources": [
         {
-          "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/un-says-it-has-reasonable-grounds-to-believe-israel-committed-war-crimes-in-lebanon"
+          "outlet": "CBC",
+          "url": "https://www.cbc.ca/news/world/russia-attack-kharkiv-bus-station-9.7444459"
         },
         {
-          "outlet": "Arab News",
-          "url": "https://www.arabnews.com/middle-east/un-human-rights-chief-tells-states-to-act-to-curb-violations-by-israel-and-hezbollah-3014895"
+          "outlet": "France 24",
+          "url": "https://www.france24.com/en/video/20261203-ukraine-projectile-damages-national-opera-and-german-embassy-in-kyiv"
         },
         {
-          "outlet": "NPR",
-          "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
+          "outlet": "RTE",
+          "url": "https://www.rte.ie/news/2026/1202/1601406-nato-alliance-meeting-brussels/"
         }
       ]
     },
     {
       "slot": 3,
       "category": "Economics",
-      "headline": "Markets put an 88 percent chance on a Fed rate increase next week and the dollar hits a 21-month high",
-      "body": "The CME FedWatch tool showed markets pricing an 88.4 percent probability of a quarter-point increase at the Federal Reserve's December 9 meeting and an 11.6 percent chance of a half-point move, with no cut and no hold seriously priced. The dollar held near a 21-month peak on December 2, the yen weakened past 161 per dollar, a level at which traders watch for intervention by Tokyo, and the 10-year Treasury yield was quoted at 5.00 percent. The STOXX 600 rose 0.6 percent for a fifth straight gain while Nasdaq futures fell about 1 percent, and spot gold rose 0.9 percent to $3,638.",
-      "plain": "A central bank raises interest rates to slow an economy down and bring inflation lower. Traders bet on those decisions, and the prices of those bets can be read as probabilities, which is what the 88 percent figure is. A higher US interest rate makes holding dollars pay more, so money moves into dollars and the currency rises, which is also why the Japanese yen is falling against it. The part that does not fit the story is gold going up while rates rise, which usually pushes it down.",
-      "why": "Nobody is pricing a pause, so the live question next week is the size of the increase rather than its direction, and that is a different conversation about inflation than the one held in the autumn.",
+      "headline": "Private hiring stayed weak in November and October was revised lower",
+      "body": "ADP reported on December 2 that private employers added 76,000 jobs in November, against estimates clustered between 75,000 and 80,000, and revised October down to 67,000 from 86,000. Education and health services added 40,000 and leisure and hospitality 18,000, while manufacturing and professional and business services each shed 5,000; base pay rose 3.3% from a year earlier. The government's payrolls report is due Friday, December 4, with forecasts near 90,000, and the Fed meets December 8 and 9 with markets pricing a quarter-point rise to 4.00% to 4.25%.",
+      "plain": "ADP runs payroll for a large share of US companies, so it counts paychecks before the government can. 76,000 jobs sounds respectable, but in a workforce of roughly 160 million it is barely above replacement. The strange part is the combination: the Fed is expected to raise rates next week even though hiring is slowing, because prices still climb faster than its 2% target. Raising rates deliberately slows the economy, so the Fed is cooling a job market that is already cooling.",
+      "why": "Almost all of November's job growth came from health care and hospitality, so a rate rise would land hardest on the sectors that are already shedding workers.",
       "sources": [
         {
-          "outlet": "Reuters via Investing.com",
-          "url": "https://ca.investing.com/news/economy-news/asian-stocks-bounce-while-dollar-climbs-on-hawkish-fed-bets-4989446"
+          "outlet": "Fox Business",
+          "url": "https://www.foxbusiness.com/economy/private-sector-added-76000-jobs-november-below-expectations-adp-says"
         },
         {
-          "outlet": "MarketScreener",
-          "url": "https://www.marketscreener.com/news/dollar-holds-near-21-month-high-on-fed-bets-as-yen-breaches-160-ce7851dcdb81f721"
+          "outlet": "UPI",
+          "url": "https://www.upi.com/Top_News/US/2026/12/02/adp-national-employment-report-job-gains-november-2026/4191796230201/"
         },
         {
-          "outlet": "FXStreet",
-          "url": "https://fxstreet.com/news/united-states-dollar-index-steadies-above-10450-as-traders-await-us-jobs-data-202612020418"
+          "outlet": "StockTitan",
+          "url": "https://www.stocktitan.net/news/ADP/adp-national-employment-report-private-sector-employment-increased-48b3ind5pqi6.html"
         }
       ]
     },
     {
       "slot": 4,
       "category": "Healthcare",
-      "headline": "Average ACA silver premiums rise 14 percent for 2027, with increases in 48 states",
-      "body": "A LendingTree analysis released December 1 put the average monthly silver-plan premium for a 40-year-old at $856 before subsidies for 2027, up 14 percent from $752, with increases in 48 states and Washington DC and declines only in Iowa and Arkansas. Delaware rose most, 25 percent to $950; Vermont is highest at $1,433. KFF's analysis of CMS filings puts the average increase nearer 13 percent and projects marketplace enrollment falling by about 5 million; enrollment had already dropped to 19.2 million in February 2026, 12 percent below a year earlier, after enhanced federal premium tax credits expired. Open enrollment closes December 15 for coverage starting January 1.",
-      "plain": "The Affordable Care Act marketplace is where Americans without job-based insurance buy a plan, and \"silver\" is the mid-tier option whose price sets how large everyone's subsidy is. Most buyers do not pay the full sticker price, so a 14 percent rise in the sticker is not a 14 percent rise in most bills. What makes this round bite is that the extra federal subsidies added in 2021 have expired, so the published increase now lands much closer to what people actually pay. Enrollment already fell by about 12 percent once, before this increase.",
-      "why": "Everyone who drops coverage over the next two weeks still gets sick, so the cost moves from premiums onto hospital uncompensated-care balance sheets rather than disappearing.",
+      "headline": "The FDA approved the strongest oral version of semaglutide yet",
+      "body": "Novo Nordisk announced on December 2 that the FDA approved a 25 mg dose of its Ozempic pill for adults with type 2 diabetes, with an added indication for reducing major cardiovascular events in high-risk patients. In the PIONEER PLUS trial, the 25 mg dose lowered HbA1c by 1.9 percentage points at week 52 against 1.5 points for the 14 mg dose, and cut weight by 7.0 kg against 4.5 kg. Novo plans a US launch in January 2027 and says the pill will be covered on all Medicare Part D plans.",
+      "plain": "Semaglutide imitates a gut hormone that tells the brain you are full and helps the body handle sugar. It is a peptide, a short chain of amino acids, and stomach acid destroys peptides, which is why the original is injected. Novo's pill uses an additive that shields the drug long enough to be absorbed, but absorption is still poor, so the tablet needs a far larger dose to do the work of a small injection. This approval is that larger dose.",
+      "why": "Tablets are much cheaper to make and ship than injector pens, so a stronger oral dose moves the limit on GLP-1 supply away from factory capacity and toward price and insurance coverage.",
       "sources": [
         {
-          "outlet": "LendingTree via GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/01/3413393/0/en/aca-silver-premiums-rise-14-for-2027-with-increases-in-48-states.html"
+          "outlet": "Novo Nordisk",
+          "url": "https://www.globenewswire.com/news-release/2026/12/02/3414405/0/en/novo-s-ozempic-pill-the-only-oral-glp-1-peptide-for-adults-with-type-2-diabetes-now-fda-approved-in-a-higher-25-mg-dose.html"
         },
         {
-          "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/health/affordable-care-act-enrollment-projected-to-plunge-by-5-million-as-costs-spike-analysis-shows"
+          "outlet": "BioSpace",
+          "url": "https://www.biospace.com/press-releases/novos-ozempic-pill-the-only-glp-1-peptide-pill-for-adults-with-type-2-diabetes-now-fda-approved-in-higher-25-mg-dose"
         },
         {
-          "outlet": "MoneyGeek",
-          "url": "https://www.moneygeek.com/insurance/health/aca-premiums-2027/"
+          "outlet": "Benzinga",
+          "url": "https://www.benzinga.com/news/fda/26/12/63821355/novo-nordisk-expands-diabetes-portfolio-with-highest-dose-ozempic-pill"
         }
       ]
     },
     {
       "slot": 5,
-      "category": "Wildcard - International Affairs",
-      "headline": "Tankers strike sea mines leaving the Strait of Hormuz and Brent trades above $96",
-      "body": "Iran's Revolutionary Guards navy said three tankers struck sea mines on the night of December 1 while leaving the Strait of Hormuz, two catching fire, one near Oman's port of Khasab. Brent crude rose about 1.6 percent to roughly $96.30 a barrel on December 2 after jumping more than $4 the previous day. Kpler tanker-tracking data cited in the coverage put Middle East crude loadings just above 9 million barrels a day last week against 23.29 million in the week beginning October 12. No closure of the strait has been confirmed, and ING told clients \"we're unlikely to see significantly higher prices.\"",
-      "plain": "The Strait of Hormuz is a narrow sea passage at the mouth of the Gulf that a large share of the world's traded oil has to pass through. A sea mine is a cheap floating or tethered explosive; it does not have to sink many ships to make insurers reprice every voyage, which is the real mechanism here. The number that tells the story is not the oil price but the loading data: shipments out of the region have fallen by roughly 60 percent since October, so most of the disruption has already happened and the price has moved comparatively little.",
-      "why": "Loadings down by more than half with Brent still under $100 suggests buyers found other barrels, which is the sort of adaptation that makes the strait a weaker lever each time it is used.",
+      "category": "Wildcard - AI Industry",
+      "headline": "Nvidia's chief executive narrowed his denial about chips reaching China in written Senate testimony",
+      "body": "In prepared testimony released before his December 3 Senate Banking Committee hearing, Jensen Huang wrote that he “did not believe Megaspeed was diverting chips to China” and that Nvidia has not sold restricted chips to any customer it believed was diverting them. His written statement filed with the House on December 1 said that to his knowledge Megaspeed had not diverted chips, a claim about facts rather than belief. Representative Gregory Meeks said after Tuesday's closed-door session that Huang “admitted under oath that he now agrees that some NVIDIA chips had been diverted to China.”",
+      "plain": "The US bans sales of Nvidia's best AI chips to China, so the usual workaround is a buyer in a third country who resells them onward. Megaspeed is a Singapore cloud firm US prosecutors are examining. The grammar is the thing to notice. “Megaspeed did not divert chips” is a claim about the world that evidence can disprove. “I did not believe Megaspeed was diverting chips” is a claim about his own mind, which evidence cannot reach.",
+      "why": "Whether an export-control violation is criminal usually turns on what a seller knew or believed, so the change in wording tracks legal exposure rather than public relations.",
       "sources": [
         {
-          "outlet": "Reuters via Asharq Al-Awsat",
-          "url": "https://english.aawsat.com/business/5348042-oil-prices-extend-gains-shipping-attacks-strait-hormuz"
+          "outlet": "Fortune",
+          "url": "https://fortune.com/2026/12/03/jensen-huang-nvidia-senate-banking-committee-hearing-megaspeed-china/"
         },
         {
-          "outlet": "London South East",
-          "url": "https://www.lse.co.uk/news/oil-prices-rise-about-1-on-shipping-attacks-in-strait-of-hormuz-ks81fu08w8yraq5.html"
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/12/03/nvidia-ceo-jensen-huang-to-testify-publicly-as-us-chip-inquiry-widens"
         },
         {
-          "outlet": "EnergyNow",
-          "url": "https://energynow.com/2026/12/oil-prices-extend-rally-as-strait-of-hormuz-shipping-attacks-push-wti-above-87-and-brent-above-96/"
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
         }
       ]
     },
     {
       "slot": 6,
       "category": "Wildcard - International Affairs",
-      "headline": "Kushner tells senators Russia rejected a ceasefire and refused to stop bombing Ukrainian civilians",
-      "body": "In their first appearance before the Senate Foreign Relations Committee on the Ukraine negotiations, envoys Jared Kushner and Steve Witkoff gave a classified briefing of close to two hours, reported December 2. Kushner said the United States had asked for ceasefires, that Vladimir Putin rejected the initial push because he doubted a ceasefire would lead to a lasting settlement, and that Moscow had rebuffed US requests to stop bombing Ukrainian civilians. He nonetheless described \"very, very positive progress.\" Senator Chris Coons said it was \"the longest and the most detailed briefing I've had from any senior official in this administration and I would not say I learned a great deal.\"",
-      "plain": "A ceasefire means the shooting stops first and the terms get argued afterwards. Russia's stated objection is that it would rather settle the terms first, because a pause could freeze the war where it stands and leave Ukraine holding what it holds. That is why the two sides keep failing at the easiest-sounding step. The gap worth noticing is between what Kushner reported Russia refusing and how he characterised the talks: the refusals are specific, and the progress is not.",
-      "why": "The envoys are now describing a Russia that wants a permanent settlement while declining the smallest confidence-building step, and senators of both parties said in public they did not find the briefing informative.",
+      "headline": "Xi and Kim agreed to deepen cooperation on the first North Korean state visit to China since 1982",
+      "body": "Kim Jong Un concluded a state visit to China on December 3, the first by a North Korean leader since his grandfather Kim Il Sung in 1982. Xi Jinping said the talks produced “new and important common understandings” on maintaining high-level contacts and expanding practical cooperation, and told agencies on both sides to implement them. North Korean state media said the leaders pledged to defend each other's sovereignty and security, and no text of any agreement was published.",
+      "plain": "China is North Korea's main trading partner and the main reason sanctions on it have never fully bitten. A state visit is the most formal kind of trip, with the full honor guard and banquet, and the last one was 44 years ago. What is missing matters: no agreement was published, and analysts say the two still disagree about North Korea giving up nuclear weapons. This is a public alignment rather than a deal.",
+      "why": "Beijing choosing this moment for maximum ceremony with Pyongyang suggests it is less concerned about the cost in Washington than it was a year ago.",
       "sources": [
         {
-          "outlet": "France 24",
-          "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks"
+          "outlet": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/02/Kim-Jong-Un-Xi-Jinping-summit-China-North-Korea-Beijing/3151796201243/"
         },
         {
-          "outlet": "Kyiv Independent",
-          "url": "https://kyivindependent.com/trumps-ukraine-negotiators-face-bipartisan-pushback-during-closed-door-senate-briefing"
+          "outlet": "US News",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-03/takeaways-from-north-korean-leader-kims-second-and-third-days-in-china"
         },
         {
-          "outlet": "MS NOW",
-          "url": "https://www.ms.now/news/russia-has-rebuffed-u-s-calls-to-stop-bombing-ukrainian-civilians-kushner-says"
+          "outlet": "Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/2/china-north-korea-draw-closer-xi-kim-agree-deepen-cooperation/"
         }
       ]
     },
     {
       "slot": 7,
       "category": "Wildcard - AI Industry",
-      "headline": "OpenAI struggles to fill a scaled-back $20 billion round at a $1.25 trillion valuation",
-      "body": "The Financial Times reported that OpenAI, which in September sought $30 billion at a valuation of at least $1.4 trillion, has cut the round to as much as $20 billion at $1.25 trillion and given investors more time, after lukewarm demand. Reports differ on commitments so far: the FT's figure is about $11 billion, CNBC's about $15 billion. Coverage attributes the hesitation partly to Anthropic's listing, expected near $2 trillion, priced at $1.5 trillion and trading around $1.4 trillion, and partly to OpenAI's losses, with one report citing $13.5 billion in a quarter. OpenAI has not commented, and the figures trace to anonymous sources rather than filings.",
-      "plain": "A private company's valuation is whatever its newest investors agree to pay, so it is a negotiated number rather than a measured one. Once a comparable company lists on a public exchange, anyone can see what buyers and sellers actually settle on each day, and that price becomes the benchmark the private company is measured against. Anthropic listing below its early expectations is what gave OpenAI's prospective investors a reason to push back. Treat the specific amounts raised as unconfirmed: the two outlets reporting them differ by $4 billion.",
-      "why": "A private valuation is a claim and a share price is a measurement, and this is the first AI funding round being argued against a measurement.",
+      "headline": "Character.AI's app and 21 million user accounts sold at bankruptcy auction for $24.7 million",
+      "body": "Character.AI said on December 2 that Smirks and Pangs Acquisition LLC, a new company backed by Octave Fund I, won its consumer platform, models and user accounts at a court-supervised auction with $24.7 million in cash, against a $10 million opening bid. Forty-two state attorneys general objected, arguing a buyer would not be bound by Character.AI's privacy policy and that users had been told their data would not be sold. The records cover roughly 21 million US accounts, more than 2.1 million of them minors' accounts, which Character.AI has since said are excluded; Judge Brendan Shannon considers approval on December 7.",
+      "plain": "When a company goes bankrupt, a court sells what it owns to pay what it owes, and a user database counts as property. Character.AI let people hold long, often personal conversations with AI characters. A stalking-horse bid is a low opening offer arranged in advance to set a floor. The attorneys general are not arguing that selling data is illegal, but that a privacy promise does not transfer: the buyer inherits the files, not the pledge made about them.",
+      "why": "The December 7 ruling will settle in practice whether a privacy policy survives the company that wrote it, which applies to every consumer AI startup that does not make it.",
       "sources": [
         {
-          "outlet": "The Next Web",
-          "url": "https://thenextweb.com/news/openai-20-billion-funding-round-struggles"
+          "outlet": "Reuters via The Star",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/03/characterai-to-sell-app-and-ongoing-business-for-247-million-cash"
         },
         {
-          "outlet": "Investing.com",
-          "url": "https://investing.com/news/stock-market-news/openai-struggles-to-close-20-bln-round-as-investors-fret-over-valuation--report-93CH-5057498"
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
         },
         {
-          "outlet": "Tech Funding News",
-          "url": "https://techfundingnews.com/openai-struggles-to-close-20b-round-at-1-25t-valuation-after-anthropic-ipo/"
+          "outlet": "Fortune",
+          "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/"
         }
       ]
     },
     {
       "slot": 8,
-      "category": "Wildcard - AI Industry",
-      "headline": "All three leading AI labs asked for limits on frontier AI, and disagree on who enforces them",
-      "body": "Axios reported on December 2 that Anthropic, OpenAI and Google DeepMind have all now called for constraints on frontier AI development, and that they disagree on the mechanism. Dario Amodei's essay \"We Must Pace the Frontier, Part 2\" asks Congress for mandatory risk assessments, independent audits, evaluators stationed inside the labs and a 60-to-90-day waiting period before a new model may be used to develop the next. Sam Altman and Greg Brockman published a statement on November 30 proposing \"evolving limits on how smart superintelligence becomes relative to people\"; TechCrunch noted it names no role for government and no enforcement. Demis Hassabis has backed a global agreement built on humans retaining control.",
-      "plain": "A frontier model is the most capable system a lab has built, and labs now use their own models to help design the next one, which is what compresses the time between generations. Anthropic wants a legal brake a regulator can pull; OpenAI wants the labs to agree among themselves; Google wants a treaty between governments. Those three answers are not variations on one proposal, they are a disagreement about who gets to say no. Nothing proposed here is binding today, and none of it obliges a competitor that declines to sign up.",
-      "why": "The industry has conceded the premise that someone should be able to stop it, which moves the fight to who writes the rule, and the three proposals put that power in three different places.",
+      "category": "Wildcard - Healthcare",
+      "headline": "The House passed deadlines for Medicare Advantage prior authorization decisions",
+      "body": "The House passed the Improving Seniors' Timely Access to Care Act, H.R. 3514, on December 2, requiring Medicare Advantage plans to accept prior authorization requests electronically, answer standard requests within seven days and urgent ones within 72 hours. It would take effect for plan years beginning January 1, 2029. The bill had more than 290 cosponsors and cleared the Energy and Commerce Committee 45-0; the House passed the same measure unanimously in 2022 and the Senate never brought it to a vote.",
+      "plain": "Prior authorization means your insurer must agree to a treatment before it will pay, so a doctor's order alone is not enough. Medicare Advantage is the private-insurer version of Medicare, now covering more than half of everyone on the program, and it uses prior authorization far more than traditional Medicare does. The bill does not say what insurers must approve, only that they must answer by a deadline. Nothing changes until 2029.",
+      "why": "The bill regulates the clock rather than the decision, which is why insurers back it and why its real test is whether the Senate moves it at all this time.",
       "sources": [
         {
-          "outlet": "Axios",
-          "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea"
+          "outlet": "Modern Healthcare",
+          "url": "https://www.modernhealthcare.com/politics-regulation/mh-house-medicare-advantage-prior-authorization-bill-passed/"
         },
         {
-          "outlet": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+          "outlet": "Becker's Hospital Review",
+          "url": "https://www.beckershospitalreview.com/finance/house-passes-medicare-advantage-prior-authorization-reform-bill/"
+        },
+        {
+          "outlet": "AMA",
+          "url": "https://www.ama-assn.org/press-center/ama-press-releases/ama-hails-house-passage-prior-auth-bill-urges-senate-do-same"
         }
       ]
     },
     {
       "slot": 9,
       "category": "Technology",
-      "headline": "Canada says hackers using AI tools breached its military export permit system",
-      "body": "Global Affairs Canada took NEXCOL, the system through which Canadian companies apply for permits to export military, dual-use and strategic goods, offline on November 25 after discovering an intrusion, and restored it on November 28. Foreign Affairs Minister Anita Anand attributed the breach to malicious cyber threat actors using AI-enabled tools and said the activity had run for weeks across federal networks. The scale became public this week and the accounts conflict: the National Post reported at least 125,000 files taken, while The Bureau reported Ottawa has not said whether any data was removed, so the figure is unconfirmed.",
-      "plain": "An export permit application is a detailed description of a weapons-related or sensitive product, who is buying it and where it is going, filed by the company that makes it. A database of those filings is a map of a country's defence supply chain, which is why this system is a target even though it holds no classified military plans. \"AI-enabled\" here means the attackers used models to do reconnaissance and write code faster, not that an AI acted alone. Whether anything was actually copied is still disputed between the government and the reporting.",
-      "why": "The exposure is not Canada's but its suppliers' and customers', because an export-permit file names both ends of a transaction that the parties usually keep quiet.",
+      "headline": "China tested a satellite-attacking weapon in low-Earth orbit in October",
+      "body": "Reuters reported on December 1, citing four people familiar with the matter, that China tested a weapon in low-Earth orbit in late October capable of attacking satellites with missiles or other physical projectiles, and that the test created no debris. A Pentagon official confirmed the department was aware of a Chinese space weapon test but gave no timing or detail, while China's foreign ministry said it “always adheres to the peaceful use of outer space.” Trump said the US is “leading the way” in space and is also testing space weapons.",
+      "plain": "Low-Earth orbit is a few hundred kilometres up, where most satellites sit, including those carrying military communications and weather data. Destroying one the old way scatters thousands of fragments that stay up for years and threaten everything else, including the attacker's own satellites. The detail that matters is that this test made no debris, which points to a weapon built to be used rather than demonstrated. The core facts come from anonymous sources; the Pentagon confirmed only that a test happened.",
+      "why": "A debris-free anti-satellite weapon removes the main practical reason not to use one, which is why both governments are now admitting to capabilities they previously left unmentioned.",
       "sources": [
         {
-          "outlet": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
+          "outlet": "Reuters via US News",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-01/exclusive-china-tested-new-space-weapon-in-orbit-in-october-sources-say"
         },
         {
-          "outlet": "National Post via Yahoo",
-          "url": "https://ca.news.yahoo.com/hackers-stole-least-125-000-181023013.html"
+          "outlet": "RTE",
+          "url": "https://www.rte.ie/news/world/2026/1202/1601407-china-space-weapon/"
         },
         {
-          "outlet": "The Bureau",
-          "url": "https://www.thebureau.news/p/hackers-using-ai-tools-breached-canadas"
+          "outlet": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/03/2003868791"
         }
       ]
     },
     {
       "slot": 10,
       "category": "Trump News",
-      "headline": "A judge orders Trump deposed in the $10 billion case Trump filed himself, rejecting the Secret Service excuse",
-      "body": "On December 1, Judge Jeffrey Kuntz of the Southern District of Florida ordered that Trump's deposition in Trump v. British Broadcasting Corporation, the $10 billion defamation suit Trump brought over the BBC's Panorama edit of his January 6 speech, be completed by close of business on January 22, 2027, and ordered both sides into his Fort Lauderdale courtroom on December 15 to fix the time and place. Kuntz rejected the argument that the Secret Service controlled the scheduling, writing that the court is confident Trump dictates his own schedule, not the Secret Service or his lawyer, while adding that the presidency is due \"high respect\" that should inform the \"timing and scope of discovery.\" A deposition set for October 16 did not go ahead. The BBC filed that Trump had defied the order to name a date; his attorney responded that he has \"repeatedly committed to making himself available for deposition between January 11-22, 2027.\"",
-      "plain": "A deposition is sworn questioning under oath before a trial, and in a defamation case the person suing has to sit for one, because his own account is the evidence. Trump chose to file this case, which is what makes the scheduling fight awkward: the delay runs against his own claim. The judge's order turns on a narrow factual point, that the president rather than his security detail decides where he goes, and the Secret Service argument failed on that. Note the distinction: this is a scheduling order, not a ruling on whether the BBC defamed him.",
-      "why": "Discovery has now slipped past the original trial-track dates in a case the plaintiff controls entirely, and he could end it at any time by dropping it.",
+      "headline": "Congress sent Trump a second Epstein files law, written because his Justice Department withheld records under the first one",
+      "body": "The House passed the Epstein Files Transparency Act II by 419 votes to 4 on December 1 and the Senate passed it by unanimous consent on December 2, sending it to Trump, who signed the original transparency act in November 2025. The new bill lets state attorneys general, survivors and members of Congress sue the Justice Department, and bars it from invoking deliberative process, attorney-client, work-product or law-enforcement privilege to withhold Epstein records, after lawmakers and survivors said it withheld files and over-redacted what it released. The department says it released about 3 million pages and the remaining roughly 6 million documents are duplicative, privileged or contain victim information; asked whether Trump would sign, White House spokeswoman Lauren Bis did not answer directly.",
+      "plain": "A law passed in November 2025 ordered the Justice Department to publish its Epstein files. It released millions of pages but blacked out parts and held others back, citing legal privilege and victim privacy; members of Congress and Epstein's victims said it was concealing material. The new bill strips away the specific excuses the department used and lets people sue it. The margins are the story: 419 to 4, then no objection at all in the Senate, means Trump's own party wrote the rebuke.",
+      "why": "A 419-4 House margin is well past the two-thirds needed to override a veto, so the only choice left to Trump is whether to sign a bill he has not endorsed or be overridden on it.",
       "sources": [
         {
-          "outlet": "Law and Crime",
-          "url": "https://lawandcrime.com/high-profile/trump-defied-judges-clear-order-to-pick-specific-deposition-date-making-discovery-hearing-necessary-court-filing/"
+          "outlet": "The Hill",
+          "url": "https://thehill.com/homenews/house/6252409-house-passes-epstein-transparency-act-ii/"
         },
         {
-          "outlet": "CourtListener docket 1:25-cv-25894",
-          "url": "https://www.courtlistener.com/docket/72040010/trump-v-british-broadcasting-corporation/?order_by=desc"
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138"
         },
         {
-          "outlet": "NBC News",
-          "url": "https://www.nbcnews.com/politics/donald-trump/trump-sit-deposition-10-billion-defamation-lawsuit-bbc-jan-6-rcna605034"
+          "outlet": "Time",
+          "url": "https://time.com/article/2026/12/02/epstein-files-transparency-act-ii-house-senate-passed"
         }
       ]
     }
