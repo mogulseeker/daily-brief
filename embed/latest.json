@@ -1,138 +1,226 @@
 {
-  "date": "2026-12-07",
-  "dateLabel": "Monday, December 7, 2026",
-  "generated": "2026-12-07T13:12:47Z",
+  "date": "2026-12-08",
+  "dateLabel": "Tuesday, December 8, 2026",
+  "generated": "2026-12-08T13:16:56Z",
   "tldr": [
-    "The NSA asked Google, OpenAI and Anthropic to pause AI cryptography research, and all three complied.",
-    "A US aircraft disabled a tanker running the Iran blockade; Tehran says it is ready to break through.",
-    "The Fed is expected to hike to 4.00%-4.25% Wednesday even though payrolls fell 6,000 in November.",
-    "Lilly's retatrutide beat Zepbound head-to-head, 25.7% versus 20.3% weight loss at 80 weeks.",
-    "The Attorney General says there is no evidence Nvidia or Jensen Huang committed a crime.",
-    "Israel killed Nafez Sbeih, head of Hamas's military wing and the fifth commander killed since October 2023.",
-    "Zelensky urged a tougher US line as the CIA said Putin will not deal before spring.",
-    "Gambia's Adama Barrow won a third term with 39.3% against a split opposition.",
-    "Eutelsat started replacing its 669-satellite OneWeb constellation, riding a SpaceX rocket to do it.",
-    "Trump demanded a \"GIANT\" rate cut and said there is no inflation, two days before his own Fed chair is expected to hike."
+    "Microsoft asked Congress for an AI safety law letting the government test frontier models and block dangerous releases.",
+    "Qatar blamed Iran for setting its LNG carrier Umm Slal on fire in the Strait of Hormuz, the second gas tanker hit in a week.",
+    "China's November exports rose 30.2% and imports 41.8%, taking the 11-month trade surplus to a record $1.16 trillion.",
+    "Moderna's mRNA Ebola vaccine entered a pivotal efficacy trial in Congo, where the outbreak has killed nearly 6,000.",
+    "The AfD's Ulrich Siegmund was elected premier of Saxony-Anhalt, the first far-right head of a German state since 1945.",
+    "CBS reported that two clauses of Nvidia's 2020 agreement with Beijing stayed hidden from Washington until last week.",
+    "Tesla and SpaceX called off the largest merger ever attempted after failing to agree on valuation; Tesla fell 9%.",
+    "Denali's brain-penetrating enzyme therapy hit its endpoint in Sanfilippo syndrome, cutting a key biomarker over 90%.",
+    "Britain set May 26, 2027 as the day social media closes to under-16s, with fines up to 10% of global revenue.",
+    "Officials plan to pay for Trump's triumphal arch with $300 million of TikTok settlement money; he says he is entitled to it."
   ],
   "items": [
     {
       "slot": 1,
       "category": "AI Industry",
-      "headline": "The NSA asked the three biggest AI labs to stop cryptography research, and they stopped",
-      "body": "Reuters reported Sunday that the National Security Agency asked Google, OpenAI and Anthropic to halt AI-powered cryptography research while it weighs formal restrictions, and that all three complied - Anthropic in October, Google in November. Rules under consideration include security clearances for sensitive work and limits on how commercial users probe cryptographic algorithms. The request followed a December 5 joint statement in which OpenAI and Anthropic said unreleased models had found weaknesses in internet cryptography; they pulled their post-quantum migration target forward to mid-2027 from \"several years out,\" and eight companies including Amazon, Apple, Cloudflare, Google, Microsoft and Oracle urged organizations to migrate \"as soon as possible.\" The NSA called the threat \"significant.\" A joint CISA and White House statement said recent advances \"do not present an immediate and widespread threat.\" The New York Times reported the same NSA request; none of the companies confirmed details on the record.",
-      "plain": "Nearly everything private online - bank logins, messages, medical records - is locked by math problems that are quick to check and extremely slow to solve. Researchers pointed their newest unreleased AI models at those problems and the models found cracks. The NSA, the agency that both guards American codes and breaks other countries', asked the labs to stop looking, and they agreed. Two arms of the same government then publicly disagreed about how urgent the danger is. Nothing has been independently verified: the labs have not published what they found.",
-      "why": "Three private companies just accepted informal government control over a research area with no law requiring it, which sets the template for how the next frontier capability gets handled.",
+      "headline": "Microsoft asked Congress to let the government test frontier AI models and stop dangerous ones",
+      "body": "Microsoft president Brad Smith published a white paper Tuesday, \"AI Safety Can't Wait,\" asking Congress to pass bipartisan AI safety legislation in the first half of 2027. Its core is mandatory government testing of models at what Microsoft calls the \"true frontier\" before release, with legal authority to delay or halt a launch and order added safeguards. Smith named the UK's AI Security Institute as the template and called for a new federal agency to run it. The package also seeks legal limits on the most dangerous capabilities, know-your-customer duties for cloud compute providers, and incident preparedness. Models below the frontier, \"including in the vital open-weight ecosystem,\" would be exempt.",
+      "plain": "Microsoft sells much of the computing power AI models run on and is OpenAI's largest backer. Today a lab decides for itself when a model is safe to publish. Microsoft wants the most powerful ones certified by a government body first, the way a new aircraft is, and wants that body able to say no. Note the exemption: smaller and freely downloadable models are excluded, so the burden falls on a few large rivals rather than most of the market.",
+      "why": "The largest seller of AI computing is asking for a licensing-style gate on model releases, which moves the argument from whether to regulate frontier AI to who holds the stop button.",
       "sources": [
-        {"outlet": "CNBC (Reuters)", "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"},
-        {"outlet": "Fortune", "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/"}
+        {
+          "outlet": "GeekWire",
+          "url": "https://www.geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases/"
+        },
+        {
+          "outlet": "Quartz",
+          "url": "https://qz.com/microsoft-congress-ai-safety-law-halt-model-releases-120826"
+        },
+        {
+          "outlet": "The Seattle Times",
+          "url": "https://www.seattletimes.com/business/microsoft/evading-human-control-microsoft-calls-on-feds-to-regulate-ai/"
+        }
       ]
     },
     {
       "slot": 2,
       "category": "International Affairs",
-      "headline": "A US aircraft disabled a tanker running the Iran blockade as talks stalled",
-      "body": "CENTCOM said a US aircraft struck the Angola-flagged tanker M/T Fogas with precision munitions in the Gulf of Oman on Sunday after its crew repeatedly ignored warnings. No injuries were reported. The vessel had departed an Iranian port and had evaded US forces several times. Since July, US forces say they have redirected 166 commercial vessels, disabled seven, and prevented more than $35 billion in Iranian crude exports. Mohsen Rezaei of Iran's Supreme National Security Council said, \"We have prepared ourselves to break the blockade.\" At the Doha Forum, Iran's foreign minister said there is no military solution and Washington could return to talks; the Arab League's secretary general said he expects the war to grow more violent first. CENTCOM separately said a US F-16 went down near Oman on Friday after being mistakenly targeted by another American aircraft; the pilot was recovered.",
-      "plain": "The United States is using warships and aircraft to stop oil tankers from leaving Iran, which is how Iran earns most of its money. One tanker tried to slip out anyway and ignored radio warnings, so an American plane hit it with guided weapons until it could no longer move. Nobody was hurt. Iran has now said publicly that it is preparing to force its way through. Separately, an American fighter jet was shot down by another American aircraft by mistake, which tells you how crowded that airspace has become.",
-      "why": "A blockade holds only while the other side declines to test it, and Iran has now said on the record that it intends to.",
+      "headline": "Qatar blamed Iran for setting one of its gas tankers on fire in the Strait of Hormuz",
+      "body": "The UK Maritime Trade Operations centre said an LNG carrier was struck by an unidentified projectile Monday about nine nautical miles from Khasab, Oman, while outbound through the Strait of Hormuz, and caught fire. The crew were unhurt. Qatar's foreign ministry identified the ship as the Nakilat-owned Q-Max carrier Umm Slal, condemned the targeting \"in the strongest terms,\" told Iran to cease hostilities against neighbouring countries, and said Qatar \"reserves the right to take all necessary measures.\" Iran's navy said a tanker caught fire after hitting a mine and did not name the vessel. It is the second LNG carrier struck in a week, after the Liberian-flagged Glasgow on December 2.",
+      "plain": "Qatar is one of the largest exporters of liquefied natural gas, gas chilled until it pours like a liquid so ships can carry it, and nearly all of it leaves through the Strait of Hormuz, a narrow channel at the mouth of the Gulf. Qatar has also been the main go-between trying to restart US-Iran talks. The country carrying messages between the two sides now says one of them set its ship alight; Iran says a mine did it. Neither has published evidence.",
+      "why": "Doha is the mediator both Washington and Tehran have been relying on, and a mediator that has been attacked has to choose between that role and its own security.",
       "sources": [
-        {"outlet": "The Hill", "url": "https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/"},
-        {"outlet": "Fox News", "url": "https://www.foxnews.com/world/us-strikes-iran-linked-tanker-gulf-oman-crew-repeatedly-ignores-blockade-warnings"}
+        {
+          "outlet": "The National",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/08/qatar-accuses-iran-of-hitting-lng-tanker-in-gulf/"
+        },
+        {
+          "outlet": "gCaptain",
+          "url": "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/"
+        },
+        {
+          "outlet": "The Maritime Executive",
+          "url": "https://maritime-executive.com/article/lng-carrier-burns-in-strait-of-hormuz"
+        }
       ]
     },
     {
       "slot": 3,
       "category": "Economics",
-      "headline": "The Fed is expected to raise rates Wednesday even though the economy lost jobs last month",
-      "body": "All 93 economists in a Reuters poll expect the Federal Open Market Committee to lift its benchmark rate a quarter point to 4.00%-4.25% when its final 2026 meeting ends December 9. The November jobs report, released December 4, showed payrolls fell by 6,000 against forecasts of an 86,000 to 90,000 gain, and September and October were revised down by a combined 78,000. Unemployment slipped to 4.0% from 4.1%, but mainly because roughly 180,000 people left the labor force. Core PCE inflation ran 3.3% in October, up from 3.1% in September, and the Cleveland Fed's nowcast puts November CPI near 3.9%. The 10-year Treasury yield sat near 5.02% Monday and the dollar index held close to a 21-month high. November CPI is published December 10.",
-      "plain": "The Federal Reserve sets the interest rate that feeds into mortgages, car loans and credit cards. It raises that rate to cool rising prices and cuts it to encourage hiring. Right now prices are rising too fast and hiring has stopped, so either lever makes one problem worse. The Fed has chosen to fight prices. The unemployment rate fell, which sounds like good news, but it fell because about 180,000 people stopped looking for work, not because they found jobs.",
-      "why": "The Fed is signaling it will accept a weaker job market to get inflation down, a different bet than the one it made two years ago.",
+      "headline": "China's exports jumped 30% in November and its imports jumped faster still",
+      "body": "Customs data published Tuesday showed November exports up 30.2% from a year earlier to $429.73 billion and imports up 41.8% to $312.19 billion, the fastest import growth since May 2021. The monthly surplus of $117.54 billion fell short of the roughly $120.7 billion expected, but the January-November surplus hit a record $1.16 trillion, on pace to pass last year's $1.19 trillion. Exports to the United States rose 40.2% to $47.4 billion. Imports under processing trade, where parts come in to be assembled and shipped back out, rose 68.6%. Domestic car sales fell 23.1% while automotive exports rose 46.7%.",
+      "plain": "A trade surplus means a country sells more abroad than it buys, and China's is the largest any country has recorded. The import jump looks like Chinese shoppers spending, but the detail says otherwise: most of it is parts factories bring in, assemble and ship straight back out, so it is export demand counted twice. The number that does not fit is cars. Sales inside China fell 23% while car exports rose 47%, so foreign buyers are carrying the industry.",
+      "why": "Growth this dependent on selling abroad while households spend less at home is the pattern that invites tariffs, which is why the Politburo promised more proactive fiscal support a day earlier.",
       "sources": [
-        {"outlet": "The Washington Post", "url": "https://www.washingtonpost.com/business/2026/12/06/fed-expected-raise-rates-again-putting-warsh-odds-with-trump/"},
-        {"outlet": "Morningstar", "url": "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts"}
+        {
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/12/08/chinas-exports-surge-nearly-a-third-as-trade-surplus-nears-another-record"
+        },
+        {
+          "outlet": "Global Times",
+          "url": "https://www.globaltimes.cn/page/202612/1375837.shtml"
+        }
       ]
     },
     {
       "slot": 4,
       "category": "Healthcare",
-      "headline": "Lilly's next obesity drug beat its own Zepbound in the first head-to-head trial",
-      "body": "Eli Lilly said Monday that retatrutide produced 25.7% average weight loss at 80 weeks versus 20.3% for Zepbound in TRIUMPH-5, a Phase 3 trial of 863 adults with class 2 or 3 obesity. Among participants without type 2 diabetes the figures were 28.9% against 23.5%; with diabetes, 22.8% against 17.3%. Half the retatrutide group, 50.0%, finished treatment below a BMI of 30, compared with 32.7% on Zepbound. Tolerability was worse: 7.9% discontinued retatrutide for side effects versus 3.9% on Zepbound, and dysesthesia - abnormal tingling or burning sensations - occurred in 9.1% versus 2.6%. Lilly plans to file for FDA approval in obesity in the first quarter of 2027. These are topline company figures; full results go to a medical meeting and a peer-reviewed journal later.",
-      "plain": "Zepbound is today's best-selling weight-loss injection; retatrutide is Lilly's next one, and it acts on three hunger-and-metabolism signals instead of two. In the first trial pitting them directly against each other, the newer drug removed about five percentage points more body weight. The catch sits in the side effects: twice as many people quit the new drug, and roughly one in eleven reported strange tingling or burning in the skin. Every number here comes from Lilly's own press release rather than a published paper.",
-      "why": "A drug that drops half of severely obese patients below the obesity threshold shifts the goal from weight management to remission, and it raises the bar every rival now has to clear.",
+      "headline": "Moderna's mRNA Ebola vaccine entered a pivotal trial in the middle of Congo's outbreak",
+      "body": "CEPI, the coalition funding the work, said the first participants received Moderna's mRNA-1469 on Monday in Bunia, in Congo's Ituri province, making it the third arm of Tumaini, a randomised, blinded, active-controlled trial that vaccinates the contacts of confirmed cases. The other arms are Merck's licensed Ervebo and Oxford's ChAdOx1 BDBV, which began efficacy testing on November 30. The outbreak of Bundibugyo ebolavirus had passed 12,100 confirmed cases and nearly 6,000 deaths as of that date, and results are not expected until early 2027. Moderna has pledged at least 500,000 doses at preferential pricing for poorer countries if approved; Medecins Sans Frontieres said those terms should be fixed now.",
+      "plain": "Ebola is a family of species, not one virus, and the single licensed vaccine protects against the Zaire species. This outbreak is Bundibugyo, a different species, so the existing shot may not help. The trial finds each confirmed patient and vaccinates the people around them, which is the only way to measure a vaccine while an epidemic is running. Nearly 6,000 deaths already makes this the deadliest Ebola outbreak since West Africa in 2014-16. No evidence any of the three shots works is expected before next year.",
+      "why": "This is the first real test of whether mRNA, which can be redesigned in weeks, can be aimed at a new Ebola species fast enough to change an outbreak already under way.",
       "sources": [
-        {"outlet": "Eli Lilly", "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs"},
-        {"outlet": "HCPLive", "url": "https://www.hcplive.com/view/triumph-5-retatrutide-tops-tirzepatide-on-weight-loss-in-obesity"}
+        {
+          "outlet": "CEPI",
+          "url": "https://cepi.net/bundibugyo-ebolavirus-vaccine-trial-drc-expands-include-modernas-investigational-candidate"
+        },
+        {
+          "outlet": "MSF Access Campaign",
+          "url": "https://msfaccess.org/msf-responds-cepis-announcement-modernas-mrna-vaccine-candidate-entering-tumaini-trial"
+        },
+        {
+          "outlet": "Gavi",
+          "url": "https://www.gavi.org/vaccineswork/can-two-new-vaccines-help-turn-tide-against-ebola-caused-bundibugyo-virus"
+        }
       ]
     },
     {
       "slot": 5,
-      "category": "Wildcard - AI Industry",
-      "headline": "The Attorney General says there is no evidence Nvidia or Jensen Huang committed a crime",
-      "body": "On Sunday's network interview programs, Attorney General Todd Blanche said the Justice Department has \"absolutely\" no evidence that Nvidia or chief executive Jensen Huang broke the law, while saying he would reassess if that changed. The investigation targets Megaspeed, a Singapore-based Nvidia cloud partner that Reuters reported booked $13.3 billion in contracts for AI hardware subject to US export controls on China. DOJ sent Nvidia subpoenas in recent weeks as a witness rather than a target, and took over the Commerce Department's Megaspeed investigation in November. Blanche's wording is narrower than President Trump's claim that Huang had been \"exonerated\" after a thorough investigation; Blanche said the case is not an investigation into Nvidia and that the company is \"certainly\" part of it. Huang and general counsel Tim Teter testified on Capitol Hill last week. Nvidia says it cooperates with all government requests.",
-      "plain": "The United States bars Nvidia from selling its most powerful AI chips to China. Prosecutors suspect a Singapore company bought those chips legally and then funneled the computing power to Chinese customers anyway. Nvidia has been ordered to hand over records as a witness, which is not the same as being accused of anything. The President said Nvidia's chief executive had been cleared; his own Attorney General then said, more carefully, that there is no evidence of a crime today and that this could change. Those are two different statements.",
-      "why": "Export controls only bite if someone is actually prosecuted for breaking them, and this case is being built around the buyer rather than the seller.",
+      "category": "Wildcard - International Affairs",
+      "headline": "The AfD took control of a German state government for the first time",
+      "body": "Saxony-Anhalt's parliament elected the AfD's Ulrich Siegmund state premier on Tuesday with 44 votes in a second-round secret ballot, two more than he needed. The AfD holds 39 of the chamber's 83 seats, so at least five members of other parties voted for him. The party won 43.8% in the September 6 state election, its best result in any German state, while the CDU, which had governed there for 24 years, fell to 17.2% from 37.1% in 2021. Hecklers interrupted the session and protesters rallied outside. The state's domestic intelligence office classifies the AfD's Saxony-Anhalt branch as right-wing extremist, which the party rejects. Siegmund is the first far-right head of a German state government since 1945.",
+      "plain": "Germany's 16 states are not symbolic: they run the police, the schools and much of the civil service, so a state premier controls real machinery. Every other party had promised never to govern with the AfD or help it into office, an arrangement German politics calls the firewall. The vote that broke it was secret, and the arithmetic shows at least five lawmakers who made that promise voted for him anyway. Nobody can identify which five, which is what a secret ballot is for.",
+      "why": "A refusal to cooperate holds only while it can be observed, and this vote showed it cannot be enforced wherever the ballot is anonymous.",
       "sources": [
-        {"outlet": "ABC News", "url": "https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442"},
-        {"outlet": "Fortune", "url": "https://fortune.com/2026/12/06/attorney-general-todd-blanche-nvidia-jensen-huang-china-spy-scandal-charges-criminal-evidence/"}
+        {
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/"
+        },
+        {
+          "outlet": "RTE",
+          "url": "https://www.rte.ie/news/world/2026/1208/1602118-germany-politics/"
+        },
+        {
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/12/08/saxony-anhalt-parliament-votes-on-afds-siegmund-as-state-premier-amid-protests"
+        }
       ]
     },
     {
       "slot": 6,
-      "category": "Wildcard - International Affairs",
-      "headline": "Israel killed the head of Hamas's military wing in a Gaza City airstrike",
-      "body": "The Israeli military said it killed Nafez Sbeih, commander of Hamas's armed wing, in an overnight strike on an apartment building in Gaza City carried out jointly with the Shin Bet domestic security agency. Prime Minister Benjamin Netanyahu said in a statement with his defense minister that they ordered the strike. Hamas's military wing confirmed Sbeih's death, said three of its commanders were also killed, and said Sbeih helped plan the October 7, 2023 attack. He is the fifth head of the group's military wing Israel has killed since then. Casualty counts differ: several outlets report six dead including two children and 12 injured, while others put the toll at eight, and Ynet cites Palestinian reports of five others killed. The strike came despite the ceasefire in effect since October 2025.",
-      "plain": "Hamas's armed wing is the part of the group that fights, and Israel has now killed five of its commanders in a row since the October 2023 attacks, each successor lasting less time than the one before. This one died in an apartment building in Gaza City, so people living in the building were killed too; the reported number of dead varies between five and eight depending on who is counting. A ceasefire has formally been in place for more than a year, which has not stopped strikes like this one.",
-      "why": "Hamas keeps filling the job faster than Israel can empty it, which is the heart of the argument over whether this campaign has a military endpoint.",
+      "category": "Wildcard - AI Industry",
+      "headline": "CBS reported that Nvidia's 2020 deal with Beijing kept two clauses from Washington",
+      "body": "CBS News, citing Chinese corporate and government filings, reported that the agreement Nvidia struck with Chinese regulators to clear its $6.9 billion purchase of Mellanox in 2020 obliged it to keep supplying GPU accelerators to Chinese customers and included a clause on not bringing Mellanox technology to the United States. Two of the seven clauses were marked confidential by the Chinese regulator and stayed hidden until last week, when chief executive Jensen Huang acknowledged a \"non-public\" agreement. Filings show that in May 2024 Greattown, majority-owned by a Chinese state fund, assembled a cluster of roughly 1,000 Nvidia H800 chips. Nvidia says it has always complied with export rules.",
+      "plain": "Mellanox makes the networking gear that ties thousands of chips into one machine. The reporting does not say banned top-end chips reached Chinese state firms; it says those firms paired legally available weaker chips with very fast networking to do work the export rules were meant to prevent. This is a documents story, not a verdict: no court or agency has found a violation, and the attorney general said over the weekend there is no evidence Nvidia or Huang committed a crime.",
+      "why": "Export controls assume Washington knows what its own companies agreed to abroad, and these filings suggest two clauses it had never seen.",
       "sources": [
-        {"outlet": "CBC", "url": "https://www.cbc.ca/news/world/hamas-leader-killed-gaza-strike-israeli-military-9.7449984"},
-        {"outlet": "TRT World", "url": "https://www.trtworld.com/article/f26f524fe04f"}
+        {
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/video/nvidia-had-secret-agreement-with-beijing-hidden-from-the-us-until-last-week/"
+        },
+        {
+          "outlet": "Quartz",
+          "url": "https://qz.com/how-nvidia-mellanox-deal-tied-it-to-beijing"
+        },
+        {
+          "outlet": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4680075-nvidia-made-secret-agreement-with-beijing-back-in-2020-report"
+        }
       ]
     },
     {
       "slot": 7,
-      "category": "Wildcard - International Affairs",
-      "headline": "Zelensky asked Washington to change tactics as the CIA said Putin will not deal before spring",
-      "body": "In a Newsmax interview Sunday, Ukrainian President Volodymyr Zelensky said the United States should abandon its gentle approach to Moscow and use economic and military weight to force Russia to negotiate, asking for tougher sanctions and more air defense through the winter. CIA Director John Ratcliffe said Vladimir Putin is unlikely to consider a deal before spring because he is betting winter pressure will weaken Kyiv. No date is set for another trilateral round; the last was in Abu Dhabi in November. Russian strikes last week killed at least ten people in Kyiv and hit power substations around the capital and Dnipro, in what a UN spokesman called some of the most intense attacks on Kyiv since February 2022. Zelensky said he was not invited to the G20 summit in Florida, where Russia will be represented by Foreign Minister Sergei Lavrov.",
-      "plain": "Ukraine wants the United States to squeeze Russia harder, with more sanctions and more weapons, because the talks have gone nowhere. America's own intelligence chief publicly agrees that Russia's president has no reason to settle yet: he expects that knocking out power plants in winter will break Ukrainian willingness first. The detail that stings is diplomatic rather than military. Ukraine's president says he was left off the guest list for the G20 summit, while Russia's foreign minister is attending.",
-      "why": "When the CIA says Putin is waiting for spring, it concedes that three more months of strikes on Ukraine's power grid are already priced into the American plan.",
+      "category": "Wildcard - Economics",
+      "headline": "Tesla and SpaceX called off the largest merger ever attempted",
+      "body": "Tesla disclosed in a securities filing Monday that the two companies' special committees were \"unable to reach agreement on the terms, including, among other things, with respect to valuation.\" CNBC reported the talks had contemplated a premium of 10% to 30% for Tesla shareholders and that the sides could not settle within that range. Both committees were dissolved and their advisers dismissed. A combined company worth more than $3.5 trillion would have been the largest merger on record. Tesla shares fell more than 9%, the S&P 500 lost 1.02% and the Nasdaq 1.49%. The two companies remain partners on the Terafab chip venture.",
+      "plain": "Elon Musk runs both companies, so neither board could bargain normally. Each named a special committee of directors with no stake in the other side to work out what one company's shares were worth in the other's. They could not agree on that number. A premium is the extra a buyer pays above market price to win shareholder approval. Investors had treated the merger as likely, which had been holding Tesla's price up, so the collapse removed a support rather than adding bad news about cars.",
+      "why": "A bid investors had already priced in has vanished, leaving Tesla to be valued on the cars it sells and the Terafab chip project funded from two balance sheets instead of one.",
       "sources": [
-        {"outlet": "Reuters", "url": "https://www.yahoo.com/news/articles/ukraines-zelenskiy-urges-us-change-143515177.html"},
-        {"outlet": "CNBC", "url": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html"}
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+        },
+        {
+          "outlet": "The Washington Post",
+          "url": "https://www.washingtonpost.com/business/2026/12/07/tesla-spacex-end-merger-talks-after-failing-agree-valuation-terms/"
+        },
+        {
+          "outlet": "Fox Business",
+          "url": "https://www.foxbusiness.com/markets/tesla-spacex-end-talks-combine-companies-over-core-disagreement"
+        }
       ]
     },
     {
       "slot": 8,
-      "category": "Wildcard - International Affairs",
-      "headline": "Gambia's president won a third term with 39% of the vote",
-      "body": "The Independent Electoral Commission declared Adama Barrow the winner of the December 5 presidential election with 309,774 votes, or 39.3%, ahead of Ousainou Darboe of the United Democratic Party on about 34.5% - a margin of 37,552 votes. Turnout was roughly 69% of 1.1 million registered voters, and Darboe conceded. Barrow first took office in 2017, after Yahya Jammeh's 22-year rule ended, and won again in 2021. He has now been elected three times with no term limit in place: parliament rejected term-limit reforms in 2020 and again in 2025, though Barrow says he remains committed to introducing them. Observers described the vote as largely peaceful.",
-      "plain": "Gambia is a small West African country that spent 22 years under a dictator until 2017. Barrow is the man who replaced him, and he has just won a third election with fewer than four votes in every ten, because the opposition split its support across several candidates instead of uniting behind one. Gambia still has no law capping how many terms a president may serve; attempts to pass one failed in 2020 and again in 2025, so nothing legally stops a fourth run.",
-      "why": "The president who came to power by ending a 22-year incumbency is now the incumbent in a system that has twice declined to limit how long he can stay.",
+      "category": "Wildcard - Healthcare",
+      "headline": "Denali's brain-penetrating enzyme therapy hit its goal in Sanfilippo syndrome",
+      "body": "Denali Therapeutics said Monday that its pivotal study of zafinofusp alfa in Sanfilippo syndrome type A met its primary endpoint, with a mean reduction of more than 90% in cerebrospinal-fluid heparan sulfate after 49 weeks of intravenous dosing. A preliminary week-73 analysis showed a fall in serum neurofilament light chain, a marker of nerve-cell damage. The FDA agreed in 2025 that the spinal-fluid biomarker is reasonably likely to predict clinical benefit and can support accelerated approval. Denali plans to file for approval in 2027 and start a confirmatory 27-patient phase 3 trial. The results are preliminary and company-reported, and the full dataset has not been published.",
+      "plain": "Children with Sanfilippo type A lack a working enzyme that breaks down a long sugar chain called heparan sulfate. It builds up in brain cells, and the children lose speech and movement and die young. Enzyme replacement normally cannot help because the blood-brain barrier blocks large molecules, so Denali engineered its enzyme to ride a transporter across. The catch is what was measured: the sugar chain fell in spinal fluid, not that children think or live better. The FDA accepted the chemical as a stand-in.",
+      "why": "If it clears, it validates designing drugs to cross the blood-brain barrier on purpose, a route that matters well beyond one rare disease.",
       "sources": [
-        {"outlet": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-06/gambia-leader-wins-new-term-in-face-off-against-split-opposition"},
-        {"outlet": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"}
+        {
+          "outlet": "Fierce Biotech",
+          "url": "https://www.fiercebiotech.com/biotech/denali-scales-pivotal-sanfilippo-test-climb-closer-fda-filing"
+        },
+        {
+          "outlet": "MedCity News",
+          "url": "https://medcitynews.com/2026/12/denali-therapeutics-sanfilippo-mps-iii-enzyme-replacement-blood-brain-barrier-dnli/"
+        }
       ]
     },
     {
       "slot": 9,
       "category": "Technology",
-      "headline": "Eutelsat starts replacing its entire OneWeb satellite constellation, on a SpaceX rocket",
-      "body": "Eutelsat's first 32 replacement satellites were set to launch Monday on a SpaceX Falcon 9 from Space Launch Complex 4E at Vandenberg Space Force Base at 7:50 a.m. Pacific, with the booster returning to a landing zone beside the pad. The flight, OneWeb Launch 21, opens a renewal program covering the full 669-satellite OneWeb low-Earth-orbit network - the European-owned constellation that competes with SpaceX's Starlink and whose first-generation satellites are reaching end of life. The launch slipped from Sunday, and earlier from a provisional November 30 target. Eutelsat is buying rides from its largest competitor, having no comparable European launch capacity available on this timeline.",
-      "plain": "OneWeb is a ring of satellites that beams internet to places cables do not reach: ships, aircraft, remote villages, armies in the field. Satellites in low orbit last only about five to seven years before they run out of fuel and burn up, so the whole fleet has to be replaced on a rolling basis or the service dies with it. Eutelsat is European, but it has to hire SpaceX rockets to do the replacing, because Europe does not have enough launches of its own available. It is paying its main rival to stay in business.",
-      "why": "Europe's only real alternative to Starlink depends on Starlink's owner for access to orbit, which is a sovereignty problem that subsidies cannot fix quickly.",
+      "headline": "Britain set the date social media closes to under-16s",
+      "body": "Regulations laid before Parliament on Tuesday require social-media companies to run age checks keeping under-16s off their services from May 26, 2027. The platforms named in coverage include YouTube, X, Facebook, Instagram, Snapchat, TikTok, Discord and Pinterest. Ofcom, the communications regulator, will publish the final list by May 7 and enforce the rules, with fines of up to 10% of qualifying global revenue. Users who gain access at 16 face an overnight curfew until they turn 18. The rules go further than Australia's by also blocking livestreaming and contact with strangers for under-16s, not only account creation.",
+      "plain": "An age limit only works if a platform can tell how old someone is, so in practice everyone proves their age, usually with an ID document or a face scan run by a third-party checker. That is the part that changes the internet for adults too. Enforcement falls on the companies, not parents, and 10% of global revenue is large enough that the biggest platforms will build the checks rather than fight. The curfew is unusual: it keeps restricting 16- and 17-year-olds after they are let in.",
+      "why": "This is the first large economy to attach a hard date and a revenue-scale fine to an age limit, so the age-checking machinery built for Britain becomes the default elsewhere.",
       "sources": [
-        {"outlet": "Spaceflight Now", "url": "https://spaceflightnow.com/launch-schedule/"},
-        {"outlet": "SatNews", "url": "https://satnews.com/2026/12/06/eutelsat-prepares-first-32-satellite-launch-for-oneweb-renewal-fleet/"}
+        {
+          "outlet": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/08/child-social-media-ban/1561796721289"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027"
+        }
       ]
     },
     {
       "slot": 10,
       "category": "Trump News",
-      "headline": "Trump said there is no inflation two days before his own Fed chair is expected to raise rates",
-      "body": "In an all-capitals Truth Social post on Sunday, December 6, Trump demanded a large rate cut: \"WE DON'T NEED A LITTLE RATE CUT, WE NEED A GIANT ONE, SO THAT THE MONEY MADE CAN BE USED TO PAY DOWN DEBT.\" He wrote that \"INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT!\", said the country is experiencing deflation rather than inflation, and said the housing market is \"dead\" because of the Fed. The FOMC meets December 8 and 9. Core PCE inflation was 3.3% in October per the Bureau of Economic Analysis, and the Cleveland Fed's nowcast puts November CPI near 3.9%. All 93 economists in Reuters' survey expect a quarter-point increase. The Fed is chaired by Kevin Warsh, Trump's own appointee; as Fortune noted, the committee has only raised rates since Warsh arrived.",
-      "plain": "Deflation means prices are falling. Prices are rising at roughly 3.3% to 3.9% a year depending on which official measure you use, which is not deflation and is close to double the Fed's 2% target. The President chose the current Fed chair himself, and that chair has raised interest rates at every meeting since taking the job and is expected to raise them again this week. So the post is a demand aimed at an institution he staffed, asking it to act on a condition the government's own data does not show.",
-      "why": "The pressure is now public and sustained against a chair Trump picked himself, which tests whether appointing an ally actually delivers control over monetary policy.",
+      "headline": "The administration plans to pay for Trump's arch with TikTok settlement money",
+      "body": "The Washington Post reported December 6 that officials plan to use $300 million from TikTok's child-privacy settlement with the Justice Department to help pay for the proposed triumphal arch at Arlington Memorial Circle and other Washington construction. Asked about it on December 7, Trump said: \"I made $10 billion for the country with that, and I'm entitled to use it for the enhancement of Washington.\" The reported settlement is $300 million. The project is already blocked twice over: on December 3 Judge Tanya Chutkan issued preliminary injunctions finding that Interior's approval likely violated the Commemorative Works Act, after Judge Leonie Brinkema blocked construction in a Virginia case. The watchdog group PEER argues the money must go to the Treasury until Congress appropriates it.",
+      "plain": "When a company settles a federal lawsuit it pays money to the government, and under the Constitution Congress decides how federal money is spent. That is the basis of the watchdog's objection: the payment belongs in the Treasury until Congress says where it goes. Note the gap in the figures. Trump described the TikTok matter as making $10 billion for the country; the reported settlement is $300 million. Both injunctions are preliminary, and both turn on what may be built on federal land.",
+      "why": "The underlying fight is over who decides how settlement money gets spent, the agency that collected it or the Congress that appropriates it, and that answer will outlast the arch.",
       "sources": [
-        {"outlet": "Fortune", "url": "https://fortune.com/2026/12/07/trump-inflation-housing-market-fed-base-rate-kevin-warsh/"},
-        {"outlet": "The Washington Post", "url": "https://www.washingtonpost.com/business/2026/12/06/fed-expected-raise-rates-again-putting-warsh-odds-with-trump/"}
+        {
+          "outlet": "The Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/12/06/officials-tap-300m-tiktok-settlement-pay-trumps-arch/"
+        },
+        {
+          "outlet": "The Hill",
+          "url": "https://thehill.com/homenews/administration/6264820-trump-tiktok-settlement-arch/"
+        },
+        {
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/politics/politics-news/second-federal-judge-blocks-trumps-proposed-arch-rcna612764"
+        }
       ]
     }
   ]
