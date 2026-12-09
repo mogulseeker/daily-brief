@@ -1,225 +1,229 @@
 {
-  "date": "2026-12-08",
-  "dateLabel": "Tuesday, December 8, 2026",
-  "generated": "2026-12-08T13:16:56Z",
+  "date": "2026-12-09",
+  "dateLabel": "Wednesday, December 9, 2026",
+  "generated": "2026-12-09T13:15:39Z",
   "tldr": [
-    "Microsoft asked Congress for an AI safety law letting the government test frontier models and block dangerous releases.",
-    "Qatar blamed Iran for setting its LNG carrier Umm Slal on fire in the Strait of Hormuz, the second gas tanker hit in a week.",
-    "China's November exports rose 30.2% and imports 41.8%, taking the 11-month trade surplus to a record $1.16 trillion.",
-    "Moderna's mRNA Ebola vaccine entered a pivotal efficacy trial in Congo, where the outbreak has killed nearly 6,000.",
-    "The AfD's Ulrich Siegmund was elected premier of Saxony-Anhalt, the first far-right head of a German state since 1945.",
-    "CBS reported that two clauses of Nvidia's 2020 agreement with Beijing stayed hidden from Washington until last week.",
-    "Tesla and SpaceX called off the largest merger ever attempted after failing to agree on valuation; Tesla fell 9%.",
-    "Denali's brain-penetrating enzyme therapy hit its endpoint in Sanfilippo syndrome, cutting a key biomarker over 90%.",
-    "Britain set May 26, 2027 as the day social media closes to under-16s, with fines up to 10% of global revenue.",
-    "Officials plan to pay for Trump's triumphal arch with $300 million of TikTok settlement money; he says he is entitled to it."
+    "Federal prosecutors in Manhattan charged a third defendant and named Megaspeed directly in the $2.5 billion Nvidia chip diversion case.",
+    "Treasury's Bessent announced new Iran sanctions at the 100-day mark of Operation Economic Outcast and projected Iran's economy will shrink 25%.",
+    "The US trade deficit widened 15% in October to $120.3 billion as imports hit a record on capital-goods buying.",
+    "Senate leaders released a stopgap funding bill with a health package the House version leaves out, three days before money runs out.",
+    "The New York Times sued SpaceX's AI unit over Grok and asked a court to destroy the models trained on its articles.",
+    "China and Russia agreed to deepen security coordination at the 21st round of their strategic security talks in Beijing.",
+    "A Maine court put Community Health Options into receivership, ending one of the last member-owned ACA co-ops.",
+    "Anthropic's $1.5 billion book settlement started paying out, with Bloomsbury disclosing a first £7.2 million installment.",
+    "Samsung raised fourth-quarter DRAM contract prices about 20%, its fourth increase this year, lifting 2026 memory costs roughly 170%.",
+    "The Ninth Circuit ruled again that the administration unlawfully ended TPS for 600,000 Venezuelans, and a missed deadline extended the protections automatically."
   ],
   "items": [
     {
       "slot": 1,
       "category": "AI Industry",
-      "headline": "Microsoft asked Congress to let the government test frontier AI models and stop dangerous ones",
-      "body": "Microsoft president Brad Smith published a white paper Tuesday, \"AI Safety Can't Wait,\" asking Congress to pass bipartisan AI safety legislation in the first half of 2027. Its core is mandatory government testing of models at what Microsoft calls the \"true frontier\" before release, with legal authority to delay or halt a launch and order added safeguards. Smith named the UK's AI Security Institute as the template and called for a new federal agency to run it. The package also seeks legal limits on the most dangerous capabilities, know-your-customer duties for cloud compute providers, and incident preparedness. Models below the frontier, \"including in the vital open-weight ecosystem,\" would be exempt.",
-      "plain": "Microsoft sells much of the computing power AI models run on and is OpenAI's largest backer. Today a lab decides for itself when a model is safe to publish. Microsoft wants the most powerful ones certified by a government body first, the way a new aircraft is, and wants that body able to say no. Note the exemption: smaller and freely downloadable models are excluded, so the burden falls on a few large rivals rather than most of the market.",
-      "why": "The largest seller of AI computing is asking for a licensing-style gate on model releases, which moves the argument from whether to regulate frontier AI to who holds the stop button.",
+      "headline": "Prosecutors named Megaspeed in the Nvidia chip-diversion case and charged a third defendant",
+      "body": "The US Attorney's Office for the Southern District of New York unsealed a superseding indictment Tuesday charging Shuwei \"Sam\" Shao, a Chinese electronics executive, with conspiring to divert servers containing restricted Nvidia AI chips to China. Prosecutors say Shao financed and coordinated shipments on behalf of Megaspeed, a Singapore-based data-center company, for customers including some with ties to China's military. It is the first indictment to name Megaspeed directly. Yih-Shyan \"Wally\" Liaw, a US citizen, and Ruei-Tsang \"Steven\" Chang, a Taiwanese citizen, were charged in the original March indictment covering roughly $2.5 billion in servers. Each faces counts including conspiracy to violate the Export Control Reform Act and conspiracy to smuggle goods. Shao and Chang are fugitives. Supermicro said Megaspeed \"could not pass Supermicro's compliance process,\" and prosecutors allege Liaw kept procuring for Megaspeed after that hold was placed in February 2025.",
+      "plain": "The US bans selling its most powerful AI chips to China, so the chips are instead bought by companies in other countries and quietly re-routed. Megaspeed is the company American prosecutors now say was at the center of that re-routing, and the servers at issue are worth about $2.5 billion. The detail that matters is the compliance hold: Supermicro, which builds the servers, had already flagged Megaspeed and refused to deal with it, and prosecutors say an American sales executive kept supplying it anyway. Two of the three men charged are not in custody.",
+      "why": "Export controls only work if the companies in the middle enforce them, and this indictment says one of them was overridden from inside its own sales channel.",
       "sources": [
         {
-          "outlet": "GeekWire",
-          "url": "https://www.geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases/"
+          "outlet": "US Attorney's Office, SDNY",
+          "url": "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
         },
         {
-          "outlet": "Quartz",
-          "url": "https://qz.com/microsoft-congress-ai-safety-law-halt-model-releases-120826"
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/"
         },
         {
-          "outlet": "The Seattle Times",
-          "url": "https://www.seattletimes.com/business/microsoft/evading-human-control-microsoft-calls-on-feds-to-regulate-ai/"
+          "outlet": "Courthouse News",
+          "url": "https://www.courthousenews.com/doj-names-megaspeed-in-new-nvidia-chip-smuggling-indictment/"
         }
       ]
     },
     {
       "slot": 2,
       "category": "International Affairs",
-      "headline": "Qatar blamed Iran for setting one of its gas tankers on fire in the Strait of Hormuz",
-      "body": "The UK Maritime Trade Operations centre said an LNG carrier was struck by an unidentified projectile Monday about nine nautical miles from Khasab, Oman, while outbound through the Strait of Hormuz, and caught fire. The crew were unhurt. Qatar's foreign ministry identified the ship as the Nakilat-owned Q-Max carrier Umm Slal, condemned the targeting \"in the strongest terms,\" told Iran to cease hostilities against neighbouring countries, and said Qatar \"reserves the right to take all necessary measures.\" Iran's navy said a tanker caught fire after hitting a mine and did not name the vessel. It is the second LNG carrier struck in a week, after the Liberian-flagged Glasgow on December 2.",
-      "plain": "Qatar is one of the largest exporters of liquefied natural gas, gas chilled until it pours like a liquid so ships can carry it, and nearly all of it leaves through the Strait of Hormuz, a narrow channel at the mouth of the Gulf. Qatar has also been the main go-between trying to restart US-Iran talks. The country carrying messages between the two sides now says one of them set its ship alight; Iran says a mine did it. Neither has published evidence.",
-      "why": "Doha is the mediator both Washington and Tehran have been relying on, and a mediator that has been attacked has to choose between that role and its own security.",
+      "headline": "Treasury announced another round of Iran sanctions and projected the economy will shrink a quarter",
+      "body": "Treasury Secretary Scott Bessent announced new Iran sanctions Tuesday, marking 100 days of what Treasury calls Operation Economic Outcast. The designations hit shipping companies, individuals and two tankers across Europe, the Middle East and Asia, centered on a crude-shipping network tied to former Ukrainian lawmaker Viktor Baranskyi, along with the Greek firm Allied Chartering. Bessent said Tehran \"has lost control of its treasury\" and projected Iran's GDP will contract about 25% between March 2026 and March 2027; the IMF's published forecast is a contraction of more than 7% for 2026. He said the next phase \"will be a reckoning\" and would run largely out of public view, tracing Iranian officials' overseas assets. The announcement came a day after Treasury removed eight Iran-linked tankers from the list, saying they were no longer operational.",
+      "plain": "Sanctions work by cutting a country off from banks, ships and buyers, so Iran sells oil through a \"shadow fleet\" of old tankers and shell companies that hide who owns the cargo. Treasury's job is to name those middlemen one by one, and Tuesday's list was mostly a Greek charterer and a network run through a former Ukrainian politician. Note the gap in the numbers: Treasury's own forecast of a 25% collapse is more than three times what the International Monetary Fund projects, and Treasury has an interest in the campaign looking successful.",
+      "why": "The pivot Bessent described, from ships to officials' personal assets abroad, aims the pressure at the people who decide whether Iran negotiates rather than at the oil trade itself.",
       "sources": [
         {
-          "outlet": "The National",
-          "url": "https://www.thenationalnews.com/news/gulf/2026/12/08/qatar-accuses-iran-of-hitting-lng-tanker-in-gulf/"
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions"
         },
         {
-          "outlet": "gCaptain",
-          "url": "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/"
+          "outlet": "Seatrade Maritime",
+          "url": "https://www.seatrade-maritime.com/regulations/ofac-targets-baranskyi-linked-iran-oil-shipping-network"
         },
         {
-          "outlet": "The Maritime Executive",
-          "url": "https://maritime-executive.com/article/lng-carrier-burns-in-strait-of-hormuz"
+          "outlet": "Iran International",
+          "url": "https://www.iranintl.com/en/202612091119"
         }
       ]
     },
     {
       "slot": 3,
       "category": "Economics",
-      "headline": "China's exports jumped 30% in November and its imports jumped faster still",
-      "body": "Customs data published Tuesday showed November exports up 30.2% from a year earlier to $429.73 billion and imports up 41.8% to $312.19 billion, the fastest import growth since May 2021. The monthly surplus of $117.54 billion fell short of the roughly $120.7 billion expected, but the January-November surplus hit a record $1.16 trillion, on pace to pass last year's $1.19 trillion. Exports to the United States rose 40.2% to $47.4 billion. Imports under processing trade, where parts come in to be assembled and shipped back out, rose 68.6%. Domestic car sales fell 23.1% while automotive exports rose 46.7%.",
-      "plain": "A trade surplus means a country sells more abroad than it buys, and China's is the largest any country has recorded. The import jump looks like Chinese shoppers spending, but the detail says otherwise: most of it is parts factories bring in, assemble and ship straight back out, so it is export demand counted twice. The number that does not fit is cars. Sales inside China fell 23% while car exports rose 47%, so foreign buyers are carrying the industry.",
-      "why": "Growth this dependent on selling abroad while households spend less at home is the pattern that invites tariffs, which is why the Politburo promised more proactive fiscal support a day earlier.",
+      "headline": "The US trade deficit widened 15% in October as imports hit a record",
+      "body": "The Bureau of Economic Analysis reported Tuesday that the US goods and services deficit widened to $120.3 billion in October from a revised $104.5 billion in September, a 15% increase and above the roughly $119.4 billion economists expected. Imports rose 5.8% to a record, while exports rose 2.8%. Bloomberg attributed the gap mainly to a continued surge in capital-goods imports, the category that includes servers, networking gear and semiconductors for data centers. The same release showed third-quarter real GDP growing at a 3.4% annual rate. The figures land as the Federal Reserve closes a two-day meeting Wednesday with markets pricing another rate increase, and with the 10-year Treasury yield at about 5%.",
+      "plain": "The trade deficit is simply the gap between what a country buys from abroad and what it sells. America's gap grew because companies imported a record amount of equipment, and most of that equipment is the hardware that fills AI data centers. That is a different thing from consumers buying more imported goods: it is businesses making a long-term bet, financed partly from overseas. It also means a chunk of the AI buildout shows up in the economic data as a deficit rather than as growth.",
+      "why": "A deficit driven by imported data-center equipment rather than consumer goods tells you the AI buildout is now large enough to move national trade statistics.",
       "sources": [
         {
-          "outlet": "Euronews",
-          "url": "https://www.euronews.com/2026/12/08/chinas-exports-surge-nearly-a-third-as-trade-surplus-nears-another-record"
+          "outlet": "Bureau of Economic Analysis",
+          "url": "https://www.bea.gov/sites/default/files/2026-12/trad1026.pdf"
         },
         {
-          "outlet": "Global Times",
-          "url": "https://www.globaltimes.cn/page/202612/1375837.shtml"
+          "outlet": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-12-08/us-trade-deficit-widens-as-capital-goods-import-surge-continues"
+        },
+        {
+          "outlet": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/us-trade-deficit-widens-october-2026"
         }
       ]
     },
     {
       "slot": 4,
       "category": "Healthcare",
-      "headline": "Moderna's mRNA Ebola vaccine entered a pivotal trial in the middle of Congo's outbreak",
-      "body": "CEPI, the coalition funding the work, said the first participants received Moderna's mRNA-1469 on Monday in Bunia, in Congo's Ituri province, making it the third arm of Tumaini, a randomised, blinded, active-controlled trial that vaccinates the contacts of confirmed cases. The other arms are Merck's licensed Ervebo and Oxford's ChAdOx1 BDBV, which began efficacy testing on November 30. The outbreak of Bundibugyo ebolavirus had passed 12,100 confirmed cases and nearly 6,000 deaths as of that date, and results are not expected until early 2027. Moderna has pledged at least 500,000 doses at preferential pricing for poorer countries if approved; Medecins Sans Frontieres said those terms should be fixed now.",
-      "plain": "Ebola is a family of species, not one virus, and the single licensed vaccine protects against the Zaire species. This outbreak is Bundibugyo, a different species, so the existing shot may not help. The trial finds each confirmed patient and vaccinates the people around them, which is the only way to measure a vaccine while an epidemic is running. Nearly 6,000 deaths already makes this the deadliest Ebola outbreak since West Africa in 2014-16. No evidence any of the three shots works is expected before next year.",
-      "why": "This is the first real test of whether mRNA, which can be redesigned in weeks, can be aimed at a new Ebola species fast enough to change an outbreak already under way.",
+      "headline": "The Senate's stopgap carries a health package the House version drops, with funding out Friday",
+      "body": "Senate appropriators released the text of a continuing resolution Tuesday night, using H.R. 2913 as the vehicle, with a first vote set for Wednesday morning. Federal funding lapses at 11:59 p.m. Eastern on Friday, December 11. Bloomberg Government reported the Senate text changes Medicare's physician payment structure, adds hospital price-transparency enforcement, bans pharmacy benefit managers from spread pricing in Medicaid, reauthorizes pandemic-preparedness programs and extends community health center funding. Separately, House Appropriations Chair Tom Cole released a narrower bill funding most agencies at current levels through March 19, extending physician pay relief, rural hospital payments and health center funding through March 31, 2027, but dropping the PBM ban, the price-transparency provisions, Medicare Advantage prior-authorization reform and about $1 billion for new residency slots. Democrats are pressing for limits on funding offensive operations against Iran without congressional approval. A Senate stopgap needs 60 votes.",
+      "plain": "When Congress cannot agree on a full budget it passes a stopgap, a bill that keeps the lights on for a few months. Because stopgaps are the one thing that must pass, health programs that would never get a vote of their own get attached to them. The two chambers have now attached different lists, so the question is not whether government stays open but which health policies survive the negotiation. Community health centers and rural hospital payments are on both lists; the pharmacy-middleman ban and price transparency are only on the Senate's.",
+      "why": "Programs left out of the final text do not get another vehicle until spring, so the next three days decide a year of payment policy for doctors, rural hospitals and drug middlemen.",
       "sources": [
         {
-          "outlet": "CEPI",
-          "url": "https://cepi.net/bundibugyo-ebolavirus-vaccine-trial-drc-expands-include-modernas-investigational-candidate"
+          "outlet": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/pharma-and-life-sciences/senate-stopgap-includes-doctor-pay-boost-price-transparency"
         },
         {
-          "outlet": "MSF Access Campaign",
-          "url": "https://msfaccess.org/msf-responds-cepis-announcement-modernas-mrna-vaccine-candidate-entering-tumaini-trial"
+          "outlet": "Becker's Payer Issues",
+          "url": "https://www.beckerspayer.com/leadership/house-pitches-narrow-stopgap-funding-bill-what-healthcare-leaders-should-know/"
         },
         {
-          "outlet": "Gavi",
-          "url": "https://www.gavi.org/vaccineswork/can-two-new-vaccines-help-turn-tide-against-ebola-caused-bundibugyo-virus"
+          "outlet": "NewsNation",
+          "url": "https://www.newsnationnow.com/politics/senate-funding-bill-health-care-friday-deadline/"
         }
       ]
     },
     {
       "slot": 5,
-      "category": "Wildcard - International Affairs",
-      "headline": "The AfD took control of a German state government for the first time",
-      "body": "Saxony-Anhalt's parliament elected the AfD's Ulrich Siegmund state premier on Tuesday with 44 votes in a second-round secret ballot, two more than he needed. The AfD holds 39 of the chamber's 83 seats, so at least five members of other parties voted for him. The party won 43.8% in the September 6 state election, its best result in any German state, while the CDU, which had governed there for 24 years, fell to 17.2% from 37.1% in 2021. Hecklers interrupted the session and protesters rallied outside. The state's domestic intelligence office classifies the AfD's Saxony-Anhalt branch as right-wing extremist, which the party rejects. Siegmund is the first far-right head of a German state government since 1945.",
-      "plain": "Germany's 16 states are not symbolic: they run the police, the schools and much of the civil service, so a state premier controls real machinery. Every other party had promised never to govern with the AfD or help it into office, an arrangement German politics calls the firewall. The vote that broke it was secret, and the arithmetic shows at least five lawmakers who made that promise voted for him anyway. Nobody can identify which five, which is what a secret ballot is for.",
-      "why": "A refusal to cooperate holds only while it can be observed, and this vote showed it cannot be enforced wherever the ballot is anonymous.",
+      "category": "Wildcard - AI Industry",
+      "headline": "The New York Times sued SpaceX's AI unit and asked a court to destroy Grok",
+      "body": "The New York Times filed suit Monday in federal court in Northern California against SpaceX's artificial-intelligence division, the business formerly known as xAI, alleging Grok was trained on millions of Times articles without permission. The complaint brings two counts: copyright infringement, and removal of copyright management information under the Digital Millennium Copyright Act, which the Times says happened when copyright notices were stripped from its pages during dataset assembly. It also alleges Grok circumvented the paper's paywalls and reproduced its journalism without compensation. The Times asks for damages, an injunction, and destruction of \"all Grok or other LLM models and training sets that incorporate Times Works.\" The company had not responded publicly as of Tuesday.",
+      "plain": "Large language models learn by reading enormous amounts of text, and much of the best text is behind newspaper paywalls. The Times has already sued OpenAI on similar grounds; this suit adds Elon Musk's AI business and one extra legal theory, that stripping the copyright notices off the articles was itself a separate violation. The request to destroy the models is the part worth watching. Courts rarely order that, but it is the remedy that would actually hurt, because a model cannot be made to forget one newspaper without being retrained.",
+      "why": "The DMCA count is the novel part, because it would attach liability to how training data was collected rather than to whether the output looks like the original.",
       "sources": [
         {
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/"
+          "outlet": "Axios",
+          "url": "https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit"
         },
         {
-          "outlet": "RTE",
-          "url": "https://www.rte.ie/news/world/2026/1208/1602118-germany-politics/"
+          "outlet": "PPC Land",
+          "url": "https://ppc.land/new-york-times-sues-spacexs-ai-unit-seeks-destruction-of-grok-models/"
         },
         {
-          "outlet": "Euronews",
-          "url": "https://www.euronews.com/2026/12/08/saxony-anhalt-parliament-votes-on-afds-siegmund-as-state-premier-amid-protests"
+          "outlet": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-new-york-times-spacex-copyright-infringement-grok/"
         }
       ]
     },
     {
       "slot": 6,
-      "category": "Wildcard - AI Industry",
-      "headline": "CBS reported that Nvidia's 2020 deal with Beijing kept two clauses from Washington",
-      "body": "CBS News, citing Chinese corporate and government filings, reported that the agreement Nvidia struck with Chinese regulators to clear its $6.9 billion purchase of Mellanox in 2020 obliged it to keep supplying GPU accelerators to Chinese customers and included a clause on not bringing Mellanox technology to the United States. Two of the seven clauses were marked confidential by the Chinese regulator and stayed hidden until last week, when chief executive Jensen Huang acknowledged a \"non-public\" agreement. Filings show that in May 2024 Greattown, majority-owned by a Chinese state fund, assembled a cluster of roughly 1,000 Nvidia H800 chips. Nvidia says it has always complied with export rules.",
-      "plain": "Mellanox makes the networking gear that ties thousands of chips into one machine. The reporting does not say banned top-end chips reached Chinese state firms; it says those firms paired legally available weaker chips with very fast networking to do work the export rules were meant to prevent. This is a documents story, not a verdict: no court or agency has found a violation, and the attorney general said over the weekend there is no evidence Nvidia or Huang committed a crime.",
-      "why": "Export controls assume Washington knows what its own companies agreed to abroad, and these filings suggest two clauses it had never seen.",
+      "category": "Wildcard - International Affairs",
+      "headline": "China and Russia agreed to coordinate more closely on security and at the UN",
+      "body": "Chinese Foreign Minister Wang Yi and Sergei Shoigu, secretary of Russia's Security Council, held the 21st round of their countries' strategic security consultations in Beijing on Tuesday and agreed to deepen security cooperation and coordinate foreign-policy positions at the United Nations. Chinese state media said the two sides reached \"a new consensus on further deepening China-Russia strategic coordination.\" Shoigu said Russia wanted closer cooperation at the UN, the G20 and BRICS. Beijing's readout said both sides agreed to oppose Japan's rearmament; Russia's Security Council account did not mention Japan. Wang noted Xi Jinping and Vladimir Putin have met in person three times this year. Shoigu's visit also included a law-enforcement meeting and a trilateral security session with China and Mongolia.",
+      "plain": "These are the two governments' top security officials comparing notes, and the useful signal is not the friendly language but the difference between the two readouts. China's version says both agreed to oppose Japan building up its military; Russia's version leaves that out. That gap suggests Beijing wanted the Japan line for its own audience more than Moscow wanted to sign up to it. The commitment to vote together at the UN Security Council, where both hold vetoes, is the concrete part.",
+      "why": "Coordinated Chinese and Russian vetoes at the Security Council are what makes UN action on Iran, Ukraine and sanctions enforcement unavailable, and both sides just said they intend to tighten that coordination.",
       "sources": [
         {
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/video/nvidia-had-secret-agreement-with-beijing-hidden-from-the-us-until-last-week/"
+          "outlet": "Reuters, via Internazionale",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/08/china-russia-pledge-closer-strategic-coordination-at-security-talks-in-beijing"
         },
         {
-          "outlet": "Quartz",
-          "url": "https://qz.com/how-nvidia-mellanox-deal-tied-it-to-beijing"
-        },
-        {
-          "outlet": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4680075-nvidia-made-secret-agreement-with-beijing-back-in-2020-report"
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks"
         }
       ]
     },
     {
       "slot": 7,
-      "category": "Wildcard - Economics",
-      "headline": "Tesla and SpaceX called off the largest merger ever attempted",
-      "body": "Tesla disclosed in a securities filing Monday that the two companies' special committees were \"unable to reach agreement on the terms, including, among other things, with respect to valuation.\" CNBC reported the talks had contemplated a premium of 10% to 30% for Tesla shareholders and that the sides could not settle within that range. Both committees were dissolved and their advisers dismissed. A combined company worth more than $3.5 trillion would have been the largest merger on record. Tesla shares fell more than 9%, the S&P 500 lost 1.02% and the Nasdaq 1.49%. The two companies remain partners on the Terafab chip venture.",
-      "plain": "Elon Musk runs both companies, so neither board could bargain normally. Each named a special committee of directors with no stake in the other side to work out what one company's shares were worth in the other's. They could not agree on that number. A premium is the extra a buyer pays above market price to win shareholder approval. Investors had treated the merger as likely, which had been holding Tesla's price up, so the collapse removed a support rather than adding bad news about cars.",
-      "why": "A bid investors had already priced in has vanished, leaving Tesla to be valued on the cars it sells and the Terafab chip project funded from two balance sheets instead of one.",
+      "category": "Wildcard - Healthcare",
+      "headline": "A Maine court put one of the last ACA co-ops into receivership",
+      "body": "Cumberland County Superior Court granted the Maine Bureau of Insurance's petition Tuesday to place Community Health Options into receivership, with Acting Insurance Superintendent Sandra Darby named receiver. The bureau filed on December 4 with the nonprofit insurer's consent after finding it in \"hazardous\" financial condition: its surplus had fallen to $2.2 million in November from $22 million in January. The insurer cannot offer individual marketplace plans for 2027. It reported 23,348 fully insured and 1,803 self-insured members as of October 31. Coverage through the end of 2026 is unaffected, CoverME.gov enrollees will be moved automatically into comparable plans, and 2027 premiums already paid will be refunded. The bureau said the company's existing obligations can likely be paid in full. With Mending Health also exiting January 1, Maine's individual market will have three carriers.",
+      "plain": "The 2010 health law funded nonprofit insurers owned by their own members, called co-ops, to compete with the big carriers. Nearly all have since failed, because an insurer needs a large cash cushion to absorb a bad year and co-ops started with little. Maine's had burned through 90% of its cushion in ten months. Receivership means the state takes over to pay out existing claims in an orderly way rather than letting the company collapse mid-year. Its 25,000 members keep their coverage this year and get moved to another insurer for next.",
+      "why": "Maine goes from five individual-market insurers to three in one month, and thinner markets are how premium increases stop being competed away.",
       "sources": [
         {
-          "outlet": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+          "outlet": "Maine Bureau of Insurance",
+          "url": "https://www.maine.gov/pfr/insurance/press/bureau-of-insurance-files-receivership-petition-for-maine-community-health-options"
         },
         {
-          "outlet": "The Washington Post",
-          "url": "https://www.washingtonpost.com/business/2026/12/07/tesla-spacex-end-merger-talks-after-failing-agree-valuation-terms/"
+          "outlet": "Maine Morning Star",
+          "url": "https://mainemorningstar.com/2026/12/08/maine-health-insurance-provider-can-no-longer-offer-marketplace-plans-court-rules/"
         },
         {
-          "outlet": "Fox Business",
-          "url": "https://www.foxbusiness.com/markets/tesla-spacex-end-talks-combine-companies-over-core-disagreement"
+          "outlet": "WMTW",
+          "url": "https://www.wmtw.com/article/maine-community-health-options-insurance-receivership-no-plans-2027/74639719"
         }
       ]
     },
     {
       "slot": 8,
-      "category": "Wildcard - Healthcare",
-      "headline": "Denali's brain-penetrating enzyme therapy hit its goal in Sanfilippo syndrome",
-      "body": "Denali Therapeutics said Monday that its pivotal study of zafinofusp alfa in Sanfilippo syndrome type A met its primary endpoint, with a mean reduction of more than 90% in cerebrospinal-fluid heparan sulfate after 49 weeks of intravenous dosing. A preliminary week-73 analysis showed a fall in serum neurofilament light chain, a marker of nerve-cell damage. The FDA agreed in 2025 that the spinal-fluid biomarker is reasonably likely to predict clinical benefit and can support accelerated approval. Denali plans to file for approval in 2027 and start a confirmatory 27-patient phase 3 trial. The results are preliminary and company-reported, and the full dataset has not been published.",
-      "plain": "Children with Sanfilippo type A lack a working enzyme that breaks down a long sugar chain called heparan sulfate. It builds up in brain cells, and the children lose speech and movement and die young. Enzyme replacement normally cannot help because the blood-brain barrier blocks large molecules, so Denali engineered its enzyme to ride a transporter across. The catch is what was measured: the sugar chain fell in spinal fluid, not that children think or live better. The FDA accepted the chemical as a stand-in.",
-      "why": "If it clears, it validates designing drugs to cross the blood-brain barrier on purpose, a route that matters well beyond one rare disease.",
+      "category": "Wildcard - AI Industry",
+      "headline": "Anthropic's book settlement started paying, and the first publisher disclosed its cheque",
+      "body": "Bloomsbury disclosed Monday that it has received a first payment of £7.2 million, about $9.3 million, from Anthropic's $1.5 billion settlement with authors and publishers over books used to train its models without permission. The publisher said it will split the money equally with its authors and continues to participate in the settlement administration for future payments. The Authors Guild said current distributions cover roughly 70% of each award, $2,203.56 per work, because Anthropic has not yet paid the full fund. Anthropic's deputy general counsel said more than 91% of the 482,000 works covered by the settlement have been claimed. The settlement, reached in 2025, works out to about $3,000 a book.",
+      "plain": "Anthropic was sued for training its models on pirated book files. Rather than fight it, the company agreed last year to pay $1.5 billion into a fund that authors and publishers could claim from, and the money is only now reaching them. Bloomsbury, which publishes Harry Potter, is the first to say publicly what it got. Two numbers are worth holding onto: about $3,000 per book, and only 70% of that paid so far. That is the current market price for having used a book without asking.",
+      "why": "Every other AI copyright case now has a per-book number to argue from, and $3,000 a title is cheap enough that paying it looks like a cost of doing business rather than a deterrent.",
       "sources": [
         {
-          "outlet": "Fierce Biotech",
-          "url": "https://www.fiercebiotech.com/biotech/denali-scales-pivotal-sanfilippo-test-climb-closer-fda-filing"
+          "outlet": "Yahoo Finance UK",
+          "url": "https://uk.finance.yahoo.com/news/bloomsbury-nets-initial-7-2m-091046354.html"
         },
         {
-          "outlet": "MedCity News",
-          "url": "https://medcitynews.com/2026/12/denali-therapeutics-sanfilippo-mps-iii-enzyme-replacement-blood-brain-barrier-dnli/"
+          "outlet": "City AM",
+          "url": "https://cityam.com/harry-potter-publisher-lands-7m-from-anthropic-over-piracy-row"
         }
       ]
     },
     {
       "slot": 9,
       "category": "Technology",
-      "headline": "Britain set the date social media closes to under-16s",
-      "body": "Regulations laid before Parliament on Tuesday require social-media companies to run age checks keeping under-16s off their services from May 26, 2027. The platforms named in coverage include YouTube, X, Facebook, Instagram, Snapchat, TikTok, Discord and Pinterest. Ofcom, the communications regulator, will publish the final list by May 7 and enforce the rules, with fines of up to 10% of qualifying global revenue. Users who gain access at 16 face an overnight curfew until they turn 18. The rules go further than Australia's by also blocking livestreaming and contact with strangers for under-16s, not only account creation.",
-      "plain": "An age limit only works if a platform can tell how old someone is, so in practice everyone proves their age, usually with an ID document or a face scan run by a third-party checker. That is the part that changes the internet for adults too. Enforcement falls on the companies, not parents, and 10% of global revenue is large enough that the biggest platforms will build the checks rather than fight. The curfew is unusual: it keeps restricting 16- and 17-year-olds after they are let in.",
-      "why": "This is the first large economy to attach a hard date and a revenue-scale fine to an age limit, so the age-checking machinery built for Britain becomes the default elsewhere.",
+      "headline": "Samsung raised memory contract prices another 20%, its fourth increase this year",
+      "body": "South Korea's Electronic Times reported Tuesday that Samsung Electronics raised DRAM contract prices about 20% for the fourth quarter, with individual products up between 15% and more than 20%. The steepest increases are in high-bandwidth memory and server DRAM, the chips AI data centers consume. It is Samsung's fourth quarterly increase of 2026, after roughly 100% in the first quarter, 30% in the second and 20% in the third, putting the year's cumulative rise near 170%. TrendForce had forecast 10% to 15% for conventional DRAM, or 15% to 20% including HBM, so Samsung is at the top of the range. A Samsung official said the company \"cannot disclose DRAM supply contract prices\" but expects AI-driven demand to continue. The figures come from industry sources, not the company.",
+      "plain": "DRAM is the working memory in every phone, laptop and server, and it is bought on quarterly contracts rather than at a listed price. AI data centers are buying so much of it that there is not enough left for everything else, so Samsung has raised what it charges four times this year. Phone and PC makers pay those contract prices months before the devices reach shops, which is why device prices move later and less sharply. Older DDR4 memory may even get cheaper, because the shortage is concentrated in the newest types.",
+      "why": "Memory is the first part of the AI buildout whose cost is being passed to ordinary consumers, through the price of hardware that has nothing to do with AI.",
       "sources": [
         {
-          "outlet": "UPI",
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/08/child-social-media-ban/1561796721289"
+          "outlet": "Electronic Times",
+          "url": "https://en.etnews.com/20261208200004"
         },
         {
-          "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027"
+          "outlet": "DigiTimes",
+          "url": "https://digitimes.com/news/a20261208VL208/samsung-dram-2027-demand-hbm.html"
+        },
+        {
+          "outlet": "Igor's Lab",
+          "url": "https://www.igorslab.de/en/samsung-reportedly-raises-dram-contract-prices-20-percent-fourth-quarter/"
         }
       ]
     },
     {
       "slot": 10,
       "category": "Trump News",
-      "headline": "The administration plans to pay for Trump's arch with TikTok settlement money",
-      "body": "The Washington Post reported December 6 that officials plan to use $300 million from TikTok's child-privacy settlement with the Justice Department to help pay for the proposed triumphal arch at Arlington Memorial Circle and other Washington construction. Asked about it on December 7, Trump said: \"I made $10 billion for the country with that, and I'm entitled to use it for the enhancement of Washington.\" The reported settlement is $300 million. The project is already blocked twice over: on December 3 Judge Tanya Chutkan issued preliminary injunctions finding that Interior's approval likely violated the Commemorative Works Act, after Judge Leonie Brinkema blocked construction in a Virginia case. The watchdog group PEER argues the money must go to the Treasury until Congress appropriates it.",
-      "plain": "When a company settles a federal lawsuit it pays money to the government, and under the Constitution Congress decides how federal money is spent. That is the basis of the watchdog's objection: the payment belongs in the Treasury until Congress says where it goes. Note the gap in the figures. Trump described the TikTok matter as making $10 billion for the country; the reported settlement is $300 million. Both injunctions are preliminary, and both turn on what may be built on federal land.",
-      "why": "The underlying fight is over who decides how settlement money gets spent, the agency that collected it or the Congress that appropriates it, and that answer will outlast the arch.",
+      "headline": "A missed 60-day deadline extended the Venezuelan protections the administration was trying to end",
+      "body": "The Ninth Circuit ruled Tuesday in National TPS Alliance v. Mullin, No. 26-187, that the administration unlawfully terminated Temporary Protected Status for roughly 600,000 Venezuelans, the second time the court has so held; the Supreme Court had sent the case back in October. The panel found then-Homeland Security Secretary Kristi Noem's termination invalid because it rested on an invalid vacatur of the prior extension, and rejected the government's arguments that courts lacked jurisdiction and that the case was moot. Under 8 U.S.C. section 1254a(b)(3)(C), a designation is automatically extended six months if the Secretary does not decide to terminate at least 60 days before it expires. The court held that Secretary Markwayne Mullin issued no valid termination before that deadline, so the automatic extension took effect on October 3, 2026, leaving the designation in force into April 2027. The administrative stay expires December 15.",
+      "plain": "Temporary Protected Status lets people from a country in crisis live and work in the US legally. The law says the government must decide to end it at least 60 days before it expires, and if it misses that window the protection renews itself for six months automatically. The administration's first attempt to end Venezuela's status was thrown out as improperly done. By the time that was resolved, nobody had filed a valid new termination inside the 60-day window, so the statute renewed the protections on its own. The administration can still appeal, and plaintiffs' lawyers expect it to.",
+      "why": "The clock in the statute, not the court, is what kept 600,000 people protected into April, and a deadline the government simply let pass is a harder thing to reverse on appeal than a legal argument it lost.",
       "sources": [
         {
-          "outlet": "The Washington Post",
-          "url": "https://www.washingtonpost.com/politics/2026/12/06/officials-tap-300m-tiktok-settlement-pay-trumps-arch/"
+          "outlet": "Justia (opinion)",
+          "url": "https://law.justia.com/cases/federal/appellate-courts/ca9/26-187/26-187-2026-12-08.html"
         },
         {
-          "outlet": "The Hill",
-          "url": "https://thehill.com/homenews/administration/6264820-trump-tiktok-settlement-arch/"
+          "outlet": "ACLU of Southern California",
+          "url": "https://www.aclusocal.org/press-releases/breaking-ninth-circuit-again-rules-trump-administrations-cancellation-of-venezuelan-tps-unlawful/"
         },
         {
-          "outlet": "NBC News",
-          "url": "https://www.nbcnews.com/politics/politics-news/second-federal-judge-blocks-trumps-proposed-arch-rcna612764"
+          "outlet": "UCLA Law",
+          "url": "https://law.ucla.edu/news/ninth-circuit-again-rules-trump-administrations-cancellation-venezuelan-tps-unlawful"
         }
       ]
     }
