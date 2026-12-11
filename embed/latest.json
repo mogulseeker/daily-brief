@@ -1,225 +1,237 @@
 {
-  "date": "2026-12-10",
-  "dateLabel": "Thursday, December 10, 2026",
-  "generated": "2026-12-10T13:14:31Z",
+  "date": "2026-12-11",
+  "dateLabel": "Friday, December 11, 2026",
+  "generated": "2026-12-11T13:16:27Z",
   "tldr": [
-    "Nvidia's delayed quarterly filing disclosed SEC, Justice, Commerce and multi-state investigations, a grand jury subpoena, and internal controls its own executives called not effective.",
-    "A Houthi missile hit Riyadh's Kingdom Tower, injuring 13 in the third strike on the Saudi capital's central district in a week.",
-    "The Fed raised rates a quarter point to 4.00%-4.25% on a 12-0 vote and projected more tightening through 2027.",
-    "Ulefnersen became the first ALS drug to show a statistically significant benefit in both function and survival, cutting the risk of death or ventilation 72%.",
-    "The Senate blocked its year-end funding package 45-50, leaving a stopgap bill and 48 hours before a shutdown.",
-    "Broadcom's AI chip revenue hit $22.3 billion, up 245%, and it raised its fiscal 2027 AI forecast to $125 billion.",
-    "Britain's competition regulator opened an abuse-of-dominance case against Meta for cutting rival AI assistants off from WhatsApp.",
-    "Bristol Myers Squibb agreed to buy Halia Therapeutics for $1.8 billion in cash, its first biotech acquisition of the year.",
-    "Spotify cut about 400 jobs, 5% of its staff, despite 788 million users and growing revenue.",
-    "Trump had an aide email the Fed's governors demanding a cut during their blackout period; the board he appealed to voted 12-0 to raise rates."
+    "Nscale paused construction on the West Virginia campus Anthropic pledged up to $45 billion to use, and walked away from its $1.65 billion Anyscale deal.",
+    "The House passed a fourth Iran war powers resolution 213-208, with four Republicans crossing over; the Senate killed the last one.",
+    "November inflation held at 3.7% while core inflation rose to 2.9% from 2.6% in September, so the underlying trend is still climbing.",
+    "Pediatricians now say infants as young as 6 months should consider an early measles shot before long domestic trips, in the worst US outbreak in 35 years.",
+    "Federal funding lapses at midnight tonight; the Senate votes on a House stopgap through March 19 with an Iran war-powers vote as the sticking point.",
+    "The Dow fell about 1,590 points, roughly 3.1%, its worst day since November 5, as AI financing fears met a 3.7% inflation print.",
+    "Rubio called Zelensky's criticism of Washington 'ungrateful' and said the war is 'not on the verge of a resolution'; Putin repeated his terms a day later.",
+    "The administration asked the Supreme Court to block the restoration of protected status for nearly 600,000 Venezuelans before it takes effect December 15.",
+    "Amazon committed to 28 Relativity Space launches out of more than 70 reserved, a 'multibillion-dollar' bet to catch Starlink.",
+    "Trump ordered White House lawyers to investigate the paid pardon-lobbying business that grew up around his own clemency grants."
   ],
   "items": [
     {
       "slot": 1,
       "category": "AI Industry",
-      "headline": "Nvidia's delayed quarterly report discloses four federal and state investigations and failed internal controls",
-      "body": "Nvidia filed its delayed quarterly report Wednesday, three weeks after reporting earnings. The filing discloses that the SEC, the Justice and Commerce departments and multiple state authorities are investigating Megaspeed, export-control compliance, chief executive Jensen Huang's relationships and the company's internal controls, and that federal prosecutors in Northern California issued a grand jury subpoena in December 2025. Huang and finance chief Colette Kress concluded that disclosure controls were not effective as of October 25. Eight shareholder suits have been filed since November 9.",
-      "plain": "A 10-Q is the quarterly homework public companies file with regulators, and companies almost never file one late, because lateness itself signals trouble. Nvidia makes the chips nearly all modern AI runs on, and US law bars selling its best ones to China. The filing is Nvidia saying, in its own words, that four sets of investigators are examining whether those chips reached China anyway, and examining its chief executive. Calling its own disclosure controls \"not effective\" means it cannot currently guarantee what it reports is complete.",
-      "why": "A company does not describe its own reporting controls as ineffective unless lawyers have concluded the alternative is worse, which means the disclosures investors have already relied on are now in question.",
+      "headline": "Nscale halts construction on the data center Anthropic pledged $45 billion to use",
+      "body": "Nscale said on December 9 it has begun a managed ramp-down of construction at its Monarch Compute Campus in West Virginia because project financing has not closed, citing market conditions. Anthropic had committed up to $45 billion to use Nvidia chips hosted there, with a second agreement covering about 460 megawatts negotiated in October. Bloomberg reported that talks with Nvidia to backstop a bridge loan with credit guarantees have dragged on unresolved. Nscale also abandoned its $1.65 billion acquisition of Anyscale, which had depended on its stalled IPO.",
+      "plain": "Anthropic builds AI systems but rents the warehouses of chips they run on. Nscale is one of the firms that builds those warehouses, and it was putting up a huge one in West Virginia. Building it costs billions up front, years before any rent arrives, so Nscale has to borrow first. The loan has not come through and Nvidia, which was going to help guarantee it, has not signed. The catch is the order of events: Anthropic's $45 billion promise was never the hard part.",
+      "why": "The bottleneck in the AI buildout has moved from chips and power to the loans that pay for both, so one lender's hesitation can now stall tens of billions in announced compute.",
       "sources": [
         {
-          "outlet": "SEC filing (Nvidia Form 10-Q)",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic"
         },
         {
-          "outlet": "ABC News",
-          "url": "https://abcnews.com/Business/nvidia-delayed-release-latest-quarterly-report/story?id=138751083"
+          "outlet": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/"
         },
         {
-          "outlet": "The Washington Times",
-          "url": "https://www.washingtontimes.com/news/2026/dec/7/nvidia-flags-material-weaknesses-financial-controls-delays-sec-filing/"
+          "outlet": "Quartz",
+          "url": "https://qz.com/nscale-pausing-anthropic-data-center-west-virginia-121026"
         }
       ]
     },
     {
       "slot": 2,
       "category": "International Affairs",
-      "headline": "Houthi missile strikes Riyadh's Kingdom Tower, injuring 13",
-      "body": "A projectile fired by Yemen's Houthis struck the Kingdom Tower in central Riyadh on Wednesday, Saudi civil defense said, injuring 13 people, seven Saudi citizens and six foreign residents, and causing material damage. The Houthis had urged people to clear the area beforehand and called the tower a legitimate target in retaliation for Saudi strikes in Yemen. It was the third attack on the capital's central district in a week, after an intercepted missile damaged the nearby Taawanyah Tower on December 3.",
-      "plain": "The Houthis control much of northern Yemen and have fought a Saudi-led coalition on and off for a decade. For most of that time their missiles aimed at Saudi Arabia were shot down before landing. What changed is that one reached a landmark office tower in the middle of the capital, in a district full of banks and company headquarters. The warning they issued first is the tell: the aim was not casualties but proof the city can be reached, a message to insurers and foreign firms.",
-      "why": "Saudi Arabia's economic plan depends on foreign companies treating Riyadh as a safe place to put staff and money, and a missile landing downtown prices that risk differently than one intercepted overhead.",
+      "headline": "House passes a fourth resolution to end the Iran war, 213-208",
+      "body": "The House voted 213-208 on December 10 for a war powers resolution directing the president to end hostilities with Iran. Four Republicans joined 209 Democrats: Thomas Massie of Kentucky, who sponsored it, Brian Fitzpatrick of Pennsylvania, Nancy Mace of South Carolina and Warren Davidson of Ohio. That is three fewer Republicans than the last such resolution drew before the midterms. The Senate rejected the previous one in November, and the administration has dismissed the repeated votes. Massie leaves Congress in January after losing his primary to a Trump-backed challenger.",
+      "plain": "A war powers resolution is Congress using a 1973 law to order a president to stop a military action it never authorized. The House has now done this four times over the Iran war, and this attempt will almost certainly go nowhere, because the Senate must agree and the president would have to sign the order constraining himself. The arithmetic is the real story: Republican defections fell from seven to four, and the member who keeps forcing the vote is leaving next month.",
+      "why": "The shrinking Republican crossover vote, and the exit of the measure's sponsor, suggest the congressional check on this war is weakening rather than building toward a veto-proof majority.",
       "sources": [
         {
-          "outlet": "NPR",
-          "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/"
         },
         {
-          "outlet": "CBC",
-          "url": "https://www.cbc.ca/news/world/houthi-attack-kingdom-tower-saudi-ariabia-9.7453773"
+          "outlet": "Stars and Stripes",
+          "url": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html"
         },
         {
-          "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
+          "outlet": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com/news/house/4830536/house-passes-iran-war-powers-resolution-trump/"
         }
       ]
     },
     {
       "slot": 3,
       "category": "Economics",
-      "headline": "The Fed raised rates to 4.00%-4.25% and signaled more increases next year",
-      "body": "The Federal Open Market Committee raised its benchmark rate a quarter point Wednesday to a target range of 4.00% to 4.25%, its second increase of 2026, on a unanimous 12-0 vote. Chair Kevin Warsh said inflation \"has remained too high\" alongside a solid labor market. New projections put the median rate at 4.6% at the end of 2027, up from 4.1% in September. The 10-year Treasury yield fell more than five basis points to 4.957%; November inflation data is due Thursday morning.",
-      "plain": "The Fed's one real tool is the price of short-term borrowing, which it pushes up to cool spending when prices rise too fast. Raising rates while the job market is healthy is the harder choice, because it makes mortgages and business loans costlier for people in no crisis. The bond market's reaction is the interesting part: long-term rates fell even as the Fed pushed short-term rates up. That happens when investors believe inflation really is coming down.",
-      "why": "A unanimous hike with a higher 2027 rate path tells you the committee now thinks it has an inflation problem rather than a timing problem, and that borrowing costs stay elevated for at least another year.",
+      "headline": "Inflation held at 3.7% in November, but the underlying trend kept rising",
+      "body": "The Bureau of Labor Statistics reported on December 10 that consumer prices fell 0.1% in November from October and rose 3.7% from a year earlier, matching forecasts. The monthly decline came almost entirely from energy: gasoline fell 8.6% and overall energy costs dropped 4.6%. Core inflation, which excludes food and energy, rose 0.2% on the month and 2.9% over the year, up from 2.6% in September. Outlets disagree on October's annual headline rate, reporting either 4.1% or 3.7%. The release landed the morning after the Federal Reserve raised rates again.",
+      "plain": "There are two inflation numbers and they tell different stories. The headline rate counts everything including fuel, and it looks flat because gasoline got much cheaper. The core rate strips out food and energy, which swing for reasons unrelated to the broader economy, making it the better read on where prices are heading. Core has now climbed for two straight months. So the calm top-line figure rests on a one-off drop at the pump, and underneath it the trend is moving the wrong way.",
+      "why": "Cheap gasoline is masking an accelerating core trend, which is exactly the combination that justifies a central bank tightening while the headline number looks stable.",
       "sources": [
         {
-          "outlet": "Federal Reserve",
-          "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf"
-        },
-        {
           "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"
+          "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
         },
         {
-          "outlet": "Kiplinger",
-          "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+          "outlet": "Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+        },
+        {
+          "outlet": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/10/november-cpi-inflation-sticks-at-3-7-as-the-feds-interest-rate-battle-gets-tougher/"
         }
       ]
     },
     {
       "slot": 4,
       "category": "Healthcare",
-      "headline": "An ALS drug showed a benefit in both function and survival for the first time",
-      "body": "Otsuka and Ionis presented full Phase 3 results for ulefnersen at the 37th International Symposium on ALS/MND, reporting a 72% reduction in the combined risk of death, permanent ventilation or rescue treatment versus placebo in FUS-ALS, across a primary analysis of 73 patients. The companies call it the first therapy to show a statistically significant benefit on both function and survival in a placebo-controlled ALS trial. Otsuka said it is discussing expedited approval pathways with the FDA.",
-      "plain": "ALS destroys the nerve cells that control muscles, and most people die within a few years, usually when the muscles that run breathing give out. FUS-ALS is a rare version caused by a broken gene called FUS, whose protein poisons those cells. Ulefnersen is a short piece of synthetic genetic material that sticks to the cell's instructions for making that protein so they cannot be read. Only 73 people were in the main analysis, so the effect is real but measured on a small group.",
-      "why": "Showing that switching off a single disease-causing gene changes how long ALS patients live turns the genetic subtypes of the disease into drug targets rather than just diagnostic labels.",
+      "headline": "Pediatricians recommend early measles shots for infants traveling inside the US",
+      "body": "The American Academy of Pediatrics said on December 9 that parents should consider an early measles dose for infants aged 6 to 11 months before long domestic trips by plane, train or bus, or before travel to areas with higher transmission. Previously the early dose was advised only for international travel or outbreak areas. It should come at least two weeks before departure, and those infants still need two doses after their first birthday. CDC data showed 6,943 confirmed US cases in 2026 as of December 3, the most in 35 years. Trackers put deaths between 12 and 15.",
+      "plain": "Babies normally get their first measles shot at 12 months, because before then their mother's borrowed antibodies interfere with the vaccine. Doctors are now judging that an interfering shot beats no protection when measles is spreading widely, so they are pulling the first dose forward for babies in crowded travel settings. The cost is real: a dose given too early can leave a weaker long-term immune response, which is why those babies still need the two normal doses later.",
+      "why": "Pediatricians rewriting the infant vaccination schedule around domestic travel concedes that measles now spreads continuously inside the United States rather than arriving from abroad.",
       "sources": [
         {
-          "outlet": "Ionis",
-          "url": "https://ir.ionis.com/news-releases/news-release-details/ionis-presents-positive-phase-3-data-ulefnersen-fus-als"
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/health/health-news/babies-6-months-get-early-measles-shots-pediatricians-rcna613696"
         },
         {
-          "outlet": "Otsuka",
-          "url": "https://www.otsuka-us.com/news/otsuka-presents-unprecedented-phase-3-data-ulefnersen-first-therapy-demonstrate-statistically"
+          "outlet": "CIDRAP",
+          "url": "https://www.cidrap.umn.edu/measles/taking-plane-grandma-s-house-you-might-consider-getting-your-baby-early-measles-shot"
         },
         {
-          "outlet": "NeurologyLive",
-          "url": "https://www.neurologylive.com/view/ulefnersen-hits-function-survival-end-points-phase-3-fus-als-trial"
+          "outlet": "CDC",
+          "url": "https://www.cdc.gov/measles/data-research/index.html"
         }
       ]
     },
     {
       "slot": 5,
       "category": "Wildcard - Economics",
-      "headline": "The Senate blocked its year-end funding package two days before money runs out",
-      "body": "The Senate voted 45-50 on Wednesday to advance Majority Leader John Thune's year-end funding vehicle, 15 short of the 60 needed. It would have funded the government through March 19, 2027 while carrying the defense authorization bill, a five-year farm bill, health provisions and a surveillance renewal. Democrats objected that final text had not been released; Republicans including Mike Lee and Rick Scott also voted no. The House earlier passed a narrower stopgap 344-74. Funding expires at midnight Friday.",
-      "plain": "Congress has to pass spending bills for the government to keep paying people, and when it runs out of time it passes a stopgap extending last year's funding. Leaders tried to attach everything still unfinished to that stopgap, on the theory that a bill nobody can afford to block is the best vehicle for bills that cannot pass alone. Democrats refused to vote for a package whose text they had not seen. That leaves the plain House stopgap and about two days.",
-      "why": "Bundling the defense authorization and the farm bill into the shutdown deadline means both now live or die on the same vote, so each side's leverage grows as the clock runs down.",
+      "headline": "Federal funding lapses at midnight tonight, with an Iran vote the remaining obstacle",
+      "body": "Senate Majority Leader John Thune has set a Friday evening vote on the stripped-down stopgap the House passed 344-74 on December 9, hours before funding lapses at midnight. It would fund the government through March 19, 2027, carry full-year funding for Veterans Affairs, military construction and the legislative branch, and extend farm programs through September. Thune's broader package, pairing the stopgap with the defense authorization and farm bills, failed a procedural vote 45-50. Democrats want a vote limiting military action in Iran, and beating the deadline requires all 100 senators to agree to move quickly.",
+      "plain": "Congress funds the government in chunks, and when a deadline passes without a new bill, agencies legally cannot spend and much of the government stops. The House already passed a short bill extending current funding to March, the easy option. The Senate must pass identical text, and any single senator can push that past midnight by refusing to speed up the schedule. Democrats are using that leverage to demand a separate vote on the Iran war, so tonight's holdup is not about spending at all.",
+      "why": "The funding deadline has become the lever Senate Democrats are using on the Iran war, which means the shutdown risk turns on war powers rather than any budget dispute.",
       "sources": [
         {
+          "outlet": "NPR",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+        },
+        {
           "outlet": "The Hill",
-          "url": "https://thehill.com/homenews/senate/6270332-senate-democrats-block-thune-funding-bill/"
+          "url": "https://thehill.com/homenews/senate/6271842-senate-set-vote-shutdown/"
         },
         {
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
+          "outlet": "Government Executive",
+          "url": "https://www.govexec.com/management/2026/12/house-passes-stopgap-spending-bill-avert-government-shutdown/417676/"
         }
       ]
     },
     {
       "slot": 6,
-      "category": "Wildcard - AI Industry",
-      "headline": "Broadcom's AI chip sales tripled and it raised its 2027 AI forecast to $125 billion",
-      "body": "Broadcom reported fiscal fourth-quarter revenue of about $35.4 billion Wednesday, up 97% year over year and above the roughly $34.9 billion expected, with adjusted earnings of $3.91 a share. AI semiconductor revenue was $22.3 billion, up 245% and ahead of the $21.3 billion consensus. The company raised its fiscal 2027 AI revenue forecast to $125 billion from $115 billion, and guided first-quarter AI revenue to $26 billion. The stock rose about 4% after hours.",
-      "plain": "Nvidia sells general-purpose AI chips to everyone. Broadcom does something different: it co-designs custom chips for a handful of giant customers who want their own silicon rather than renting Nvidia's, and sells the gear that wires thousands of them into one machine. Its order book therefore reads what the largest buyers have actually committed to build, not what they say. The counterweight is how it is financed: Fitch warned this week that much of the buildout rests on borrowed money.",
-      "why": "Custom-chip orders are placed years ahead, so Broadcom's raised forecast is the clearest signal yet that the largest AI buyers have locked in capital spending through 2027 regardless of near-term demand.",
+      "category": "Wildcard - Economics",
+      "headline": "Dow drops about 1,590 points as AI financing fears meet a 3.7% inflation print",
+      "body": "US stocks had their worst day since November 5 on December 10. Tallies differ: the Dow closed near 49,149, down 1,586.58 points or 3.13%, with other counts putting the drop at 1,595 and 1,610 points. The S&P 500 fell 2.91% to 7,046.57 and the Nasdaq Composite lost 3.03%. Nvidia fell more than 5%, AMD and CoreWeave more than 6%, and Nebius nearly 10%, while Caterpillar was the heaviest Dow loser at roughly 7.8%. One tally put the day's loss in US equity value above $2 trillion.",
+      "plain": "Two worries landed the same morning. The first is that companies borrowing to build AI data centers may not be able to keep borrowing, which would slow the orders carrying chipmakers and industrial suppliers. The second is that inflation is not really falling. Caterpillar dropping nearly 8% is the detail that does not fit a pure technology story, because it sells the machines that dig data center foundations. That is how a financing scare in AI reaches the rest of the market.",
+      "why": "The AI trade and the inflation trade have become the same trade, so a credit scare in data centers no longer stays inside the technology sector.",
       "sources": [
         {
-          "outlet": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+          "outlet": "UPI",
+          "url": "https://www.upi.com/Top_News/US/2026/12/10/stocks-AI-inflation-wall-street/3921796935581"
         },
         {
-          "outlet": "SiliconANGLE",
-          "url": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/"
+          "outlet": "Invezz",
+          "url": "https://invezz.com/ie/news/2026/12/10/dow-jones-plunges-1595-points-as-ai-financing-fears-and-inflation-weigh-on-stocks/"
+        },
+        {
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
         }
       ]
     },
     {
       "slot": 7,
-      "category": "Wildcard - AI Industry",
-      "headline": "Britain opened a competition case against Meta over blocking rival AI assistants on WhatsApp",
-      "body": "The UK Competition and Markets Authority said Wednesday it is investigating whether Meta abused a dominant position by restricting rival AI agents on WhatsApp. The regulator said Meta withdrew or barred WhatsApp access for several competing assistants, some of which previously had it, while its own assistant, Muse, got prominent placement after launching in Britain on November 23. The CMA is minded to impose interim measures forcing Meta to restore access during the case. Meta said Muse does not use the WhatsApp Business API.",
-      "plain": "WhatsApp is how a large share of the world sends messages, and for a while any company could plug a chatbot into it through a developer interface, so you could message that assistant like a friend. The CMA says Meta cut off competitors around the time it put its own assistant in the app. The legal question is not whether Muse is any good; it is whether owning the pipe lets you choose who else may use it. Interim measures matter more than the eventual ruling, because defaults harden fast.",
-      "why": "If regulators force messaging platforms to carry rival assistants, distribution stops being the moat in consumer AI, which is currently the main advantage Meta and Google hold over better-funded model developers.",
+      "category": "Wildcard - International Affairs",
+      "headline": "Rubio calls Zelensky ungrateful and says the Ukraine war is not near resolution",
+      "body": "At a year-end press conference on December 9 that ran more than two and a half hours, Secretary of State Marco Rubio answered Zelensky's comment to Politico that Washington does not want Ukraine to win. Rubio called it an ungrateful statement, said the United States has given more assistance than any country, and said everyone should assume a war of almost five years is not on the verge of a resolution. Envoys Steve Witkoff and Jared Kushner had said a week earlier that everyone is now saying the right things. Putin used his own year-end conference on December 10 to restate demands Zelensky rejects: withdrawal from Donetsk, no NATO bid and limits on Ukraine's military.",
+      "plain": "The United States is running two messages on Ukraine at once. Witkoff and Kushner, the president's personal envoys, have been talking up progress. Rubio, who runs the State Department, spent his year-end briefing saying the opposite. A day later Putin listed the same demands he has made for years, the ones Ukraine always refuses, because giving up Donetsk and any path into NATO would leave it undefended against a repeat invasion. When negotiators and diplomats describe the same talks in opposite terms, that gap is the news.",
+      "why": "The administration's optimistic envoys and its pessimistic secretary of state cannot both be briefing accurately, and Putin's unchanged terms indicate which account to credit.",
       "sources": [
         {
-          "outlet": "CMA (GOV.UK)",
-          "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+          "outlet": "NPR",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6070971/marco-rubio-addresses-ukraine-iran-and-china-in-end-of-year-press-conference"
         },
         {
-          "outlet": "UPI",
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/09/cma-investigates-meta-ai-agents/5441796841613/"
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/politics/national-security/rubio-calls-zelenskyys-comments-ungrateful-rcna613405"
+        },
+        {
+          "outlet": "The Hill",
+          "url": "https://thehill.com/policy/international/6270330-rubio-press-conference-nvidia-zelensky"
         }
       ]
     },
     {
       "slot": 8,
-      "category": "Wildcard - Healthcare",
-      "headline": "Bristol Myers Squibb is buying Halia Therapeutics for $1.8 billion",
-      "body": "Bristol Myers Squibb agreed Thursday to acquire privately held Halia Therapeutics for $1.8 billion in cash plus contingent milestone payments. The asset is ofirnoflast, an oral NEK7 inhibitor that blocks assembly of the NLRP3 inflammasome, in development for lower-risk myelodysplastic syndromes, in which bone marrow fails to make enough healthy red blood cells. The FDA granted it orphan status in 2025 and fast track designation in 2026, and Halia plans to start a Phase 2b trial by year end.",
-      "plain": "Large drugmakers lose most of a product's revenue the month its patent expires and generics arrive, so they buy small companies to refill the shelf. Bristol Myers Squibb has several of those cliffs coming. Halia's drug targets inflammation inside bone marrow: a protein assembly called the inflammasome switches on a response that, stuck on, stops the marrow making enough red blood cells. Paying $1.8 billion for a drug that has not begun its mid-stage efficacy trial is a bet on the biology, not the data.",
-      "why": "A pre-Phase 2b asset fetching $1.8 billion in cash shows how expensive late-stage pipeline is right now, and how early big pharma is willing to buy to cover its patent cliffs.",
+      "category": "Wildcard - International Affairs",
+      "headline": "Administration asks the Supreme Court to block restored protections for 600,000 Venezuelans",
+      "body": "The administration filed an emergency application at the Supreme Court on December 10, a day after the Ninth Circuit upheld an order restoring Temporary Protected Status for Venezuelan nationals, asking the justices to summarily reverse it. Solicitor General John Sauer argued the decision was so obviously wrong that it cries out for summary reversal, and that the appeals court disregarded the Supreme Court's June ruling in Doe limiting most TPS lawsuits. Sauer warned roughly 2,000 detained Venezuelans could be released and more than 300 removal orders halted, though detainee counts vary. Nearly 600,000 people are affected, and the order takes effect December 15 absent action.",
+      "plain": "Temporary Protected Status lets people from countries in crisis live and work in the United States legally, and losing it makes them deportable. The administration ended it for Venezuelans, courts blocked that, and the case has bounced between the Supreme Court and the Ninth Circuit repeatedly. The unusual ask here is not just a pause but for the justices to decide the merits immediately, without full argument. The deadline does the work: protections return automatically on December 15 if the court does nothing.",
+      "why": "Seeking summary reversal rather than a stay bets the justices will treat their own earlier orders as settling the question, which would foreclose most remaining TPS litigation.",
       "sources": [
         {
-          "outlet": "Endpoints News",
-          "url": "https://endpoints.news/bristol-myers-to-buy-blood-disorder-biotech-halia-for-1-8b/"
+          "outlet": "SCOTUSblog",
+          "url": "https://www.scotusblog.com/2026/12/trump-administration-asks-justices-to-overturn-or-pause-lower-court-ruling-allowing-protections-/"
         },
         {
-          "outlet": "Investing.com (Reuters)",
-          "url": "https://ca.investing.com/news/stock-market-news/bms-to-acquire-halia-therapeutics-for-18b-in-cash-93CH-5006419"
+          "outlet": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com/news/supreme-court/4830535/trump-administration-supreme-court-court-revival-tps-venezuela/"
         },
         {
-          "outlet": "TipRanks",
-          "url": "https://www.tipranks.com/news/bristol-myers-squibb-buys-blood-cancer-biotech-halia-therapeutics-for-1-8-billion-before-key-patent-expirations"
+          "outlet": "Yahoo News",
+          "url": "https://www.yahoo.com/news/us/articles/trump-administration-asks-supreme-court-233634091.html"
         }
       ]
     },
     {
       "slot": 9,
       "category": "Tech",
-      "headline": "Spotify cut 400 jobs while reporting record users and growing revenue",
-      "body": "Spotify said Wednesday it is cutting about 400 jobs, roughly 5% of its workforce, in what its co-chief executives called a leadership and structure overhaul. The company reported 788 million monthly active users in the third quarter, up 11% year over year, and said the business remains strong. It is also proposing changes affecting about 250 further roles in 2027, closing its Netherlands office and shrinking engineering in Germany. Departing staff get pay through 2026 plus severance averaging seven months.",
-      "plain": "Layoffs usually follow bad results. These did not: Spotify has more listeners and more revenue than a year ago. What is being cut is the middle, the coordination layer that moves decisions between teams, which is the part companies now believe software can absorb. The geography tells you most. Closing the Netherlands office and shrinking engineering in Germany concentrates the work, and because European staff have works councils with consultation rights, those 250 further roles are a proposal rather than a decision.",
-      "why": "When a company with growing revenue cuts staff anyway, it is repricing how many people the work requires, which is a harder signal for tech employment than cuts made under financial pressure.",
+      "headline": "Amazon reserves more than 70 Relativity Space launches for its Leo satellite network",
+      "body": "Amazon said on December 10 that Relativity Space will make at least 70 Terran R launches available to it, with Amazon firmly committing to 28, beginning in 2028. Amazon called it a significant multibillion-dollar commitment but did not disclose terms. The deal expands a 2024 agreement and covers first-generation Leo satellites plus the Leo Gen 2 and direct-to-device systems in development. Relativity, backed by Eric Schmidt, has secured Space Force approval for a second pad at Cape Canaveral. It follows 120 additional Blue Origin New Glenn launches Amazon booked earlier this month.",
+      "plain": "Amazon is building Leo, a network of internet satellites to rival SpaceX's Starlink, and it is years behind. The constraint is not satellites but rockets: there are not enough launches to lift thousands of them, and the alternatives have had a bad year, with one launchpad destroyed by an explosion and another rocket losing 40 satellites. So Amazon is buying capacity on a rocket that has not flown yet, for flights starting in 2028. Only 28 of the 70-plus launches are firm orders.",
+      "why": "Launch capacity rather than satellite manufacturing decides whether anyone can challenge Starlink, and Amazon is now paying for rockets that do not yet exist to secure it.",
       "sources": [
         {
-          "outlet": "UPI",
-          "url": "https://www.upi.com/Top_News/US/2026/12/09/spotify-layoffs/6691796826143/"
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/amazon-buys-70-launches-from-relativity-space-for-leo-satellites"
         },
         {
-          "outlet": "The Seattle Times",
-          "url": "https://www.seattletimes.com/business/spotify-lays-off-5-of-its-workforce/"
+          "outlet": "Quartz",
+          "url": "https://qz.com/amazon-relativity-space-leo-launch-deal-121026"
+        },
+        {
+          "outlet": "Light Reading",
+          "url": "https://www.lightreading.com/satellite/amazon-leo-to-ride-relativity-s-terran-r-rocket-for-70-plus-launches"
         }
       ]
     },
     {
       "slot": 10,
       "category": "Trump News",
-      "headline": "Trump's aide emailed the Fed's governors demanding a cut during their blackout period; they voted 12-0 to raise rates",
-      "body": "Natalie Harp, an aide to the president, emailed members of the Federal Reserve's Board of Governors over the weekend of December 5-6 conveying Trump's demand for a \"giant\" rate cut, CNBC reported; the email arrived during the pre-meeting blackout period, when officials are barred from discussing policy publicly. ABC News reported it matched a Truth Social post Trump published Tuesday word for word. On Wednesday the committee voted 12-0 to raise rates. Asked about the emails, Chair Kevin Warsh said: \"You might be disappointed to hear I did not receive one of those emails.\" In an NBC News interview in February, before Warsh was confirmed, Trump said he would not have chosen him if Warsh had wanted rate increases.",
-      "plain": "The Fed sets interest rates, and by long practice presidents do not lobby it directly, because the institution's value rests on lenders believing its decisions are about inflation and not elections. The blackout period is the stretch before a meeting when officials say nothing publicly, so nobody can trade on hints. An email from the president's staff landing in governors' inboxes during that window is unusual on its own. The arithmetic afterwards is what makes it notable: all twelve voters went the other way.",
-      "why": "A pressure campaign that produces a unanimous vote the other way leaves the president weaker than silence would have, because it put the cost of defying him on the public record at zero.",
+      "headline": "Trump orders a review of the paid pardon-lobbying business built around his own clemency grants",
+      "body": "The New York Times reported on December 9, with CBS News confirming independently, that Trump directed the White House Counsel's Office at a meeting on clemency applications to determine whether people seeking clemency paid lobbyists to get their cases in front of him. The office has begun drafting a form that could require applicants to disclose whether they paid for help, how much and to whom. The Times reported Trump has been voicing frustration that people close to him are accepting money from wealthy clemency recipients. A Reuters investigation cited in an August report by House Judiciary Committee Democrats found brokers charging as much as $2 million per engagement and firms fielding offers of $5 million. Paying for clemency help is legal and often absent from published lobbying disclosures. Spokeswoman Lauren Bis said the industry has no influence and that those spending on it are foolishly wasting their money. No finding of wrongdoing has been announced, and the review's results may not be made public.",
+      "plain": "A presidential pardon cannot be appealed or reviewed by anyone, which makes access to the president the only thing that matters in getting one. That created a business: consultants charging large sums to walk an application in front of him. Trump has now asked his own lawyers to find out who paid whom. The stated motive is the detail worth noting. According to the Times, the complaint is not that money shapes pardons but that people close to him are collecting it.",
+      "why": "An internal review whose results may never be released is the weakest available answer to a market in access that exists only because the pardon power answers to no one.",
       "sources": [
         {
-          "outlet": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-pardon-industry-review/"
         },
         {
-          "outlet": "ABC News",
-          "url": "https://abcnews.com/Politics/trump-tells-federal-reserve-cut-interest-rates-email/story?id=138783258"
+          "outlet": "Philadelphia Inquirer",
+          "url": "https://www.inquirer.com/politics/nation/trump-orders-review-pardon-industry-20261210.html"
         },
         {
-          "outlet": "Fortune",
-          "url": "https://fortune.com/2026/12/09/kevin-warsh-fed-reserve-chair-rate-hike-trump-email-natalie-harp"
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/politics/donald-trump/trump-pardons-drive-big-burgeoning-business-lobbyists-rcna209801"
         }
       ]
     }

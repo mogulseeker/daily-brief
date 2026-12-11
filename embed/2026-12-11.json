@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-11",
+  "dateLabel": "Friday, December 11, 2026",
+  "generated": "2026-12-11T13:16:27Z",
+  "tldr": [
+    "Nscale paused construction on the West Virginia campus Anthropic pledged up to $45 billion to use, and walked away from its $1.65 billion Anyscale deal.",
+    "The House passed a fourth Iran war powers resolution 213-208, with four Republicans crossing over; the Senate killed the last one.",
+    "November inflation held at 3.7% while core inflation rose to 2.9% from 2.6% in September, so the underlying trend is still climbing.",
+    "Pediatricians now say infants as young as 6 months should consider an early measles shot before long domestic trips, in the worst US outbreak in 35 years.",
+    "Federal funding lapses at midnight tonight; the Senate votes on a House stopgap through March 19 with an Iran war-powers vote as the sticking point.",
+    "The Dow fell about 1,590 points, roughly 3.1%, its worst day since November 5, as AI financing fears met a 3.7% inflation print.",
+    "Rubio called Zelensky's criticism of Washington 'ungrateful' and said the war is 'not on the verge of a resolution'; Putin repeated his terms a day later.",
+    "The administration asked the Supreme Court to block the restoration of protected status for nearly 600,000 Venezuelans before it takes effect December 15.",
+    "Amazon committed to 28 Relativity Space launches out of more than 70 reserved, a 'multibillion-dollar' bet to catch Starlink.",
+    "Trump ordered White House lawyers to investigate the paid pardon-lobbying business that grew up around his own clemency grants."
+  ],
+  "items": [
+    {
+      "slot": 1,
+      "category": "AI Industry",
+      "headline": "Nscale halts construction on the data center Anthropic pledged $45 billion to use",
+      "body": "Nscale said on December 9 it has begun a managed ramp-down of construction at its Monarch Compute Campus in West Virginia because project financing has not closed, citing market conditions. Anthropic had committed up to $45 billion to use Nvidia chips hosted there, with a second agreement covering about 460 megawatts negotiated in October. Bloomberg reported that talks with Nvidia to backstop a bridge loan with credit guarantees have dragged on unresolved. Nscale also abandoned its $1.65 billion acquisition of Anyscale, which had depended on its stalled IPO.",
+      "plain": "Anthropic builds AI systems but rents the warehouses of chips they run on. Nscale is one of the firms that builds those warehouses, and it was putting up a huge one in West Virginia. Building it costs billions up front, years before any rent arrives, so Nscale has to borrow first. The loan has not come through and Nvidia, which was going to help guarantee it, has not signed. The catch is the order of events: Anthropic's $45 billion promise was never the hard part.",
+      "why": "The bottleneck in the AI buildout has moved from chips and power to the loans that pay for both, so one lender's hesitation can now stall tens of billions in announced compute.",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic"
+        },
+        {
+          "outlet": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/"
+        },
+        {
+          "outlet": "Quartz",
+          "url": "https://qz.com/nscale-pausing-anthropic-data-center-west-virginia-121026"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "category": "International Affairs",
+      "headline": "House passes a fourth resolution to end the Iran war, 213-208",
+      "body": "The House voted 213-208 on December 10 for a war powers resolution directing the president to end hostilities with Iran. Four Republicans joined 209 Democrats: Thomas Massie of Kentucky, who sponsored it, Brian Fitzpatrick of Pennsylvania, Nancy Mace of South Carolina and Warren Davidson of Ohio. That is three fewer Republicans than the last such resolution drew before the midterms. The Senate rejected the previous one in November, and the administration has dismissed the repeated votes. Massie leaves Congress in January after losing his primary to a Trump-backed challenger.",
+      "plain": "A war powers resolution is Congress using a 1973 law to order a president to stop a military action it never authorized. The House has now done this four times over the Iran war, and this attempt will almost certainly go nowhere, because the Senate must agree and the president would have to sign the order constraining himself. The arithmetic is the real story: Republican defections fell from seven to four, and the member who keeps forcing the vote is leaving next month.",
+      "why": "The shrinking Republican crossover vote, and the exit of the measure's sponsor, suggest the congressional check on this war is weakening rather than building toward a veto-proof majority.",
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/"
+        },
+        {
+          "outlet": "Stars and Stripes",
+          "url": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html"
+        },
+        {
+          "outlet": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com/news/house/4830536/house-passes-iran-war-powers-resolution-trump/"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "category": "Economics",
+      "headline": "Inflation held at 3.7% in November, but the underlying trend kept rising",
+      "body": "The Bureau of Labor Statistics reported on December 10 that consumer prices fell 0.1% in November from October and rose 3.7% from a year earlier, matching forecasts. The monthly decline came almost entirely from energy: gasoline fell 8.6% and overall energy costs dropped 4.6%. Core inflation, which excludes food and energy, rose 0.2% on the month and 2.9% over the year, up from 2.6% in September. Outlets disagree on October's annual headline rate, reporting either 4.1% or 3.7%. The release landed the morning after the Federal Reserve raised rates again.",
+      "plain": "There are two inflation numbers and they tell different stories. The headline rate counts everything including fuel, and it looks flat because gasoline got much cheaper. The core rate strips out food and energy, which swing for reasons unrelated to the broader economy, making it the better read on where prices are heading. Core has now climbed for two straight months. So the calm top-line figure rests on a one-off drop at the pump, and underneath it the trend is moving the wrong way.",
+      "why": "Cheap gasoline is masking an accelerating core trend, which is exactly the combination that justifies a central bank tightening while the headline number looks stable.",
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
+        },
+        {
+          "outlet": "Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+        },
+        {
+          "outlet": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/10/november-cpi-inflation-sticks-at-3-7-as-the-feds-interest-rate-battle-gets-tougher/"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "category": "Healthcare",
+      "headline": "Pediatricians recommend early measles shots for infants traveling inside the US",
+      "body": "The American Academy of Pediatrics said on December 9 that parents should consider an early measles dose for infants aged 6 to 11 months before long domestic trips by plane, train or bus, or before travel to areas with higher transmission. Previously the early dose was advised only for international travel or outbreak areas. It should come at least two weeks before departure, and those infants still need two doses after their first birthday. CDC data showed 6,943 confirmed US cases in 2026 as of December 3, the most in 35 years. Trackers put deaths between 12 and 15.",
+      "plain": "Babies normally get their first measles shot at 12 months, because before then their mother's borrowed antibodies interfere with the vaccine. Doctors are now judging that an interfering shot beats no protection when measles is spreading widely, so they are pulling the first dose forward for babies in crowded travel settings. The cost is real: a dose given too early can leave a weaker long-term immune response, which is why those babies still need the two normal doses later.",
+      "why": "Pediatricians rewriting the infant vaccination schedule around domestic travel concedes that measles now spreads continuously inside the United States rather than arriving from abroad.",
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/health/health-news/babies-6-months-get-early-measles-shots-pediatricians-rcna613696"
+        },
+        {
+          "outlet": "CIDRAP",
+          "url": "https://www.cidrap.umn.edu/measles/taking-plane-grandma-s-house-you-might-consider-getting-your-baby-early-measles-shot"
+        },
+        {
+          "outlet": "CDC",
+          "url": "https://www.cdc.gov/measles/data-research/index.html"
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "category": "Wildcard - Economics",
+      "headline": "Federal funding lapses at midnight tonight, with an Iran vote the remaining obstacle",
+      "body": "Senate Majority Leader John Thune has set a Friday evening vote on the stripped-down stopgap the House passed 344-74 on December 9, hours before funding lapses at midnight. It would fund the government through March 19, 2027, carry full-year funding for Veterans Affairs, military construction and the legislative branch, and extend farm programs through September. Thune's broader package, pairing the stopgap with the defense authorization and farm bills, failed a procedural vote 45-50. Democrats want a vote limiting military action in Iran, and beating the deadline requires all 100 senators to agree to move quickly.",
+      "plain": "Congress funds the government in chunks, and when a deadline passes without a new bill, agencies legally cannot spend and much of the government stops. The House already passed a short bill extending current funding to March, the easy option. The Senate must pass identical text, and any single senator can push that past midnight by refusing to speed up the schedule. Democrats are using that leverage to demand a separate vote on the Iran war, so tonight's holdup is not about spending at all.",
+      "why": "The funding deadline has become the lever Senate Democrats are using on the Iran war, which means the shutdown risk turns on war powers rather than any budget dispute.",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+        },
+        {
+          "outlet": "The Hill",
+          "url": "https://thehill.com/homenews/senate/6271842-senate-set-vote-shutdown/"
+        },
+        {
+          "outlet": "Government Executive",
+          "url": "https://www.govexec.com/management/2026/12/house-passes-stopgap-spending-bill-avert-government-shutdown/417676/"
+        }
+      ]
+    },
+    {
+      "slot": 6,
+      "category": "Wildcard - Economics",
+      "headline": "Dow drops about 1,590 points as AI financing fears meet a 3.7% inflation print",
+      "body": "US stocks had their worst day since November 5 on December 10. Tallies differ: the Dow closed near 49,149, down 1,586.58 points or 3.13%, with other counts putting the drop at 1,595 and 1,610 points. The S&P 500 fell 2.91% to 7,046.57 and the Nasdaq Composite lost 3.03%. Nvidia fell more than 5%, AMD and CoreWeave more than 6%, and Nebius nearly 10%, while Caterpillar was the heaviest Dow loser at roughly 7.8%. One tally put the day's loss in US equity value above $2 trillion.",
+      "plain": "Two worries landed the same morning. The first is that companies borrowing to build AI data centers may not be able to keep borrowing, which would slow the orders carrying chipmakers and industrial suppliers. The second is that inflation is not really falling. Caterpillar dropping nearly 8% is the detail that does not fit a pure technology story, because it sells the machines that dig data center foundations. That is how a financing scare in AI reaches the rest of the market.",
+      "why": "The AI trade and the inflation trade have become the same trade, so a credit scare in data centers no longer stays inside the technology sector.",
+      "sources": [
+        {
+          "outlet": "UPI",
+          "url": "https://www.upi.com/Top_News/US/2026/12/10/stocks-AI-inflation-wall-street/3921796935581"
+        },
+        {
+          "outlet": "Invezz",
+          "url": "https://invezz.com/ie/news/2026/12/10/dow-jones-plunges-1595-points-as-ai-financing-fears-and-inflation-weigh-on-stocks/"
+        },
+        {
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
+        }
+      ]
+    },
+    {
+      "slot": 7,
+      "category": "Wildcard - International Affairs",
+      "headline": "Rubio calls Zelensky ungrateful and says the Ukraine war is not near resolution",
+      "body": "At a year-end press conference on December 9 that ran more than two and a half hours, Secretary of State Marco Rubio answered Zelensky's comment to Politico that Washington does not want Ukraine to win. Rubio called it an ungrateful statement, said the United States has given more assistance than any country, and said everyone should assume a war of almost five years is not on the verge of a resolution. Envoys Steve Witkoff and Jared Kushner had said a week earlier that everyone is now saying the right things. Putin used his own year-end conference on December 10 to restate demands Zelensky rejects: withdrawal from Donetsk, no NATO bid and limits on Ukraine's military.",
+      "plain": "The United States is running two messages on Ukraine at once. Witkoff and Kushner, the president's personal envoys, have been talking up progress. Rubio, who runs the State Department, spent his year-end briefing saying the opposite. A day later Putin listed the same demands he has made for years, the ones Ukraine always refuses, because giving up Donetsk and any path into NATO would leave it undefended against a repeat invasion. When negotiators and diplomats describe the same talks in opposite terms, that gap is the news.",
+      "why": "The administration's optimistic envoys and its pessimistic secretary of state cannot both be briefing accurately, and Putin's unchanged terms indicate which account to credit.",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6070971/marco-rubio-addresses-ukraine-iran-and-china-in-end-of-year-press-conference"
+        },
+        {
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/politics/national-security/rubio-calls-zelenskyys-comments-ungrateful-rcna613405"
+        },
+        {
+          "outlet": "The Hill",
+          "url": "https://thehill.com/policy/international/6270330-rubio-press-conference-nvidia-zelensky"
+        }
+      ]
+    },
+    {
+      "slot": 8,
+      "category": "Wildcard - International Affairs",
+      "headline": "Administration asks the Supreme Court to block restored protections for 600,000 Venezuelans",
+      "body": "The administration filed an emergency application at the Supreme Court on December 10, a day after the Ninth Circuit upheld an order restoring Temporary Protected Status for Venezuelan nationals, asking the justices to summarily reverse it. Solicitor General John Sauer argued the decision was so obviously wrong that it cries out for summary reversal, and that the appeals court disregarded the Supreme Court's June ruling in Doe limiting most TPS lawsuits. Sauer warned roughly 2,000 detained Venezuelans could be released and more than 300 removal orders halted, though detainee counts vary. Nearly 600,000 people are affected, and the order takes effect December 15 absent action.",
+      "plain": "Temporary Protected Status lets people from countries in crisis live and work in the United States legally, and losing it makes them deportable. The administration ended it for Venezuelans, courts blocked that, and the case has bounced between the Supreme Court and the Ninth Circuit repeatedly. The unusual ask here is not just a pause but for the justices to decide the merits immediately, without full argument. The deadline does the work: protections return automatically on December 15 if the court does nothing.",
+      "why": "Seeking summary reversal rather than a stay bets the justices will treat their own earlier orders as settling the question, which would foreclose most remaining TPS litigation.",
+      "sources": [
+        {
+          "outlet": "SCOTUSblog",
+          "url": "https://www.scotusblog.com/2026/12/trump-administration-asks-justices-to-overturn-or-pause-lower-court-ruling-allowing-protections-/"
+        },
+        {
+          "outlet": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com/news/supreme-court/4830535/trump-administration-supreme-court-court-revival-tps-venezuela/"
+        },
+        {
+          "outlet": "Yahoo News",
+          "url": "https://www.yahoo.com/news/us/articles/trump-administration-asks-supreme-court-233634091.html"
+        }
+      ]
+    },
+    {
+      "slot": 9,
+      "category": "Tech",
+      "headline": "Amazon reserves more than 70 Relativity Space launches for its Leo satellite network",
+      "body": "Amazon said on December 10 that Relativity Space will make at least 70 Terran R launches available to it, with Amazon firmly committing to 28, beginning in 2028. Amazon called it a significant multibillion-dollar commitment but did not disclose terms. The deal expands a 2024 agreement and covers first-generation Leo satellites plus the Leo Gen 2 and direct-to-device systems in development. Relativity, backed by Eric Schmidt, has secured Space Force approval for a second pad at Cape Canaveral. It follows 120 additional Blue Origin New Glenn launches Amazon booked earlier this month.",
+      "plain": "Amazon is building Leo, a network of internet satellites to rival SpaceX's Starlink, and it is years behind. The constraint is not satellites but rockets: there are not enough launches to lift thousands of them, and the alternatives have had a bad year, with one launchpad destroyed by an explosion and another rocket losing 40 satellites. So Amazon is buying capacity on a rocket that has not flown yet, for flights starting in 2028. Only 28 of the 70-plus launches are firm orders.",
+      "why": "Launch capacity rather than satellite manufacturing decides whether anyone can challenge Starlink, and Amazon is now paying for rockets that do not yet exist to secure it.",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/amazon-buys-70-launches-from-relativity-space-for-leo-satellites"
+        },
+        {
+          "outlet": "Quartz",
+          "url": "https://qz.com/amazon-relativity-space-leo-launch-deal-121026"
+        },
+        {
+          "outlet": "Light Reading",
+          "url": "https://www.lightreading.com/satellite/amazon-leo-to-ride-relativity-s-terran-r-rocket-for-70-plus-launches"
+        }
+      ]
+    },
+    {
+      "slot": 10,
+      "category": "Trump News",
+      "headline": "Trump orders a review of the paid pardon-lobbying business built around his own clemency grants",
+      "body": "The New York Times reported on December 9, with CBS News confirming independently, that Trump directed the White House Counsel's Office at a meeting on clemency applications to determine whether people seeking clemency paid lobbyists to get their cases in front of him. The office has begun drafting a form that could require applicants to disclose whether they paid for help, how much and to whom. The Times reported Trump has been voicing frustration that people close to him are accepting money from wealthy clemency recipients. A Reuters investigation cited in an August report by House Judiciary Committee Democrats found brokers charging as much as $2 million per engagement and firms fielding offers of $5 million. Paying for clemency help is legal and often absent from published lobbying disclosures. Spokeswoman Lauren Bis said the industry has no influence and that those spending on it are foolishly wasting their money. No finding of wrongdoing has been announced, and the review's results may not be made public.",
+      "plain": "A presidential pardon cannot be appealed or reviewed by anyone, which makes access to the president the only thing that matters in getting one. That created a business: consultants charging large sums to walk an application in front of him. Trump has now asked his own lawyers to find out who paid whom. The stated motive is the detail worth noting. According to the Times, the complaint is not that money shapes pardons but that people close to him are collecting it.",
+      "why": "An internal review whose results may never be released is the weakest available answer to a market in access that exists only because the pardon power answers to no one.",
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-pardon-industry-review/"
+        },
+        {
+          "outlet": "Philadelphia Inquirer",
+          "url": "https://www.inquirer.com/politics/nation/trump-orders-review-pardon-industry-20261210.html"
+        },
+        {
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/politics/donald-trump/trump-pardons-drive-big-burgeoning-business-lobbyists-rcna209801"
+        }
+      ]
+    }
+  ]
+}
