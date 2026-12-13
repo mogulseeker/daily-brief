@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-13",
+  "dateLabel": "Sunday, December 13, 2026",
+  "generated": "2026-12-13T13:14:16Z",
+  "tldr": [
+    "OpenAI released GPT-6.3 Astra, which it says can work one task for more than a day, and held prices flat.",
+    "Putin agreed to two holiday ceasefires in Ukraine; Zelenskyy backed them, and a car bomb hit Kyiv the same day.",
+    "US stocks lost 3.2% on the week as fear about who is financing AI data centres spread across global markets.",
+    "US measles cases reached 7,828 for 2026, a month after the country lost its elimination status.",
+    "Nscale paused construction on the West Virginia campus Anthropic agreed to pay about $45 billion to use.",
+    "The UN Security Council renewed Sudan sanctions for only two months after Russia and China blocked a wider US draft.",
+    "Affordable Care Act sign-ups are lagging before Monday's deadline, and insurers and conservative groups want it extended.",
+    "Britain is pitching the US and China on nuclear-style inspections of frontier AI labs.",
+    "A DHS watchdog found CISA rolled out untested cybersecurity tools to 96 federal agencies.",
+    "A federal judge blocked the East Potomac Park closure, finding the stated safety rationale was pretextual."
+  ],
+  "items": [
+    {
+      "slot": 1,
+      "category": "AI Industry",
+      "headline": "OpenAI releases GPT-6.3 Astra with a mode that runs for more than a day",
+      "body": "OpenAI released GPT-6.3 Astra on December 11, about five weeks after a lukewarm reception for GPT-6.2. A new \"persistent mode\" can work a single problem for more than a day; OpenAI cited building websites and games, converting software between programming languages, and designing circuit boards. Developer pricing held at $8 per million input tokens and $40 per million output tokens, and Plus, Pro and Business subscribers get three times their previous usage at no extra cost. OpenAI again rated the model \"Critical\" for cybersecurity risk, its top tier, and said alignment results were close to GPT-6.2's.",
+      "plain": "A model like this is a program that has read enormous amounts of text and code and learned to produce more of it. Until now they answered you in seconds or minutes. \"Persistent mode\" means this one keeps grinding on one job, such as building a working website, for over a day without a person restarting it. The notable part is the safety label: OpenAI puts it in its own highest risk tier for cybersecurity, meaning it is capable enough to help someone break into computer systems.",
+      "why": "Holding prices flat while tripling subscriber limits is a share grab rather than a margin play, which says OpenAI is spending to close the gap with Anthropic instead of charging for the new capability.",
+      "sources": [
+        {
+          "outlet": "Reuters",
+          "url": "https://www.streetinsider.com/Reuters/OpenAI+unveils+GPT-6.3+Astra+as+it+seeks+to+keep+pace+with+Anthropic/27466742.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "category": "International Affairs",
+      "headline": "Putin agrees to two holiday ceasefires in Ukraine as fighting continues",
+      "body": "Trump announced on December 11 that Putin had agreed to halt fighting from December 31 to January 2 and again from January 6 to January 8, covering the Western New Year and Orthodox Christmas. Moscow confirmed it, and Zelenskyy backed the pauses after calls with Trump and US envoys. A third pause, December 24 to 26, remains under discussion. Ukraine blamed Russia for a car bomb in Kyiv the same day, and Zelenskyy said Russian assaults were continuing. US envoy Steve Witkoff said a prisoner exchange next week would be the largest of the war.",
+      "plain": "A ceasefire is an agreement to stop shooting for a set stretch of time. It is not a peace deal: nothing here ends the war or settles who holds which territory. The two pauses total six days and cover both New Year and Orthodox Christmas, which Russia and Ukraine mark on January 7. Short holiday truces have been tried in this war before and have broken down. The clearest warning sign is that shelling and a bombing in Kyiv carried on while the deal was being announced.",
+      "why": "The prisoner exchange, not the six days of quiet, is the part with a payoff that cannot be reversed if the truce lapses the way earlier ones in this war did.",
+      "sources": [
+        {
+          "outlet": "Reuters",
+          "url": "https://www.japantimes.co.jp/news/2026/12/12/world/russia-putin-holiday-ceasefire-ukraine/"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "category": "Economics",
+      "headline": "US stocks lose 3.2% on the week as AI financing fears spread across markets",
+      "body": "The S&P 500 fell about 3.2% for the week ending December 11 and the Nasdaq Composite about 2.5%, after Nscale said it was pausing construction at a West Virginia data centre while it sought financing. Thursday's selloff was global: South Korea's KOSPI dropped 4.6%, Taiwan 5%, Japan's Nikkei 3% and the Stoxx Europe 600 1.6%, with money moving into government bonds. Friday brought a partial rebound, the Nasdaq up 1.1% and Broadcom up about 8.7%, and the 10-year Treasury yield settled near 4.88%. November CPI, released during the week, held at 3.7%, with core inflation at 2.9%.",
+      "plain": "Building AI data centres costs tens of billions, and much of that money is borrowed. When one builder said it had to stop work until it could arrange financing, investors read it as evidence that the lending behind the entire buildout is getting harder to raise. Chipmakers and anything tied to AI fell hardest, while money moved into government bonds, which pay less but are safer. Inflation at 3.7% is still well above the Federal Reserve's 2% target, so cheaper borrowing is not coming to the rescue.",
+      "why": "Share prices can fall and recover inside a week, but the constraint showing up here is credit, and a buildout financed on debt slows at the speed of lenders rather than of stock markets.",
+      "sources": [
+        {
+          "outlet": "Reuters",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-ai-financing-worries-013122665.html"
+        },
+        {
+          "outlet": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-12-11/european-stocks-fall-most-in-three-weeks-on-mounting-ai-fears"
+        },
+        {
+          "outlet": "Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/news.release/cpi.htm"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "category": "Healthcare",
+      "headline": "US measles total reaches 7,828 cases for 2026, a month after elimination status was lost",
+      "body": "CDC data updated December 11 put confirmed US measles cases at 7,828 for 2026 as of December 10, across 43 outbreaks, with 97% of cases in people who were unvaccinated or whose vaccination status was unknown. In November the Pan American Health Organization determined that the United States no longer holds measles elimination status, which it had held since 2000, after transmission continued for more than 12 months. Death counts differ: the CDC's tally lists six, while counts compiled from state health departments put the figure at about ten.",
+      "plain": "Measles is among the most contagious diseases known; the virus stays airborne for up to two hours after an infected person leaves a room. \"Elimination\" never meant zero cases. It meant no chain of infection inside the country lasted a year, so every outbreak arrived from abroad and burned out. The US has now crossed that line, and the virus circulates here continuously. Winning the status back requires twelve straight months without sustained spread, which is why the running count still matters.",
+      "why": "With 97% of cases in people unvaccinated or of unknown status, this is a vaccination-coverage problem rather than a vaccine-failure one, and coverage takes years to rebuild once it slips.",
+      "sources": [
+        {
+          "outlet": "CDC",
+          "url": "https://www.cdc.gov/measles/data-research/index.html"
+        },
+        {
+          "outlet": "CDC Health Alert Network",
+          "url": "https://www.cdc.gov/han/php/notices/han00534.html"
+        },
+        {
+          "outlet": "Forbes",
+          "url": "https://www.forbes.com/sites/johndrake/2026/11/15/the-us-has-lost-its-measles-free-status-getting-it-back-will-take-years/"
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "category": "Wildcard - AI Industry",
+      "headline": "Nscale pauses the West Virginia campus Anthropic agreed to pay $45 billion to use",
+      "body": "Nscale, the Nvidia-backed cloud provider, began what it called a managed ramp-down at its Monarch Compute Campus in West Virginia while it arranges financing, and said it expects work to resume once a deal closes, probably in the first quarter of 2027. Anthropic agreed in August to spend about $45 billion renting capacity at the site. Nvidia had been in talks to provide a form of guarantee, with terms unfinished, and CNBC reported Nscale is discussing financing with several parties. In a regulatory filing, Nvidia said some of the cloud companies it works with are hitting financing holdups.",
+      "plain": "A \"neocloud\" buys huge numbers of AI chips, puts them in buildings and rents the computing power out. Nscale has signed roughly $100 billion of such contracts, including Anthropic's booking, before having the money to build. Those contracts are promises to pay later, but concrete, electricity and chips have to be paid for now. So when lenders hesitate, construction stops, and the capacity a customer has already booked simply does not exist on the date it was promised.",
+      "why": "Anthropic's $45 billion commitment is only as good as Nscale's ability to borrow, which makes the industry's headline compute figures contingent on credit markets rather than on demand.",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.business-standard.com/world-news/nvidia-backed-nscale-halts-anthropic-data-centre-work-over-funding-crunch-126121001551_1.html"
+        }
+      ]
+    },
+    {
+      "slot": 6,
+      "category": "Wildcard - International Affairs",
+      "headline": "Security Council renews Sudan sanctions for only two months after US expansion bid stalls",
+      "body": "The UN Security Council unanimously adopted Resolution 2841 on December 11, extending the Darfur arms embargo, travel bans and asset freezes until February 12, 2027. It is the third two-month technical rollover since September, and it came after the Council failed to agree on a US draft that would have widened the embargo to all of Sudan and covered drones. Russia and China opposed the broader text, and Russia signalled it would use its veto. Reports differ on the Panel of Experts mandate; Xinhua puts its new expiry at March 12, 2027.",
+      "plain": "An arms embargo is a ban on selling weapons into a place. Sudan's covers only Darfur, the western region, not the rest of the country, so weapons can legally arrive elsewhere and then be moved. Washington wanted it widened to the whole country and extended to drones, which both sides in Sudan's war now use heavily. Russia and China refused, so the Council pressed the same button it has pressed three times since September: keep the old rules two more months and argue later.",
+      "why": "A sanctions regime renewed in two-month increments cannot function as a deterrent, which tells you the Council has a stalemate on Sudan rather than a policy.",
+      "sources": [
+        {
+          "outlet": "Xinhua",
+          "url": "https://english.news.cn/20261212/a33f17c0d69b40a39a3e53b1f9f09254/c.html"
+        },
+        {
+          "outlet": "Africanews",
+          "url": "https://www.africanews.com/2026/12/12/united-nations-security-council-votes-unanimously-to-extend-sanctions-on-sudan/"
+        }
+      ]
+    },
+    {
+      "slot": 7,
+      "category": "Wildcard - Healthcare",
+      "headline": "ACA sign-ups lag before Monday's deadline as new identity checks slow applications",
+      "body": "Open enrollment on healthcare.gov closes December 15 with sign-ups running behind in several states, and brokers blaming new identity-verification rules that they say are slow enough to make the online application time out and restart. Insurers, brokers, advocacy groups and a coalition of conservative organisations have asked CMS to push the deadline to December 31; CMS has said it does not speculate on future action. The checks follow a fraud crackdown in which CMS cancelled roughly 760,000 enrollments it called unauthorised. Marketplace enrollment had already fallen about 2.6 million, to roughly 19.2 million, by early 2026.",
+      "plain": "The ACA marketplace is the government website where people without workplace insurance buy a plan, usually with a subsidy attached. Miss the deadline and you generally wait a year. To stop brokers enrolling people without permission, the government added identity checks for both brokers and customers, and those checks take long enough that applications time out partway through. So a fix aimed at fraud is also turning away legitimate buyers, which is why groups that normally oppose the law are the ones asking for extra time.",
+      "why": "Whether CMS grants the two-week extension decides how much of a second straight enrollment decline is deliberate policy and how much is broken plumbing.",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "url": "https://thehill.com/policy/healthcare/6264422-conservative-groups-ask-obamacare-extension/"
+        },
+        {
+          "outlet": "KFF Health News",
+          "url": "https://www.kera.org/2026/11/25/new-aca-identity-checks-delay-health-insurance-enrollment/"
+        }
+      ]
+    },
+    {
+      "slot": 8,
+      "category": "Wildcard - AI Industry",
+      "headline": "Britain pitches the US and China on nuclear-style inspections of frontier AI labs",
+      "body": "Bloomberg reported on December 11 that the UK is trying to broker an AI safety accord between Washington and Beijing for early 2027, with the UK AI Security Institute proposing an inspection regime modelled on nuclear weapons verification, giving independent inspectors deep access to frontier AI companies. AI minister Kanishka Narayan said Britain is engaging both governments; neither had responded as of that day. Britain wants a deal before it hosts the G20 in November 2027. The reporting does not say who would carry out inspections, which firms would be covered, or what the access would include.",
+      "plain": "Nuclear arms control works partly because inspectors are allowed inside facilities to check that countries are doing what they promised. Britain is proposing the same arrangement for AI: outsiders with real access to the labs building the most advanced models, so safety claims can be verified instead of taken on trust. Note what this is: one outlet's reporting on a proposal, not an agreement. Neither the US nor China had replied, and the plan does not yet name the inspectors or say what they could see.",
+      "why": "The proposal cuts against a US-led G20 preference for leaving AI to existing regulators, so Britain's real task is selling verification as arms control rather than as a new global watchdog.",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/britain-seeks-to-broker-new-year-ai-accord-between-us-and-china"
+        }
+      ]
+    },
+    {
+      "slot": 9,
+      "category": "Tech",
+      "headline": "DHS watchdog says CISA deployed untested cybersecurity tools to 96 federal agencies",
+      "body": "The DHS Office of Inspector General reported on December 11, in OIG-27-05, that CISA deployed tools under its Continuous Diagnostics and Mitigation programme across 96 federal agencies without the required operational testing. CDM has cost about $3.9 billion since fiscal 2012. After a single test run produced performance problems, CISA fully deployed three of four capability areas without further testing. Auditors traced the gap to a lapsed independent test agent agreement that ended in July 2025, attributed partly to a policy under then-Secretary Kristi Noem requiring review of contracts over $100,000. CISA concurred with all three recommendations.",
+      "plain": "CISA is the federal agency responsible for defending government computer networks. Its CDM programme installs sensors across other agencies to spot intrusions, and it only works if those sensors actually detect things, which is exactly what operational testing checks. The contract for the independent testers lapsed in July 2025 and was not renewed, partly because a department rule required senior sign-off on contracts above $100,000. So the tools went out to 96 agencies unverified, and nobody can say how well they work.",
+      "why": "This is a procurement failure rather than a hack: a $100,000 review threshold applied to the contract that validates a $3.9 billion programme left the government unable to say whether its own intrusion detection functions.",
+      "sources": [
+        {
+          "outlet": "DHS Office of Inspector General",
+          "url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-05-Dec26.pdf"
+        },
+        {
+          "outlet": "AP via Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/12/11/cybersecurity-cisa-inspector-general-dhs-noem/559ce32c-f5b0-11f1-86fa-1c77a3d526b5_story.html"
+        },
+        {
+          "outlet": "FedScoop",
+          "url": "https://fedscoop.com/cisa-cyber-testing-fail-inspector-general-report/"
+        }
+      ]
+    },
+    {
+      "slot": 10,
+      "category": "Trump News",
+      "headline": "Judge blocks East Potomac Park closure, finding the stated safety rationale pretextual",
+      "body": "US District Judge Ana Reyes issued a preliminary injunction on December 12, in a 68-page opinion, barring the Interior Department and National Park Service from closing East Potomac Park and its 36-hole municipal golf course, and ordering them to maintain and operate it \"in line with historical practices,\" with play restored by January 15, 2027. Reyes found the government's cited safety concerns pretextual and the closure an attempt to circumvent legal review of a planned championship course, writing that \"NPS decided to close East Potomac in less time than it takes to play a round of golf.\" The Park Service began clearing trees in October: more than 400 by The Hill's count, more than 500 over a single weekend according to plaintiffs cited by CBS News. The Justice Department argued that Interior and the Park Service acted on their own and not at Trump's direction, and the judge rejected its reliance on a newly enacted permitting law, holding that it applies only to suits filed after its enactment.",
+      "plain": "A preliminary injunction is a court order freezing a government action while a lawsuit proceeds. The Park Service said it was shutting the public course and the surrounding park for safety reasons. The judge found that reason was a cover story, and that the real aim was to clear the way for a championship course without the legal review such a project requires. What decided it was timing: the closure call was made in a matter of hours, and hundreds of trees came down in October, before any review happened.",
+      "why": "A federal judge has now put a documented pretext finding on the record over a golf course, and that finding travels with the administration into every other case where it says a decision was made for safety.",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "url": "https://thehill.com/regulation/court-battles/6277202-judge-orders-east-potomac-golf-open/"
+        },
+        {
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely/"
+        }
+      ]
+    }
+  ]
+}
