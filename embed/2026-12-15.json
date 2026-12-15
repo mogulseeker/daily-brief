@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-15",
+  "dateLabel": "Tuesday, December 15, 2026",
+  "generated": "2026-12-15T13:04:35Z",
+  "tldr": [
+    "Nvidia is in talks to guarantee the loans behind the stalled $45 billion Anthropic data center it supplies chips to.",
+    "Russia and Ukraine both committed to three holiday ceasefires, with the military parameters still unwritten.",
+    "India's inflation hit 6.17% in November, above the central bank's ceiling for a second straight month.",
+    "The House passed a year-end health package 358-6 that would force hospitals to publish negotiated prices from 2028.",
+    "The US and Vietnam signed a trade deal at Trump's Doral resort that zeroes Vietnamese tariffs but leaves the US rate unset.",
+    "Senator Josh Hawley introduced a bill barring AI chip exports, research ties and investment in China.",
+    "Safety-net hospitals face a January 1 switch to paying full price for discounted drugs and waiting for rebates.",
+    "Google rebuilt its consumer AI agent for the third time in seven months.",
+    "Attackers using AI tooling breached about 80 US government bodies through a Microsoft web-server flaw.",
+    "A judge Trump appointed threw out the Justice Department's second prosecution of James Comey."
+  ],
+  "items": [
+    {
+      "slot": 1,
+      "category": "AI Industry",
+      "headline": "Nvidia is in talks to guarantee the debt behind the $45 billion Anthropic data center that stalled",
+      "body": "The New York Times reported on December 14, citing a person close to the company, that Nscale is negotiating a financial guarantee from Nvidia to secure loans and restart its Monarch Compute Campus in West Virginia, where it halted construction on December 9. The first 460-megawatt building sits under a $44.6 billion Anthropic contract that Nscale's own disclosures say Anthropic can terminate if financing deadlines slip. Nvidia, already an investor after putting $1 billion into Nscale in September, would take over the site if Nscale defaulted. No agreement has been announced.",
+      "plain": "Anthropic makes the Claude chatbot. Running it needs an enormous building full of computers, which Anthropic is renting from Nscale, a British company. Nscale cannot pay for that building without borrowing, lenders have been slow, and work stopped. Nvidia, which makes the chips that go inside, is considering co-signing the loan: the chip seller guaranteeing the debt of the customer buying its chips. Nothing is signed, and the reporting rests on anonymous sources.",
+      "why": "When the supplier underwrites its customer's borrowing, chip demand and chip financing stop acting as independent checks on each other.",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-weighs-billions-guarantees-nscale-130018460.html"
+        },
+        {
+          "outlet": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/nvidia-in-talks-to-backstop-nscales-monarch-compute-campus-project-for-anthropic-report/"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "category": "International Affairs",
+      "headline": "Ukraine and Russia both commit to three holiday ceasefires, with the military terms unsettled",
+      "body": "Russia's Defence Ministry announced three pauses on December 14, from 12:01 a.m. Moscow time on December 24 to December 26, December 31 to January 2, and January 6 to January 8, halting artillery, missile, aviation and drone operations across Ukraine if Kyiv reciprocates. President Volodymyr Zelenskyy said that evening Ukraine is ready to ensure a complete ceasefire including along the front line, adding that \"we hope to agree on the military parameters in the coming days.\" Moscow says it will resume fighting once the windows expire absent a peace agreement.",
+      "plain": "Russia and Ukraine have been at war for nearly five years. Both sides now say they will stop shooting for three short stretches around the holidays, a few days each rather than an end to the war. Each pause depends on the other side honoring it, and commanders have not yet agreed what counts as a violation. Earlier holiday truces in this war were announced and then disputed, with each side blaming the other.",
+      "why": "A truce both capitals accept but whose military parameters are unwritten is a test of verification rather than of intent.",
+      "sources": [
+        {
+          "outlet": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate"
+        },
+        {
+          "outlet": "RTE",
+          "url": "https://rte.ie/news/world/2026/1214/1602912-ukraine-russia-ceasefire"
+        },
+        {
+          "outlet": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/14/russia-s-defense-ministry-announces-three-ceasefires-for-christmas-new-year-and-orthodox-christmas-holidays"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "category": "Economics",
+      "headline": "India's inflation reached 6.17% in November, above the central bank's ceiling for a second month",
+      "body": "India's statistics ministry reported on December 14 that consumer price inflation rose to 6.17% year over year in November, breaching the Reserve Bank of India's 6% tolerance limit for a second consecutive month, though below the 6.3% a Reuters poll expected. Food inflation climbed to 9.04% from 8.94% in October, with onion prices up 117.87% from a year earlier, and rural inflation ran at 6.74% against 5.46% in cities. The print followed a 50-basis-point RBI rate increase days earlier.",
+      "plain": "India tracks the cost of living through a basket of what households buy. Food takes a far bigger share of that basket than in rich countries, so a bad onion harvest moves the national number in a way it never would in America. The central bank promised to hold inflation between 2% and 6%, and it is now above that two months running, which is why rates just rose sharply. Villages are hit harder because food eats more of a rural budget.",
+      "why": "Inflation driven by vegetables is the kind interest rates cannot fix, which is the position the RBI now has to keep tightening into.",
+      "sources": [
+        {
+          "outlet": "Reuters",
+          "url": "https://au.investing.com/news/economy-news/indias-november-retail-inflation-at-617-onyear-4832396"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html"
+        },
+        {
+          "outlet": "Business Standard",
+          "url": "https://www.business-standard.com/economy/news/india-retail-inflation-november-2026-cpi-food-inflation-onion-prices-126121400775_1.html"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "category": "Healthcare",
+      "headline": "The House passed a year-end health package 358-6 that would make hospitals publish negotiated prices",
+      "body": "The House passed the Health Care Extenders and Improvement Act 358-6 on the night of December 14, under suspension of the rules, with 67 members not voting. The 368-page bill would require hospitals to publish standard charges and negotiated rates in a uniform machine-readable format from January 1, 2028, and would ban spread pricing in Medicaid managed care, where a pharmacy benefit manager bills a plan more than it pays the pharmacy and keeps the difference. The Senate has scheduled no floor time.",
+      "plain": "In American healthcare the price a hospital charges is negotiated privately with each insurer, so two patients in neighboring beds can be billed very differently for the same operation and neither can find out beforehand. This bill would require hospitals to post those negotiated prices in a standard format computers can read, so comparison tools could use them. It also targets pharmacy middlemen who bill an insurer more for a drug than they pay the pharmacy. The Senate has not voted.",
+      "why": "Hospital price disclosure rules have existed since 2021 and been widely ignored; the change here is the uniform format, which turns disclosure into data somebody can audit.",
+      "sources": [
+        {
+          "outlet": "UPI",
+          "url": "https://www.upi.com/Top_News/US/2026/12/14/House-passes-healthcare-bill/4411797306395"
+        },
+        {
+          "outlet": "Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/house-passes-healthcare-package-sending-001449789.html"
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "category": "Wildcard - Economics",
+      "headline": "The US and Vietnam signed a trade deal at Trump's Doral resort, leaving the American tariff rate unset",
+      "body": "Trump and Vietnamese President To Lam signed a trade agreement on December 14 at the G20 summit at Trump National Doral in Florida. US Trade Representative Jamieson Greer said Vietnam will cut tariffs on American industrial goods to zero and take almost everything on agriculture to zero; Vietnam committed to $2.6 billion in farm purchases and, per the White House, $19.2 billion in deals including 20 Boeing 777-9 aircraft. The US tariff rate on Vietnamese goods was left unset after the administration earlier floated up to 35%.",
+      "plain": "A tariff is a tax a country charges on imported goods. Vietnam has agreed to drop nearly all of its taxes on American products and to buy American planes and crops. Missing is the number on the other side: how much the United States will tax Vietnamese goods, which decides whether American shoppers pay more for shoes and furniture. Vietnam sells the US about $178 billion more than it buys, so what was signed opens mostly one direction.",
+      "why": "The half that was announced is the half costing Vietnam least politically; the unresolved American tariff rate is where the actual price of the bargain sits.",
+      "sources": [
+        {
+          "outlet": "US News",
+          "url": "https://www.usnews.com/news/us/articles/2026-12-14/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods"
+        },
+        {
+          "outlet": "BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/14/trump-says-us-vietnam-sign-trade-deal-that-includes-purchase-of-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/"
+        },
+        {
+          "outlet": "Time",
+          "url": "https://time.com/article/2026/12/15/us-vietnam-trade-deal-hanoi-trump-tower-real-estate"
+        }
+      ]
+    },
+    {
+      "slot": 6,
+      "category": "Wildcard - AI Industry",
+      "headline": "Hawley introduced a bill to bar AI chip exports, research ties and investment in China",
+      "body": "Senator Josh Hawley introduced the No AI Chips to China Act on December 14. Press accounts describe a bill barring exports of AI chips and related intellectual property to China, prohibiting American companies from conducting AI research there, and restricting US investment in Chinese AI development. Hawley's office tied it to disclosures that Nvidia hardware reached Megaspeed, a Singapore company at the center of a Justice Department case that charged three people this month; prosecutors say they have no evidence Nvidia was complicit. No co-sponsors are listed.",
+      "plain": "The most advanced AI chips are American-made, and US rules restrict selling them to China. The alleged workaround is to sell to a firm in a third country that passes them on. Hawley's bill would widen the ban past the hardware to the know-how and the money, barring American companies from running AI research in China or investing in Chinese AI. A bill introduced by one senator is not a law; most never get a vote.",
+      "why": "The reach past hardware into research and capital is the signal, because it moves the export-control fight from what you can ship to what you can know and fund.",
+      "sources": [
+        {
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/"
+        },
+        {
+          "outlet": "Benzinga",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64150005/gop-senators-new-bill-aims-to-block-ai-chip-technology-exports-to-china-says-us-must-put-national-security-ahead-of-big-tech-profits-strongest-chip-ban"
+        }
+      ]
+    },
+    {
+      "slot": 7,
+      "category": "Wildcard - Healthcare",
+      "headline": "Safety-net hospitals face a January 1 switch to paying full price for discounted drugs and waiting for rebates",
+      "body": "Providers in the federal 340B discount program are preparing for the Health Resources and Services Administration's Rebate Model Pilot Program, which takes effect January 1, Stateline reported on December 15. Participants will buy covered drugs at wholesale acquisition cost and collect a rebate for the difference from the 340B ceiling price afterward, instead of paying the discounted price up front. HRSA limited the pilot to drugs selected for Medicare price negotiation, roughly 5.5% of 340B sales, for at least a year.",
+      "plain": "340B lets hospitals and clinics serving many low-income patients buy drugs cheaply, and the savings pay for care that otherwise loses money. Until now the discount came straight off the invoice. Under the pilot the provider pays full sticker price first and the drugmaker refunds the difference later. The drug costs the same in the end, but the provider must float the cash in between, and a small clinic without reserves may not be able to.",
+      "why": "Who holds the cash between purchase and rebate is the whole fight, because it decides which providers can afford to take part at all.",
+      "sources": [
+        {
+          "outlet": "Stateline",
+          "url": "https://stateline.org/2026/12/15/safety-net-hospitals-and-clinics-brace-for-pilot-project-cuts-to-drug-pricing-program/"
+        },
+        {
+          "outlet": "HFMA",
+          "url": "https://www.hfma.org/operations-management/340b-rebate-model-2027/"
+        },
+        {
+          "outlet": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/08/03/2026-15633/notice-regarding-340b-rebate-model-pilot-program"
+        }
+      ]
+    },
+    {
+      "slot": 8,
+      "category": "Wildcard - AI Industry",
+      "headline": "Google rebuilt its consumer AI agent for the third time in seven months",
+      "body": "Google on December 14 folded its separately branded Spark and Tasks products into a single Gemini Agent tab that can place phone calls, shop online, track prices and manage calendars and inboxes. CNBC counted it as the third major iteration of the company's consumer agent in seven months. Josh Woodward, the vice president overseeing the Gemini app, credited new Gemini 4 models named Hydrogen and Neon for letting the agent run longer, more complex tasks. It is free in the United States, Canada, Australia and South Korea.",
+      "plain": "A chatbot answers questions. An agent is meant to go off and do things, like book the table or clear the inbox, which is much harder because a wrong step has real consequences instead of just a wrong sentence. Google has restructured this product three times since the spring, which says more about how unsettled the design is than about any one release. It is free in four countries, and is framed as an answer to rivals from Meta and OpenAI.",
+      "why": "Three rebuilds in seven months is the tell that nobody has yet found the shape of a consumer agent, not that Google has found it.",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+        },
+        {
+          "outlet": "Gizmodo",
+          "url": "https://gizmodo.com/google-unveils-minis-its-response-to-muse-dots-and-grok-bot-2000850998"
+        }
+      ]
+    },
+    {
+      "slot": 9,
+      "category": "Tech",
+      "headline": "Attackers using AI tooling breached about 80 US government bodies through a Microsoft web-server flaw",
+      "body": "Reuters reported on December 14 that records left behind by attackers show roughly 80 US federal, state and local government organizations were compromised through a flaw in Microsoft's Internet Information Services web server, among them NASA, the Energy Department and the Patent and Trademark Office. The records indicate credentials and mailbox files were taken from NASA, which declined to comment. Microsoft patched the flaw, rated 9.8 and exploitable without credentials, on December 8, and the security firm SOCRadar logged exploitation attempts about 13 hours later.",
+      "plain": "IIS is the Microsoft software that serves up web pages, and much US government web infrastructure runs on it. Microsoft published a fix on December 8, which also tells attackers exactly where the hole is, and this one was under attack about 13 hours later, far faster than large agencies can patch. The AI part is that automated tooling let very few people scan and break in at a scale that used to need a team. Victim counts differ between reports.",
+      "why": "The window between a patch being published and being applied is now shorter than any large organization's deployment cycle, which makes patched a date rather than a state.",
+      "sources": [
+        {
+          "outlet": "Security Affairs",
+          "url": "https://securityaffairs.com/205495/security/hackers-exploit-microsoft-iis-flaw-to-target-hundreds-of-government-agencies-including-nasa-and-energy-department.html"
+        },
+        {
+          "outlet": "Cybersecurity News",
+          "url": "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/"
+        }
+      ]
+    },
+    {
+      "slot": 10,
+      "category": "Trump News",
+      "headline": "A judge Trump appointed threw out the Justice Department's second prosecution of James Comey",
+      "body": "Judge Trevor McFadden of the US District Court in Washington, whom Trump appointed in 2017, dismissed on December 14 the two counts accusing former FBI director James Comey of transmitting national defense information over an alleged 2016 leak. McFadden ruled the charges time-barred because prosecutors filed a criminal information rather than obtaining a grand jury indictment, calling the filing \"a legal nullity\" and holding that the government's reading relies on \"a dubious, Frankenstein's-monster approach to statutory interpretation.\" It is the second Comey prosecution dismissed in about 13 months, both over how the case was brought. Trump, who on September 20, 2025 posted on Truth Social a message an administration official told NBC News was meant privately for Attorney General Pam Bondi, complaining that \"nothing is being done\" and naming Comey, said of the ruling at the G20 summit: \"It's impossible for us to win in the Washington court.\" The dismissal was without prejudice.",
+      "plain": "The government can bring a charge two ways: a prosecutor files a document alone, or a grand jury of citizens votes out an indictment. The deadline is longer for the grand jury route. Prosecutors used the faster route and then claimed the longer deadline, and the judge Trump himself put on the bench said the law does not work that way. The ruling says nothing about whether Comey did anything wrong, only that the case was filed too late and in the wrong form.",
+      "why": "Two courts have now killed a Comey prosecution over how it was brought rather than what he is accused of, which locates the defect in the Justice Department's process rather than its evidence.",
+      "sources": [
+        {
+          "outlet": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/judge-dismisses-classified-leak-case-against-former-fbi-director-james-comey"
+        },
+        {
+          "outlet": "ABC News (Australia)",
+          "url": "https://abc.net.au/news/2026-12-15/judge-dismisses-charges-against-former-fbi-director-james-comey/107502546"
+        },
+        {
+          "outlet": "Mediaite",
+          "url": "https://www.mediaite.com/lawcrime/trump-appointed-judge-dismisses-case-against-james-comey-bashes-dojs-frankensteins-monster-approach-to-law/"
+        }
+      ]
+    }
+  ]
+}
