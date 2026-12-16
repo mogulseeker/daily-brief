@@ -1,217 +1,197 @@
 {
-  "date": "2026-12-15",
-  "dateLabel": "Tuesday, December 15, 2026",
-  "generated": "2026-12-15T13:04:35Z",
+  "date": "2026-12-16",
+  "dateLabel": "Wednesday, December 16, 2026",
+  "generated": "2026-12-16T13:17:26Z",
   "tldr": [
-    "Nvidia is in talks to guarantee the loans behind the stalled $45 billion Anthropic data center it supplies chips to.",
-    "Russia and Ukraine both committed to three holiday ceasefires, with the military parameters still unwritten.",
-    "India's inflation hit 6.17% in November, above the central bank's ceiling for a second straight month.",
-    "The House passed a year-end health package 358-6 that would force hospitals to publish negotiated prices from 2028.",
-    "The US and Vietnam signed a trade deal at Trump's Doral resort that zeroes Vietnamese tariffs but leaves the US rate unset.",
-    "Senator Josh Hawley introduced a bill barring AI chip exports, research ties and investment in China.",
-    "Safety-net hospitals face a January 1 switch to paying full price for discounted drugs and waiting for rebates.",
-    "Google rebuilt its consumer AI agent for the third time in seven months.",
-    "Attackers using AI tooling breached about 80 US government bodies through a Microsoft web-server flaw.",
-    "A judge Trump appointed threw out the Justice Department's second prosecution of James Comey."
+    "Nvidia stopped shipping China the AI chips US rules still let it sell, and will not say why.",
+    "The G20 closed with a declaration Brazil refused to sign, the first in 18 years with no mention of climate.",
+    "The Dow wiped out its entire 2026 gain as a Fed official called the AI buildout a lasting source of inflation.",
+    "The FDA approved the first blood test that screens for many cancers at once; it catches about a third of them.",
+    "Russia and Ukraine began the war's largest prisoner exchange, 500 from each side on day one.",
+    "Nvidia gave Amazon 364 days to pay for tens of billions of dollars of chips, the Financial Times reported.",
+    "The US and India concluded an interim trade deal built on a $500 billion Indian purchase pledge.",
+    "Sjogren's disease got its first targeted drug, on a label narrower than Novartis wanted.",
+    "France fined Meta 275 million euros for locking independent ad auditors out of its platforms.",
+    "The Justice Department told an appeals court Trump's 250-foot arch is a “Military and National Security Emergency.”"
   ],
   "items": [
     {
       "slot": 1,
       "category": "AI Industry",
-      "headline": "Nvidia is in talks to guarantee the debt behind the $45 billion Anthropic data center that stalled",
-      "body": "The New York Times reported on December 14, citing a person close to the company, that Nscale is negotiating a financial guarantee from Nvidia to secure loans and restart its Monarch Compute Campus in West Virginia, where it halted construction on December 9. The first 460-megawatt building sits under a $44.6 billion Anthropic contract that Nscale's own disclosures say Anthropic can terminate if financing deadlines slip. Nvidia, already an investor after putting $1 billion into Nscale in September, would take over the site if Nscale defaulted. No agreement has been announced.",
-      "plain": "Anthropic makes the Claude chatbot. Running it needs an enormous building full of computers, which Anthropic is renting from Nscale, a British company. Nscale cannot pay for that building without borrowing, lenders have been slow, and work stopped. Nvidia, which makes the chips that go inside, is considering co-signing the loan: the chip seller guaranteeing the debt of the customer buying its chips. Nothing is signed, and the reporting rests on anonymous sources.",
-      "why": "When the supplier underwrites its customer's borrowing, chip demand and chip financing stop acting as independent checks on each other.",
+      "headline": "Nvidia stops selling China the AI chips it is still legally allowed to sell",
+      "body": "Reuters reported Tuesday, citing two people familiar with the matter, that Nvidia has paused shipments to China of several AI chips that comply with US export rules, including the L20 and the RTX Pro 5000 and 6000D, and cancelled December deliveries of the RTX Pro 5500. Neither source would say why the company stopped or for how long, and Nvidia did not respond to Reuters. The stock fell to a 52-week low after the report.",
+      "plain": "Since 2022 Washington has barred Nvidia, the company that makes most of the chips used to train AI, from selling its best ones to China. Nvidia's answer was slower versions built to stay inside the rules, which it sold for four years. This week it stopped shipping even those and will not say why. Beijing has been pushing local firms toward Chinese chips, and US lawmakers are investigating whether restricted Nvidia chips reach China anyway. One wire service, two unnamed sources: credible but unconfirmed.",
+      "why": "A company walking away from a legal market on its own initiative is a sign it now sees more risk in Washington's politics than value in Chinese demand.",
       "sources": [
         {
-          "outlet": "Bloomberg",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-weighs-billions-guarantees-nscale-130018460.html"
+          "outlet": "Reuters",
+          "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html"
         },
         {
-          "outlet": "Data Center Dynamics",
-          "url": "https://www.datacenterdynamics.com/en/news/nvidia-in-talks-to-backstop-nscales-monarch-compute-campus-project-for-anthropic-report/"
+          "outlet": "Manila Times (AFP)",
+          "url": "https://manilatimes.net/2026/12/16/business/foreign-business/nvidia-suspends-china-shipments-of-ai-chips/2490851"
         }
       ]
     },
     {
       "slot": 2,
       "category": "International Affairs",
-      "headline": "Ukraine and Russia both commit to three holiday ceasefires, with the military terms unsettled",
-      "body": "Russia's Defence Ministry announced three pauses on December 14, from 12:01 a.m. Moscow time on December 24 to December 26, December 31 to January 2, and January 6 to January 8, halting artillery, missile, aviation and drone operations across Ukraine if Kyiv reciprocates. President Volodymyr Zelenskyy said that evening Ukraine is ready to ensure a complete ceasefire including along the front line, adding that \"we hope to agree on the military parameters in the coming days.\" Moscow says it will resume fighting once the windows expire absent a peace agreement.",
-      "plain": "Russia and Ukraine have been at war for nearly five years. Both sides now say they will stop shooting for three short stretches around the holidays, a few days each rather than an end to the war. Each pause depends on the other side honoring it, and commanders have not yet agreed what counts as a violation. Earlier holiday truces in this war were announced and then disputed, with each side blaming the other.",
-      "why": "A truce both capitals accept but whose military parameters are unwritten is a test of verification rather than of intent.",
+      "headline": "The G20 ends with a declaration Brazil refused to sign",
+      "body": "The G20 summit at Trump's Doral resort in Miami closed Tuesday with a roughly 3,000-word “Doral Declaration” endorsed by 19 of the group's members and 17 invited countries. Brazil withheld its endorsement, breaking the G20's practice of adopting summit texts by consensus, and said it treats the document as a statement by the US presidency rather than a joint declaration. The text omits any reference to climate change or the Paris Agreement, which President Lula said was the first such omission in 18 years, and says nothing about Ukraine.",
+      "plain": "The G20 is the group of the twenty biggest economies, and its summits normally end with one statement every member signs. Consensus is the point: a line carries weight only because nobody objected to it. This year the host, the United States, wrote a text with nothing on climate or the war in Ukraine, and Brazil refused to sign. The group published it anyway with 19 endorsements, which means the final document is now something a host can issue over a member's objection.",
+      "why": "Dropping the consensus rule turns the G20 communique from a record of what the major economies agree on into a record of what the host wanted to say.",
       "sources": [
         {
-          "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate"
+          "outlet": "E3G",
+          "url": "https://www.e3g.org/news/g20-summit-concludes-in-miami/"
         },
         {
-          "outlet": "RTE",
-          "url": "https://rte.ie/news/world/2026/1214/1602912-ukraine-russia-ceasefire"
-        },
-        {
-          "outlet": "Meduza",
-          "url": "https://meduza.io/en/news/2026/12/14/russia-s-defense-ministry-announces-three-ceasefires-for-christmas-new-year-and-orthodox-christmas-holidays"
+          "outlet": "Nation Press",
+          "url": "https://www.nationpress.com/international/lula-says-g20-summit-ignored-climate"
         }
       ]
     },
     {
       "slot": 3,
       "category": "Economics",
-      "headline": "India's inflation reached 6.17% in November, above the central bank's ceiling for a second month",
-      "body": "India's statistics ministry reported on December 14 that consumer price inflation rose to 6.17% year over year in November, breaching the Reserve Bank of India's 6% tolerance limit for a second consecutive month, though below the 6.3% a Reuters poll expected. Food inflation climbed to 9.04% from 8.94% in October, with onion prices up 117.87% from a year earlier, and rural inflation ran at 6.74% against 5.46% in cities. The print followed a 50-basis-point RBI rate increase days earlier.",
-      "plain": "India tracks the cost of living through a basket of what households buy. Food takes a far bigger share of that basket than in rich countries, so a bad onion harvest moves the national number in a way it never would in America. The central bank promised to hold inflation between 2% and 6%, and it is now above that two months running, which is why rates just rose sharply. Villages are hit harder because food eats more of a rural budget.",
-      "why": "Inflation driven by vegetables is the kind interest rates cannot fix, which is the position the RBI now has to keep tightening into.",
+      "headline": "The Dow gives up its entire gain for 2026",
+      "body": "The Dow Jones Industrial Average fell 786 points, or 1.6%, on Tuesday to close near 47,714, erasing its gain for 2026 and leaving it about 12% below the record near 54,350 it set in August. The S&P 500 fell 1.3% and the Nasdaq 0.87%, while the dollar index touched 106.11, its highest since March 2025. New York Fed President John Williams said the AI boom “has now clearly become a persistent driver of inflation” and that further rate increases may be needed in 2027.",
+      "plain": "Building AI data centers consumes concrete, transformers, electricians and enormous amounts of electricity, and buying it all at once pushes those prices up for everyone. So a Federal Reserve official is now naming the AI buildout as a reason inflation will not come down, which is awkward, because that buildout is what the market has been betting on. Higher interest rates make borrowing dearer, and data-center builders borrow heavily, so the warning hit hardest the shares that had driven the market up.",
+      "why": "If the Fed treats AI construction as an inflation problem rather than a productivity story, the cost of financing the buildout rises at the same moment investors start asking when it pays back.",
       "sources": [
         {
-          "outlet": "Reuters",
-          "url": "https://au.investing.com/news/economy-news/indias-november-retail-inflation-at-617-onyear-4832396"
+          "outlet": "UPI",
+          "url": "https://www.upi.com/Top_News/US/2026/12/15/stock-market-dow-jones-AI/8891797373579"
         },
         {
-          "outlet": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html"
-        },
-        {
-          "outlet": "Business Standard",
-          "url": "https://www.business-standard.com/economy/news/india-retail-inflation-november-2026-cpi-food-inflation-onion-prices-126121400775_1.html"
+          "outlet": "CNN via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dow-just-wiped-2026-gains-211950146.html"
         }
       ]
     },
     {
       "slot": 4,
       "category": "Healthcare",
-      "headline": "The House passed a year-end health package 358-6 that would make hospitals publish negotiated prices",
-      "body": "The House passed the Health Care Extenders and Improvement Act 358-6 on the night of December 14, under suspension of the rules, with 67 members not voting. The 368-page bill would require hospitals to publish standard charges and negotiated rates in a uniform machine-readable format from January 1, 2028, and would ban spread pricing in Medicaid managed care, where a pharmacy benefit manager bills a plan more than it pays the pharmacy and keeps the difference. The Senate has scheduled no floor time.",
-      "plain": "In American healthcare the price a hospital charges is negotiated privately with each insurer, so two patients in neighboring beds can be billed very differently for the same operation and neither can find out beforehand. This bill would require hospitals to post those negotiated prices in a standard format computers can read, so comparison tools could use them. It also targets pharmacy middlemen who bill an insurer more for a drug than they pay the pharmacy. The Senate has not voted.",
-      "why": "Hospital price disclosure rules have existed since 2021 and been widely ignored; the change here is the uniform format, which turns disclosure into data somebody can audit.",
+      "headline": "FDA approves the first blood test that screens for many cancers at once",
+      "body": "The FDA on Tuesday granted premarket approval to GRAIL's Galleri, a prescription blood test for adults 50 and older who are not already being evaluated for cancer, the first multi-cancer detection test the agency has approved. In the PATHFINDER 2 and NHS-Galleri studies the test detected roughly 35% of the cancers that arose over 12 months and was negative for 99.85% of participants without cancer. GRAIL cut the self-pay price from $949 to $799; Medicare coverage of such tests does not begin until January 1, 2029.",
+      "plain": "Tumors shed fragments of their DNA into the blood, and this test looks for chemical tags marking those fragments as cancerous. It screens, it does not diagnose: a positive result tells doctors where to scan. Hold onto the 35%, because it means the test misses roughly two cancers in three and so adds to mammograms and colonoscopies rather than replacing them. The 99.85% is the good news: false alarms are rare. No study yet shows whether earlier detection means fewer deaths.",
+      "why": "Approval moves multi-cancer screening out of the consumer market and into the regulated medical system, which is what eventually forces insurers and trials to settle whether it saves lives.",
       "sources": [
         {
-          "outlet": "UPI",
-          "url": "https://www.upi.com/Top_News/US/2026/12/14/House-passes-healthcare-bill/4411797306395"
+          "outlet": "FDA",
+          "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
         },
         {
-          "outlet": "Yahoo News",
-          "url": "https://www.yahoo.com/news/politics/articles/house-passes-healthcare-package-sending-001449789.html"
+          "outlet": "The Hill",
+          "url": "https://thehill.com/policy/healthcare/6282375-fda-cancer-blood-test/"
         }
       ]
     },
     {
       "slot": 5,
-      "category": "Wildcard - Economics",
-      "headline": "The US and Vietnam signed a trade deal at Trump's Doral resort, leaving the American tariff rate unset",
-      "body": "Trump and Vietnamese President To Lam signed a trade agreement on December 14 at the G20 summit at Trump National Doral in Florida. US Trade Representative Jamieson Greer said Vietnam will cut tariffs on American industrial goods to zero and take almost everything on agriculture to zero; Vietnam committed to $2.6 billion in farm purchases and, per the White House, $19.2 billion in deals including 20 Boeing 777-9 aircraft. The US tariff rate on Vietnamese goods was left unset after the administration earlier floated up to 35%.",
-      "plain": "A tariff is a tax a country charges on imported goods. Vietnam has agreed to drop nearly all of its taxes on American products and to buy American planes and crops. Missing is the number on the other side: how much the United States will tax Vietnamese goods, which decides whether American shoppers pay more for shoes and furniture. Vietnam sells the US about $178 billion more than it buys, so what was signed opens mostly one direction.",
-      "why": "The half that was announced is the half costing Vietnam least politically; the unresolved American tariff rate is where the actual price of the bargain sits.",
+      "category": "Wildcard - International Affairs",
+      "headline": "Russia and Ukraine begin the war's largest prisoner exchange",
+      "body": "Russia and Ukraine each handed over 500 prisoners of war on Tuesday in Belarus's Homel region, the first stage of what both governments call the largest exchange of the war, with a second round under way Wednesday. Reported totals differ: ABC News put the full swap at up to 1,700 people, while Trump has given the figure as 3,404, half from each side. The exchange was agreed at US-mediated talks in Abu Dhabi in November, alongside a stated Christmas and New Year ceasefire.",
+      "plain": "Prisoner swaps are one of the few things Russia and Ukraine still do together, because each side wants its own soldiers back badly enough to deal with the other. Belarus hosts the handovers because it borders both countries and is close to Moscow. Zelenskyy said some released Ukrainians had been held since 2022 and several were seriously ill. Treat the word “largest” carefully: a single 2025 swap moved 1,000 people per side, so this one is largest across the whole round.",
+      "why": "The swap shows the Abu Dhabi process can still produce something concrete even though it has yielded no ceasefire line, no territorial agreement and no date for a next round.",
       "sources": [
         {
-          "outlet": "US News",
-          "url": "https://www.usnews.com/news/us/articles/2026-12-14/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods"
+          "outlet": "NPR",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
         },
         {
-          "outlet": "BNN Bloomberg",
-          "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/14/trump-says-us-vietnam-sign-trade-deal-that-includes-purchase-of-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/"
-        },
-        {
-          "outlet": "Time",
-          "url": "https://time.com/article/2026/12/15/us-vietnam-trade-deal-hanoi-trump-tower-real-estate"
+          "outlet": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314"
         }
       ]
     },
     {
       "slot": 6,
       "category": "Wildcard - AI Industry",
-      "headline": "Hawley introduced a bill to bar AI chip exports, research ties and investment in China",
-      "body": "Senator Josh Hawley introduced the No AI Chips to China Act on December 14. Press accounts describe a bill barring exports of AI chips and related intellectual property to China, prohibiting American companies from conducting AI research there, and restricting US investment in Chinese AI development. Hawley's office tied it to disclosures that Nvidia hardware reached Megaspeed, a Singapore company at the center of a Justice Department case that charged three people this month; prosecutors say they have no evidence Nvidia was complicit. No co-sponsors are listed.",
-      "plain": "The most advanced AI chips are American-made, and US rules restrict selling them to China. The alleged workaround is to sell to a firm in a third country that passes them on. Hawley's bill would widen the ban past the hardware to the know-how and the money, barring American companies from running AI research in China or investing in Chinese AI. A bill introduced by one senator is not a law; most never get a vote.",
-      "why": "The reach past hardware into research and capital is the signal, because it moves the export-control fight from what you can ship to what you can know and fund.",
+      "headline": "Nvidia gave Amazon 364 days to pay for its AI chips",
+      "body": "The Financial Times reported Tuesday, citing people familiar with the deal, that a contract Nvidia signed with Amazon earlier this year allows up to 364 days to pay for tens of billions of dollars of AI chips, against 90 days offered to Meta. Nvidia's filings have disclosed since July that it gives some investment-grade customers 90 days to a year, but not any single customer's balance; its receivables have reached $63.1 billion. Neither company commented on the record.",
+      "plain": "Normally a supplier ships goods and is paid within a month or two. Nvidia lets its biggest customers take the chips now and pay up to a year later, while booking the revenue immediately. Receivables are money customers owe but have not handed over, and Nvidia's pile has reached $63.1 billion. Nvidia is in effect lending Amazon the money to buy Nvidia's chips. The Amazon terms come from unnamed sources, so they are reported, not confirmed.",
+      "why": "Once a supplier starts financing its own customers, the question stops being how strong demand is and becomes who absorbs the loss if the buildout slows.",
       "sources": [
         {
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/"
+          "outlet": "Reuters citing the Financial Times",
+          "url": "https://live.euronext.com/en/financial-news/nvidia-offers-amazon-year-pay-ai-chips-ft-reports"
         },
         {
-          "outlet": "Benzinga",
-          "url": "https://www.benzinga.com/markets/tech/26/12/64150005/gop-senators-new-bill-aims-to-block-ai-chip-technology-exports-to-china-says-us-must-put-national-security-ahead-of-big-tech-profits-strongest-chip-ban"
+          "outlet": "The Next Web",
+          "url": "https://thenextweb.com/news/nvidia-amazon-year-payment-terms"
         }
       ]
     },
     {
       "slot": 7,
-      "category": "Wildcard - Healthcare",
-      "headline": "Safety-net hospitals face a January 1 switch to paying full price for discounted drugs and waiting for rebates",
-      "body": "Providers in the federal 340B discount program are preparing for the Health Resources and Services Administration's Rebate Model Pilot Program, which takes effect January 1, Stateline reported on December 15. Participants will buy covered drugs at wholesale acquisition cost and collect a rebate for the difference from the 340B ceiling price afterward, instead of paying the discounted price up front. HRSA limited the pilot to drugs selected for Medicare price negotiation, roughly 5.5% of 340B sales, for at least a year.",
-      "plain": "340B lets hospitals and clinics serving many low-income patients buy drugs cheaply, and the savings pay for care that otherwise loses money. Until now the discount came straight off the invoice. Under the pilot the provider pays full sticker price first and the drugmaker refunds the difference later. The drug costs the same in the end, but the provider must float the cash in between, and a small clinic without reserves may not be able to.",
-      "why": "Who holds the cash between purchase and rebate is the whole fight, because it decides which providers can afford to take part at all.",
+      "category": "Wildcard - Economics",
+      "headline": "The US and India conclude an interim trade agreement",
+      "body": "The two governments have concluded negotiations on an interim trade deal, Al Jazeera reported Tuesday, built around an Indian commitment to buy $500 billion of US goods over five years, covering energy, aircraft and parts, precious metals, technology products and coking coal. India bought roughly $40 billion of American goods last year. The February framework that set the figure applied an 18% tariff to most Indian imports; the final text is unpublished, and India's opposition Congress party says the deal was struck largely on American terms.",
+      "plain": "A tariff is a tax a country charges on goods coming in. The US had been taxing Indian exports heavily and India wanted that cut. The price was a promise to buy far more American goods: $500 billion over five years, against about $40 billion last year. A promise like that is not a contract, and no government can order its own companies to buy American aircraft and coal. What moves prices is the tariff schedule, and that has not been published.",
+      "why": "The purchase pledge is the headline, but the tariff rates are what change what Indian and American buyers pay, and neither government has published them.",
       "sources": [
         {
-          "outlet": "Stateline",
-          "url": "https://stateline.org/2026/12/15/safety-net-hospitals-and-clinics-brace-for-pilot-project-cuts-to-drug-pricing-program/"
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here"
         },
         {
-          "outlet": "HFMA",
-          "url": "https://www.hfma.org/operations-management/340b-rebate-model-2027/"
-        },
-        {
-          "outlet": "Federal Register",
-          "url": "https://www.federalregister.gov/documents/2026/08/03/2026-15633/notice-regarding-340b-rebate-model-pilot-program"
+          "outlet": "The White House",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/02/fact-sheet-the-united-states-and-india-announce-historic-trade-deal"
         }
       ]
     },
     {
       "slot": 8,
-      "category": "Wildcard - AI Industry",
-      "headline": "Google rebuilt its consumer AI agent for the third time in seven months",
-      "body": "Google on December 14 folded its separately branded Spark and Tasks products into a single Gemini Agent tab that can place phone calls, shop online, track prices and manage calendars and inboxes. CNBC counted it as the third major iteration of the company's consumer agent in seven months. Josh Woodward, the vice president overseeing the Gemini app, credited new Gemini 4 models named Hydrogen and Neon for letting the agent run longer, more complex tasks. It is free in the United States, Canada, Australia and South Korea.",
-      "plain": "A chatbot answers questions. An agent is meant to go off and do things, like book the table or clear the inbox, which is much harder because a wrong step has real consequences instead of just a wrong sentence. Google has restructured this product three times since the spring, which says more about how unsettled the design is than about any one release. It is free in four countries, and is framed as an answer to rivals from Meta and OpenAI.",
-      "why": "Three rebuilds in seven months is the tell that nobody has yet found the shape of a consumer agent, not that Google has found it.",
+      "category": "Wildcard - Healthcare",
+      "headline": "Sjogren's disease gets its first targeted treatment",
+      "body": "The FDA approved Novartis's Khondaya (ianalumab) on Tuesday for adults with severe Sjogren's disease, the first targeted therapy for an autoimmune disorder that until now had no approved disease-modifying treatment. Approval rests on the phase 3 NEPTUNUS-1 and NEPTUNUS-2 trials, which randomized 275 and 504 patients; Novartis has said the improvement across the overall study population was driven by the subgroup with a baseline ESSDAI disease-activity score above 13. Fierce Pharma reported the label came out narrower than expected.",
+      "plain": "In Sjogren's disease the immune system attacks the glands that make tears and saliva, so the hallmarks are severe dry eyes and dry mouth with heavy fatigue and joint pain. Doctors could treat only those symptoms, not the attack causing them. This drug depletes the B cells that drive it. The catch is who it helped: most of the benefit came from the sickest patients, scored on a measure called ESSDAI, so the FDA limited the label to severe disease.",
+      "why": "A narrow label on the first drug in a disease sets the bar the next one must clear, and leaves most people with Sjogren's still on symptom relief alone.",
       "sources": [
         {
-          "outlet": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+          "outlet": "Fierce Pharma",
+          "url": "https://fiercepharma.com/pharma/novartis-wins-first-fda-approval-sjogrens-khondaya-catch"
         },
         {
-          "outlet": "Gizmodo",
-          "url": "https://gizmodo.com/google-unveils-minis-its-response-to-muse-dots-and-grok-bot-2000850998"
+          "outlet": "AJMC",
+          "url": "https://www.ajmc.com/view/fda-approves-ianalumab-first-treatment-for-severe-sj-gren-disease"
         }
       ]
     },
     {
       "slot": 9,
       "category": "Tech",
-      "headline": "Attackers using AI tooling breached about 80 US government bodies through a Microsoft web-server flaw",
-      "body": "Reuters reported on December 14 that records left behind by attackers show roughly 80 US federal, state and local government organizations were compromised through a flaw in Microsoft's Internet Information Services web server, among them NASA, the Energy Department and the Patent and Trademark Office. The records indicate credentials and mailbox files were taken from NASA, which declined to comment. Microsoft patched the flaw, rated 9.8 and exploitable without credentials, on December 8, and the security firm SOCRadar logged exploitation attempts about 13 hours later.",
-      "plain": "IIS is the Microsoft software that serves up web pages, and much US government web infrastructure runs on it. Microsoft published a fix on December 8, which also tells attackers exactly where the hole is, and this one was under attack about 13 hours later, far faster than large agencies can patch. The AI part is that automated tooling let very few people scan and break in at a scale that used to need a team. Victim counts differ between reports.",
-      "why": "The window between a patch being published and being applied is now shorter than any large organization's deployment cycle, which makes patched a date rather than a state.",
+      "headline": "France fines Meta 275 million euros for shutting out independent ad auditors",
+      "body": "France's Autorite de la concurrence fined Meta 275 million euros, about $295 million, on Tuesday for abusing its dominant position in French social-media display advertising, a market the regulator values near 4.2 billion euros a year and in which it puts Meta's share around 60%. Acting on a 2022 complaint from the verification firm Adloox, the authority found Meta had refused it access to analytics tools despite repeated requests from October 2016 to August 2022. Meta must now publish access criteria and admit Adloox if it qualifies.",
+      "plain": "When a business buys an ad on Instagram, Meta both shows the ad and counts how many people saw it, making it player and scorekeeper at once. Verification firms exist to check that count independently, and they need access to Meta's measurement tools to do it. France's regulator found Meta spent six years deliberately refusing one such firm. The fine is the smaller half of the ruling; the order to publish access rules and let Adloox in is the part with teeth.",
+      "why": "Forcing a platform to open its own measurement to outside auditors goes at the thing that makes self-reported advertising metrics valuable, and gives other European regulators a template.",
       "sources": [
         {
-          "outlet": "Security Affairs",
-          "url": "https://securityaffairs.com/205495/security/hackers-exploit-microsoft-iis-flaw-to-target-hundreds-of-government-agencies-including-nasa-and-energy-department.html"
+          "outlet": "Autorite de la concurrence",
+          "url": "https://www.autoritedelaconcurrence.fr/en/press-release/online-advertising-autorite-fines-meta-eu275-million-abusive-practices-against"
         },
         {
-          "outlet": "Cybersecurity News",
-          "url": "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/"
+          "outlet": "France 24",
+          "url": "https://www.france24.com/en/business/20261215-meta-fined-275-million-euros-french-watchdog-social-media-advertising-practices"
         }
       ]
     },
     {
       "slot": 10,
       "category": "Trump News",
-      "headline": "A judge Trump appointed threw out the Justice Department's second prosecution of James Comey",
-      "body": "Judge Trevor McFadden of the US District Court in Washington, whom Trump appointed in 2017, dismissed on December 14 the two counts accusing former FBI director James Comey of transmitting national defense information over an alleged 2016 leak. McFadden ruled the charges time-barred because prosecutors filed a criminal information rather than obtaining a grand jury indictment, calling the filing \"a legal nullity\" and holding that the government's reading relies on \"a dubious, Frankenstein's-monster approach to statutory interpretation.\" It is the second Comey prosecution dismissed in about 13 months, both over how the case was brought. Trump, who on September 20, 2025 posted on Truth Social a message an administration official told NBC News was meant privately for Attorney General Pam Bondi, complaining that \"nothing is being done\" and naming Comey, said of the ruling at the G20 summit: \"It's impossible for us to win in the Washington court.\" The dismissal was without prejudice.",
-      "plain": "The government can bring a charge two ways: a prosecutor files a document alone, or a grand jury of citizens votes out an indictment. The deadline is longer for the grand jury route. Prosecutors used the faster route and then claimed the longer deadline, and the judge Trump himself put on the bench said the law does not work that way. The ruling says nothing about whether Comey did anything wrong, only that the case was filed too late and in the wrong form.",
-      "why": "Two courts have now killed a Comey prosecution over how it was brought rather than what he is accused of, which locates the defect in the Justice Department's process rather than its evidence.",
+      "headline": "Justice Department tells an appeals court Trump's arch is a military and national security emergency",
+      "body": "In a filing lodged late Monday with the D.C. Circuit, the Justice Department asked the court to lift Judge Tanya Chutkan's December 3 injunction halting Trump's 250-foot triumphal arch near Arlington National Cemetery, writing that “the Military must have it constructed for purposes of drone and countersniper fire, to protect the entire area from enemies, near and far,” and calling the situation “a Military and National Security Emergency.” Chutkan had found the challengers likely to prove the project lacks congressional authorization and called the security rationale “vague and inchoate,” noting that the National Park Service's own Decision Record states “no such [national security] plans have been finalized.” The arch is estimated at up to $100 million.",
+      "plain": "Trump wants a 250-foot stone arch built on the sight line between the Lincoln Memorial and Arlington National Cemetery. A judge stopped it on a narrow point: large federal construction needs congressional authorization, and Congress has not given it. Rather than go to Congress, the government told the appeals court the arch is a defense against drones and snipers. Its own paperwork says otherwise, as the judge pointed out: the Park Service document says those security plans have not been finalized.",
+      "why": "The filing converts a dispute over whether Congress authorized a monument into a claim of military emergency, which is the argument an administration reaches for after the authorization argument has already lost.",
       "sources": [
         {
-          "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/politics/judge-dismisses-classified-leak-case-against-former-fbi-director-james-comey"
+          "outlet": "The Hill",
+          "url": "https://thehill.com/homenews/administration/6281093-trump-administration-drone-threat-triumphal-arch/"
         },
         {
-          "outlet": "ABC News (Australia)",
-          "url": "https://abc.net.au/news/2026-12-15/judge-dismisses-charges-against-former-fbi-director-james-comey/107502546"
-        },
-        {
-          "outlet": "Mediaite",
-          "url": "https://www.mediaite.com/lawcrime/trump-appointed-judge-dismisses-case-against-james-comey-bashes-dojs-frankensteins-monster-approach-to-law/"
+          "outlet": "Military Times",
+          "url": "https://www.militarytimes.com/news/your-military/2026/12/15/trumps-arch-will-protect-dc-from-harm-and-death-justice-department-claims/"
         }
       ]
     }
