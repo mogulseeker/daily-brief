@@ -1,197 +1,217 @@
 {
-  "date": "2026-12-16",
-  "dateLabel": "Wednesday, December 16, 2026",
-  "generated": "2026-12-16T13:17:26Z",
+  "date": "2026-12-17",
+  "dateLabel": "Thursday, December 17, 2026",
+  "generated": "2026-12-17T13:15:30Z",
   "tldr": [
-    "Nvidia stopped shipping China the AI chips US rules still let it sell, and will not say why.",
-    "The G20 closed with a declaration Brazil refused to sign, the first in 18 years with no mention of climate.",
-    "The Dow wiped out its entire 2026 gain as a Fed official called the AI buildout a lasting source of inflation.",
-    "The FDA approved the first blood test that screens for many cancers at once; it catches about a third of them.",
-    "Russia and Ukraine began the war's largest prisoner exchange, 500 from each side on day one.",
-    "Nvidia gave Amazon 364 days to pay for tens of billions of dollars of chips, the Financial Times reported.",
-    "The US and India concluded an interim trade deal built on a $500 billion Indian purchase pledge.",
-    "Sjogren's disease got its first targeted drug, on a label narrower than Novartis wanted.",
-    "France fined Meta 275 million euros for locking independent ad auditors out of its platforms.",
-    "The Justice Department told an appeals court Trump's 250-foot arch is a “Military and National Security Emergency.”"
+    "Four state attorneys general asked a federal judge to halt frontier AI training until outside assessors certify the models safe.",
+    "The Security Council failed an eleventh vote on Guterres's successor, leaving the UN to start 2027 under a caretaker.",
+    "The Bank of England held rates at 4 percent on a 5-4 split that markets and most economists did not expect.",
+    "A Moderna-Merck personalized cancer vaccine cleared its first bladder-cancer checkpoint, with no numbers released.",
+    "Israeli artillery killed four Nepalese UN peacekeepers in Syria a day before the Council votes on their mandate.",
+    "Anthropic is in talks to borrow about $17 billion for Nvidia chips, the first deal under Nvidia's $500 billion financing platform.",
+    "CMS moved the deadline for January ACA coverage to December 22 after state exchanges went offline.",
+    "A Senate bill would tax large AI data centers 10 to 20 cents per kilowatt-hour, an estimated $440 billion over ten years.",
+    "Apple and Micron committed $8.5 billion to make advanced phone memory in Virginia starting in 2028.",
+    "Trump vetoed the Epstein files bill that passed the House 419-4 and that he said in 2025 he would sign; the override vote is today."
   ],
   "items": [
     {
       "slot": 1,
       "category": "AI Industry",
-      "headline": "Nvidia stops selling China the AI chips it is still legally allowed to sell",
-      "body": "Reuters reported Tuesday, citing two people familiar with the matter, that Nvidia has paused shipments to China of several AI chips that comply with US export rules, including the L20 and the RTX Pro 5000 and 6000D, and cancelled December deliveries of the RTX Pro 5500. Neither source would say why the company stopped or for how long, and Nvidia did not respond to Reuters. The stock fell to a 52-week low after the report.",
-      "plain": "Since 2022 Washington has barred Nvidia, the company that makes most of the chips used to train AI, from selling its best ones to China. Nvidia's answer was slower versions built to stay inside the rules, which it sold for four years. This week it stopped shipping even those and will not say why. Beijing has been pushing local firms toward Chinese chips, and US lawmakers are investigating whether restricted Nvidia chips reach China anyway. One wire service, two unnamed sources: credible but unconfirmed.",
-      "why": "A company walking away from a legal market on its own initiative is a sign it now sees more risk in Washington's politics than value in Chinese demand.",
+      "headline": "Four states ask a federal judge to stop frontier AI training until outsiders certify it safe",
+      "body": "The attorneys general of Rhode Island, New Mexico, Kentucky and New Hampshire - two Republicans, two Democrats - sued OpenAI, Anthropic, Google, Meta, SpaceX and Chinese developers including Alibaba and DeepSeek in federal court in Rhode Island on Wednesday, and moved the same day for a preliminary injunction. The complaint pleads abnormally dangerous activity, public nuisance, negligence and a COPPA violation, and seeks no money. The motion asks the court to pause training and release of new frontier models until independent assessors find them safe, appoint safety monitors, and, per Axios, direct 10 percent of the five US firms' compute to safety research. Anthropic said it agrees AI needs strong oversight but disputes the claims.",
+      "plain": "A state attorney general is that state's top lawyer and can sue on residents' behalf. Frontier models are the biggest systems still being built, not the chatbots already on your phone. The states want no money. They want a judge to apply an old rule - that some activities are so dangerous you are liable even if careful - to stop construction until an outside referee signs off. No court has done that to software before.",
+      "why": "Blocking development before the fact is a far more aggressive remedy than the damages suits AI companies have been defending, and a bipartisan foursome filing it means the argument has moved past whether to regulate.",
       "sources": [
         {
-          "outlet": "Reuters",
-          "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html"
+          "outlet": "Axios",
+          "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
         },
         {
-          "outlet": "Manila Times (AFP)",
-          "url": "https://manilatimes.net/2026/12/16/business/foreign-business/nvidia-suspends-china-shipments-of-ai-chips/2490851"
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
+        },
+        {
+          "outlet": "The Record",
+          "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models"
         }
       ]
     },
     {
       "slot": 2,
       "category": "International Affairs",
-      "headline": "The G20 ends with a declaration Brazil refused to sign",
-      "body": "The G20 summit at Trump's Doral resort in Miami closed Tuesday with a roughly 3,000-word “Doral Declaration” endorsed by 19 of the group's members and 17 invited countries. Brazil withheld its endorsement, breaking the G20's practice of adopting summit texts by consensus, and said it treats the document as a statement by the US presidency rather than a joint declaration. The text omits any reference to climate change or the Paris Agreement, which President Lula said was the first such omission in 18 years, and says nothing about Ukraine.",
-      "plain": "The G20 is the group of the twenty biggest economies, and its summits normally end with one statement every member signs. Consensus is the point: a line carries weight only because nobody objected to it. This year the host, the United States, wrote a text with nothing on climate or the war in Ukraine, and Brazil refused to sign. The group published it anyway with 19 endorsements, which means the final document is now something a host can issue over a member's objection.",
-      "why": "Dropping the consensus rule turns the G20 communique from a record of what the major economies agree on into a record of what the host wanted to say.",
+      "headline": "The Security Council fails an eleventh vote on the next UN secretary-general",
+      "body": "The Security Council held its eleventh straw poll on a successor to Secretary-General Antonio Guterres on Wednesday and again produced no candidate acceptable to all five veto-holding permanent members. Seven remain; leaked results put the UAE's Lana Nusseibeh at eight encourage votes and one discourage, cast by the United Kingdom. Guterres's term ends December 31 and the Council's last day of business is Friday. At his farewell news conference he said a caretaker would likely take over January 1, called his decade an extreme ten years, and said the deadlock should prompt a review of how the job is filled. Euronews reports it would be the first year the UN has begun without a confirmed chief since 1961.",
+      "plain": "The secretary-general runs the UN's staff and is its public voice, and the Security Council picks the nominee. Five countries hold permanent seats and any one can block a name, so the winner must be someone none of them object to. Candidates are tested in private polls marked encourage, discourage or no opinion. Eleven rounds in, every name has one of the five against it. The Charter does not say what happens if the clock runs out, so a caretaker with no mandate takes over.",
+      "why": "A caretaker cannot launch initiatives or spend political capital, so the UN's capacity to mediate in Gaza, Ukraine and Sudan is frozen for as long as the impasse lasts.",
       "sources": [
         {
-          "outlet": "E3G",
-          "url": "https://www.e3g.org/news/g20-summit-concludes-in-miami/"
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
         },
         {
-          "outlet": "Nation Press",
-          "url": "https://www.nationpress.com/international/lula-says-g20-summit-ignored-climate"
+          "outlet": "AP (via WHEC)",
+          "url": "https://www.whec.com/ap-top-news/with-time-running-out-un-fails-to-agree-on-a-successor-to-guterres-for-the-11th-time/"
         }
       ]
     },
     {
       "slot": 3,
       "category": "Economics",
-      "headline": "The Dow gives up its entire gain for 2026",
-      "body": "The Dow Jones Industrial Average fell 786 points, or 1.6%, on Tuesday to close near 47,714, erasing its gain for 2026 and leaving it about 12% below the record near 54,350 it set in August. The S&P 500 fell 1.3% and the Nasdaq 0.87%, while the dollar index touched 106.11, its highest since March 2025. New York Fed President John Williams said the AI boom “has now clearly become a persistent driver of inflation” and that further rate increases may be needed in 2027.",
-      "plain": "Building AI data centers consumes concrete, transformers, electricians and enormous amounts of electricity, and buying it all at once pushes those prices up for everyone. So a Federal Reserve official is now naming the AI buildout as a reason inflation will not come down, which is awkward, because that buildout is what the market has been betting on. Higher interest rates make borrowing dearer, and data-center builders borrow heavily, so the warning hit hardest the shares that had driven the market up.",
-      "why": "If the Fed treats AI construction as an inflation problem rather than a productivity story, the cost of financing the buildout rises at the same moment investors start asking when it pays back.",
+      "headline": "The Bank of England holds rates at 4 percent on a 5-4 vote markets did not expect",
+      "body": "The Bank of England's Monetary Policy Committee voted 5-4 on Thursday to hold Bank Rate at 4 percent, against market pricing and most forecasts of a rise to 4.25 percent. Four members wanted the increase. The Bank said global energy prices have fallen since November, when it last raised rates. Governor Andrew Bailey, in the majority, said at least one more increase is probably needed, possibly in February; Alan Taylor said he saw no case for one. Accounts of the lineup conflict, with Financial News placing Swati Dhingra among the five holding and another report describing her voting to raise. The euro climbed against the pound. Next decision: February 4.",
+      "plain": "Bank Rate is what the Bank of England charges commercial banks, and it flows into mortgages, savings and business loans. Raising it slows spending, which is how a central bank cools inflation. Almost every forecaster expected a rise, so a hold says a narrow majority thinks the economy is weakening faster than prices are. Then the governor said a rise is probably coming in February anyway, which makes the pause about timing rather than direction.",
+      "why": "A one-vote majority plus a governor pre-announcing February means UK borrowing costs now turn on each month's data rather than a settled path, which is a harder environment to hedge than a steady tightening cycle.",
       "sources": [
         {
-          "outlet": "UPI",
-          "url": "https://www.upi.com/Top_News/US/2026/12/15/stock-market-dow-jones-AI/8891797373579"
+          "outlet": "Reuters (via StockAnalysis)",
+          "url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
         },
         {
-          "outlet": "CNN via Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/dow-just-wiped-2026-gains-211950146.html"
+          "outlet": "Financial News",
+          "url": "https://www.financial-news.co.uk/bank-of-england-holds-bank-rate-at-4-on-a/"
+        },
+        {
+          "outlet": "FXStreet",
+          "url": "https://fxstreet.com/news/euro-climbs-against-british-pound-after-surprise-boe-hold-ecb-decision-looms-202612171234"
         }
       ]
     },
     {
       "slot": 4,
       "category": "Healthcare",
-      "headline": "FDA approves the first blood test that screens for many cancers at once",
-      "body": "The FDA on Tuesday granted premarket approval to GRAIL's Galleri, a prescription blood test for adults 50 and older who are not already being evaluated for cancer, the first multi-cancer detection test the agency has approved. In the PATHFINDER 2 and NHS-Galleri studies the test detected roughly 35% of the cancers that arose over 12 months and was negative for 99.85% of participants without cancer. GRAIL cut the self-pay price from $949 to $799; Medicare coverage of such tests does not begin until January 1, 2029.",
-      "plain": "Tumors shed fragments of their DNA into the blood, and this test looks for chemical tags marking those fragments as cancerous. It screens, it does not diagnose: a positive result tells doctors where to scan. Hold onto the 35%, because it means the test misses roughly two cancers in three and so adds to mammograms and colonoscopies rather than replacing them. The 99.85% is the good news: false alarms are rare. No study yet shows whether earlier detection means fewer deaths.",
-      "why": "Approval moves multi-cancer screening out of the consumer market and into the regulated medical system, which is what eventually forces insurers and trials to settle whether it saves lives.",
+      "headline": "Moderna and Merck's personalized cancer vaccine clears its first bladder-cancer checkpoint",
+      "body": "Moderna and Merck said Thursday that an interim analysis of INTerpath-005, a Phase 2 trial of intismeran autogene plus Keytruda in high-risk muscle-invasive urothelial cancer, met its pre-specified threshold on disease-free survival, the primary endpoint. The adjuvant cohort randomized 210 post-surgery patients one-to-one to the vaccine plus Keytruda or Keytruda alone. No figures were released: the analysis was administrative, run without formal statistical testing, and the trial continues to a final analysis. Merck's oncology lead said the readout did what it needed to at this first look but that results were not public. Moderna shares rose roughly 30 percent premarket.",
+      "plain": "A personalised cancer vaccine is built from the patient's own tumour: scientists read its mutations, pick the ones the immune system can recognise, and make an mRNA shot teaching the body to hunt cells carrying them. Keytruda separately stops tumours switching the immune system off. Disease-free survival measures how long patients go after surgery before the cancer returns. The catch: no numbers were released, and this checkpoint only decides whether to continue, so a 30 percent share move is reacting to a yes, not to data.",
+      "why": "Clearing a bar in bladder cancer makes the melanoma result look less like one tumour type behaving unusually and more like a platform, which is the premise the whole mRNA-oncology field is priced on.",
       "sources": [
         {
-          "outlet": "FDA",
-          "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
+          "outlet": "Reuters (via Investing.com)",
+          "url": "https://za.investing.com/news/stock-market-news/merck-moderna-bladder-cancer-trial-meets-expansion-threshold-93CH-4633492"
         },
         {
-          "outlet": "The Hill",
-          "url": "https://thehill.com/policy/healthcare/6282375-fda-cancer-blood-test/"
+          "outlet": "Merck and Moderna release (StockTitan)",
+          "url": "https://www.stocktitan.net/news/MRK/merck-and-moderna-announce-phase-2-in-terpath-005-trial-evaluating-xxq9cf094z0c.html"
+        },
+        {
+          "outlet": "Quartz",
+          "url": "https://qz.com/moderna-merck-mrna-cancer-vaccine-bladder-cancer-121726"
         }
       ]
     },
     {
       "slot": 5,
       "category": "Wildcard - International Affairs",
-      "headline": "Russia and Ukraine begin the war's largest prisoner exchange",
-      "body": "Russia and Ukraine each handed over 500 prisoners of war on Tuesday in Belarus's Homel region, the first stage of what both governments call the largest exchange of the war, with a second round under way Wednesday. Reported totals differ: ABC News put the full swap at up to 1,700 people, while Trump has given the figure as 3,404, half from each side. The exchange was agreed at US-mediated talks in Abu Dhabi in November, alongside a stated Christmas and New Year ceasefire.",
-      "plain": "Prisoner swaps are one of the few things Russia and Ukraine still do together, because each side wants its own soldiers back badly enough to deal with the other. Belarus hosts the handovers because it borders both countries and is close to Moscow. Zelenskyy said some released Ukrainians had been held since 2022 and several were seriously ill. Treat the word “largest” carefully: a single 2025 swap moved 1,000 people per side, so this one is largest across the whole round.",
-      "why": "The swap shows the Abu Dhabi process can still produce something concrete even though it has yielded no ceasefire line, no territorial agreement and no date for a next round.",
+      "headline": "Israeli artillery kills four Nepalese UN peacekeepers in southern Syria",
+      "body": "An Israeli artillery shell struck a UN Disengagement Observer Force position near Mount Hermon in southern Syria on Wednesday, killing four Nepalese peacekeepers and wounding others; outlet counts of the wounded range from about eight to fifteen, and an early report of two deaths was revised upward. The Israeli military said the shell was fired during operations in the security zone and hit the post by accident, expressed regret and promised an investigation; Israel apologised to Nepal. Nepal's foreign minister called the strike unacceptable; Syria called it a flagrant violation of international law. The Council was due to vote Thursday on extending UNDOF's mandate, which expires December 31.",
+      "plain": "UNDOF is the UN force that has watched the ceasefire line between Israel and Syria since 1974. Its troops sit in fixed, mapped, clearly marked posts precisely so both sides know where not to shoot. Israel says this was a stray shell from fighting nearby, which is how peacekeepers most often die. The timing is the point: the Council votes this week on whether the mission continues, and a mission that cannot keep its own posts safe is the argument for winding it down.",
+      "why": "UNDOF's renewal now turns on whether troop-contributing countries will keep sending soldiers to a line where the stronger party's own artillery is the main risk to them.",
       "sources": [
         {
-          "outlet": "NPR",
-          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+          "outlet": "Reuters (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/world/articles/israeli-strike-kills-four-un-200852098.html"
         },
         {
-          "outlet": "ABC News (Australia)",
-          "url": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314"
+          "outlet": "Ynetnews",
+          "url": "https://www.ynetnews.com/article/hyej11xez7g"
         }
       ]
     },
     {
       "slot": 6,
       "category": "Wildcard - AI Industry",
-      "headline": "Nvidia gave Amazon 364 days to pay for its AI chips",
-      "body": "The Financial Times reported Tuesday, citing people familiar with the deal, that a contract Nvidia signed with Amazon earlier this year allows up to 364 days to pay for tens of billions of dollars of AI chips, against 90 days offered to Meta. Nvidia's filings have disclosed since July that it gives some investment-grade customers 90 days to a year, but not any single customer's balance; its receivables have reached $63.1 billion. Neither company commented on the record.",
-      "plain": "Normally a supplier ships goods and is paid within a month or two. Nvidia lets its biggest customers take the chips now and pay up to a year later, while booking the revenue immediately. Receivables are money customers owe but have not handed over, and Nvidia's pile has reached $63.1 billion. Nvidia is in effect lending Amazon the money to buy Nvidia's chips. The Amazon terms come from unnamed sources, so they are reported, not confirmed.",
-      "why": "Once a supplier starts financing its own customers, the question stops being how strong demand is and becomes who absorbs the loss if the buildout slows.",
+      "headline": "Anthropic seeks about $17 billion in debt to buy Nvidia chips",
+      "body": "Bloomberg reported Wednesday that Anthropic is in talks with lenders to raise roughly $17 billion to finance Nvidia chip purchases, with Goldman Sachs, Apollo Global Management and Blackstone in discussions to arrange it. Reuters confirmed the talks with a source and said a deal is likely to close in the new year. It would be the first transaction under the more than $500 billion financing partnership Nvidia announced with financial firms this year, built around vehicles that hold Nvidia chips as collateral. Neither report says whether the money is a loan, a lease or vendor credit. Anthropic listed publicly on November 18 at $83 a share.",
+      "plain": "AI companies spend more on chips than they earn, so they borrow. What is new is the collateral. In an ordinary loan the lender seizes something durable if you default - a building, a ship. Here the asset behind the debt is a stack of graphics chips whose resale value depends on nobody shipping a faster one, and the chipmaker helped design the lending structure. Both reports rest on unnamed sources, so the terms are credible but unconfirmed.",
+      "why": "If chips can be financed as collateral at this scale, the AI buildout stops being limited by the labs' cash and starts being limited by what credit markets will lend against hardware that depreciates on Nvidia's own release schedule.",
       "sources": [
         {
-          "outlet": "Reuters citing the Financial Times",
-          "url": "https://live.euronext.com/en/financial-news/nvidia-offers-amazon-year-pay-ai-chips-ft-reports"
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic"
         },
         {
-          "outlet": "The Next Web",
-          "url": "https://thenextweb.com/news/nvidia-amazon-year-payment-terms"
+          "outlet": "Reuters (via MarketScreener)",
+          "url": "https://www.marketscreener.com/news/anthropic-in-talks-for-17-billion-financing-to-buy-nvidia-chips-source-says-ce7850dcda8df126"
         }
       ]
     },
     {
       "slot": 7,
-      "category": "Wildcard - Economics",
-      "headline": "The US and India conclude an interim trade agreement",
-      "body": "The two governments have concluded negotiations on an interim trade deal, Al Jazeera reported Tuesday, built around an Indian commitment to buy $500 billion of US goods over five years, covering energy, aircraft and parts, precious metals, technology products and coking coal. India bought roughly $40 billion of American goods last year. The February framework that set the figure applied an 18% tariff to most Indian imports; the final text is unpublished, and India's opposition Congress party says the deal was struck largely on American terms.",
-      "plain": "A tariff is a tax a country charges on goods coming in. The US had been taxing Indian exports heavily and India wanted that cut. The price was a promise to buy far more American goods: $500 billion over five years, against about $40 billion last year. A promise like that is not a contract, and no government can order its own companies to buy American aircraft and coal. What moves prices is the tariff schedule, and that has not been published.",
-      "why": "The purchase pledge is the headline, but the tariff rates are what change what Indian and American buyers pay, and neither government has published them.",
+      "category": "Wildcard - Healthcare",
+      "headline": "CMS moves the deadline for January ACA coverage to December 22 after state exchanges went down",
+      "body": "The Centers for Medicare and Medicaid Services confirmed Wednesday that the HealthCare.gov deadline to pick a plan starting January 1, 2027 has moved from December 15 to December 22, with a hard cutoff of 5 a.m. Eastern on December 23; the February 1 coverage deadline moved from January 15 to January 31. CMS cited exceptional circumstances without specifying them. The change follows new identity-verification procedures and failures that took several state exchanges offline - Georgia, Illinois, Minnesota and Pennsylvania extended enrollment after outages tied to a suspected cyberattack, which CMS called unrelated. Becker's reports CMS is granting the time through special enrollment periods rather than extending open enrollment, a framing other outlets do not use.",
+      "plain": "The ACA marketplace is where people without job-based insurance buy a plan, on a hard cutoff: miss it and you wait a year unless something like a job loss qualifies you. January coverage has to be chosen in December because the insurer needs time to process it. Several state-run versions of the site broke this month, some after a suspected cyberattack, and a new identity check added friction. That extra week is not cosmetic: a procedure booked in January otherwise gets paid in cash.",
+      "why": "A deadline moved for exceptional circumstances the agency will not name, in the same month state exchanges were pulled offline over a suspected intrusion, says more about marketplace plumbing than about marketplace policy.",
       "sources": [
         {
-          "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here"
+          "outlet": "Fierce Healthcare",
+          "url": "https://www.fiercehealthcare.com/regulatory/cms-extends-aca-enrollment-deadline-dec-22"
         },
         {
-          "outlet": "The White House",
-          "url": "https://www.whitehouse.gov/fact-sheets/2026/02/fact-sheet-the-united-states-and-india-announce-historic-trade-deal"
+          "outlet": "Becker's Hospital Review",
+          "url": "https://www.beckershospitalreview.com/finance/cms-pushes-enrollment-deadline-for-aca-federal-marketplace/"
+        },
+        {
+          "outlet": "KERA",
+          "url": "https://www.kera.org/2026/12/16/healthcare-gov-affordable-care-act-aca-deadline-extended-cms-centers-for-medicare-medicaid-services-united-way-dallas-every-texan/"
         }
       ]
     },
     {
       "slot": 8,
-      "category": "Wildcard - Healthcare",
-      "headline": "Sjogren's disease gets its first targeted treatment",
-      "body": "The FDA approved Novartis's Khondaya (ianalumab) on Tuesday for adults with severe Sjogren's disease, the first targeted therapy for an autoimmune disorder that until now had no approved disease-modifying treatment. Approval rests on the phase 3 NEPTUNUS-1 and NEPTUNUS-2 trials, which randomized 275 and 504 patients; Novartis has said the improvement across the overall study population was driven by the subgroup with a baseline ESSDAI disease-activity score above 13. Fierce Pharma reported the label came out narrower than expected.",
-      "plain": "In Sjogren's disease the immune system attacks the glands that make tears and saliva, so the hallmarks are severe dry eyes and dry mouth with heavy fatigue and joint pain. Doctors could treat only those symptoms, not the attack causing them. This drug depletes the B cells that drive it. The catch is who it helped: most of the benefit came from the sickest patients, scored on a measure called ESSDAI, so the FDA limited the label to severe disease.",
-      "why": "A narrow label on the first drug in a disease sets the bar the next one must clear, and leaves most people with Sjogren's still on symptom relief alone.",
+      "category": "Wildcard - AI Industry",
+      "headline": "A Senate bill would tax large AI data centers by the kilowatt-hour",
+      "body": "Senators Elizabeth Warren and Lisa Blunt Rochester, with Representative Brad Schneider, introduced the Tax AI Data Centers Act, which would levy $0.10 per kilowatt-hour on data centers whose peak demand reaches 20 megawatts and $0.20 per kilowatt-hour above 500 megawatts, indexed to inflation. Universities, federally funded research centers, and government and tribal facilities are exempt, and utilities would report consumption to the Treasury. Warren's office cites a Yale Budget Lab estimate of more than $440 billion over ten years. The bill has been introduced, not marked up; Democrats take both chambers next year, but Trump holds the veto. Virginia's data center power tax, for scale, is 1.1 cents per kilowatt-hour.",
+      "plain": "A kilowatt-hour is the unit on an electricity bill, roughly what a microwave draws in an hour. AI data centers use so many that they now compete with households for grid capacity, and retail power prices have risen where they cluster. The bill charges those sites per unit of power, at ten to twenty times Virginia's rate. The gap is definitional: nothing says how the IRS would tell an AI data center from any other huge one, or whether power generated on site counts.",
+      "why": "Pricing AI's electricity rather than its outputs targets the one input the buildout is actually short of, and it puts a per-kilowatt-hour number on the table that state legislatures can copy without waiting for Congress.",
       "sources": [
         {
-          "outlet": "Fierce Pharma",
-          "url": "https://fiercepharma.com/pharma/novartis-wins-first-fda-approval-sjogrens-khondaya-catch"
+          "outlet": "Blunt Rochester Senate office",
+          "url": "https://www.bluntrochester.senate.gov/news/press-releases/news-senators-blunt-rochester-joins-senator-warren-and-representative-schneider-introduce-bill-to-tax-ai-data-centers/"
         },
         {
-          "outlet": "AJMC",
-          "url": "https://www.ajmc.com/view/fda-approves-ianalumab-first-treatment-for-severe-sj-gren-disease"
+          "outlet": "Reuters (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/economy/policy/articles/democratic-senators-introduce-bill-tax-215928147.html"
         }
       ]
     },
     {
       "slot": 9,
       "category": "Tech",
-      "headline": "France fines Meta 275 million euros for shutting out independent ad auditors",
-      "body": "France's Autorite de la concurrence fined Meta 275 million euros, about $295 million, on Tuesday for abusing its dominant position in French social-media display advertising, a market the regulator values near 4.2 billion euros a year and in which it puts Meta's share around 60%. Acting on a 2022 complaint from the verification firm Adloox, the authority found Meta had refused it access to analytics tools despite repeated requests from October 2016 to August 2022. Meta must now publish access criteria and admit Adloox if it qualifies.",
-      "plain": "When a business buys an ad on Instagram, Meta both shows the ad and counts how many people saw it, making it player and scorekeeper at once. Verification firms exist to check that count independently, and they need access to Meta's measurement tools to do it. France's regulator found Meta spent six years deliberately refusing one such firm. The fine is the smaller half of the ruling; the order to publish access rules and let Adloox in is the part with teeth.",
-      "why": "Forcing a platform to open its own measurement to outside auditors goes at the thing that makes self-reported advertising metrics valuable, and gives other European regulators a template.",
+      "headline": "Apple and Micron commit $8.5 billion to make advanced phone memory in Virginia",
+      "body": "Micron and Apple said Wednesday they have expanded their partnership with $8.5 billion in financial commitments to manufacture memory chips in the United States. Micron will supply LPDDR5X memory from its Manassas, Virginia plant, on its 1-alpha process, for Apple's in-house 5G cellular modems; production is expected to begin in 2028 and run beyond 2030. It would be the first US production of LPDDR5X. Micron will invest more than $1 billion to expand the site, taking its total Virginia investment past $3.5 billion. Micron shares rose about 7 percent; Apple's slipped. Neither company broke out how the $8.5 billion divides between them.",
+      "plain": "LPDDR5X is the low-power memory inside a phone - the scratchpad the processor works in, separate from the storage holding your photos. Nearly all of it is made in Asia. Apple is also designing its own cellular modem, the chip that connects a phone to a network, instead of buying Qualcomm's, and a modem needs memory beside it. So Apple is paying to have that memory made in Virginia. The first chips arrive in 2028.",
+      "why": "Memory was the one part of the chip supply chain US reshoring had not moved, and a guaranteed buyer at Apple's volume is what makes a domestic memory fab financeable in the first place.",
       "sources": [
         {
-          "outlet": "Autorite de la concurrence",
-          "url": "https://www.autoritedelaconcurrence.fr/en/press-release/online-advertising-autorite-fines-meta-eu275-million-abusive-practices-against"
+          "outlet": "Reuters (via Investing.com)",
+          "url": "https://www.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5090289"
         },
         {
-          "outlet": "France 24",
-          "url": "https://www.france24.com/en/business/20261215-meta-fined-275-million-euros-french-watchdog-social-media-advertising-practices"
+          "outlet": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal"
         }
       ]
     },
     {
       "slot": 10,
       "category": "Trump News",
-      "headline": "Justice Department tells an appeals court Trump's arch is a military and national security emergency",
-      "body": "In a filing lodged late Monday with the D.C. Circuit, the Justice Department asked the court to lift Judge Tanya Chutkan's December 3 injunction halting Trump's 250-foot triumphal arch near Arlington National Cemetery, writing that “the Military must have it constructed for purposes of drone and countersniper fire, to protect the entire area from enemies, near and far,” and calling the situation “a Military and National Security Emergency.” Chutkan had found the challengers likely to prove the project lacks congressional authorization and called the security rationale “vague and inchoate,” noting that the National Park Service's own Decision Record states “no such [national security] plans have been finalized.” The arch is estimated at up to $100 million.",
-      "plain": "Trump wants a 250-foot stone arch built on the sight line between the Lincoln Memorial and Arlington National Cemetery. A judge stopped it on a narrow point: large federal construction needs congressional authorization, and Congress has not given it. Rather than go to Congress, the government told the appeals court the arch is a defense against drones and snipers. Its own paperwork says otherwise, as the judge pointed out: the Park Service document says those security plans have not been finalized.",
-      "why": "The filing converts a dispute over whether Congress authorized a monument into a claim of military emergency, which is the argument an administration reaches for after the authorization argument has already lost.",
+      "headline": "Trump vetoes the Epstein files bill he said in 2025 he would sign",
+      "body": "Trump vetoed the Epstein Files Transparency Act II on Wednesday night, hours before it would have become law without his signature. The bill passed the House 419-4 on December 1 - the four no votes were Republicans Clay Higgins, Pete Sessions, Tom McClintock and John Rutherford - and cleared the Senate the next day without a recorded objection. It would let victims, state attorneys general and members of Congress sue the attorney general over Epstein records they say were unlawfully withheld. His veto message calls the bill unconstitutional, arguing Congress cannot make the executive hand classified documents to people without clearances, and says it would expose victims' private information. He also said, \"I cannot let the entire United States government spend another one or two years on Epstein.\" In a Truth Social post in November 2025 he urged House Republicans to vote to release the files because \"we have nothing to hide,\" told reporters he would sign the measure, and signed the first Epstein Files Transparency Act on November 19, 2025. The House votes Thursday on an override; two-thirds of both chambers is required.",
+      "plain": "A veto is the president refusing to sign a bill. Congress can reverse one, but only with two-thirds of both chambers, a much higher bar than the majority that passes a bill. The arithmetic is unusual here: 419-4 is far above two-thirds, so if House members vote as they did three weeks ago, the veto falls. The Senate is harder, with little floor time left. The stated objection is classified material and victim privacy, from the president who signed a first version of this law last year.",
+      "why": "A veto of a bill that passed 419-4 forces every House Republican to choose on the record between the president and the position almost all of them took three weeks ago.",
       "sources": [
         {
-          "outlet": "The Hill",
-          "url": "https://thehill.com/homenews/administration/6281093-trump-administration-drone-threat-triumphal-arch/"
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
         },
         {
-          "outlet": "Military Times",
-          "url": "https://www.militarytimes.com/news/your-military/2026/12/15/trumps-arch-will-protect-dc-from-harm-and-death-justice-department-claims/"
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910"
+        },
+        {
+          "outlet": "The Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/12/16/trump-vetoes-epstein-files-disclosure-bill/"
         }
       ]
     }
