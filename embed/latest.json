@@ -1,237 +1,237 @@
 {
-  "date": "2026-12-18",
-  "dateLabel": "Friday, December 18, 2026",
-  "generated": "2026-12-18T13:14:57Z",
+  "date": "2026-12-19",
+  "dateLabel": "Saturday, December 19, 2026",
+  "generated": "2026-12-19T13:14:47Z",
   "tldr": [
-    "Commerce Secretary Lutnick told senators Jensen Huang’s conduct “sounds suspicious and worthy of investigation” after a State Department cable found $1.2 billion in Nvidia chips diverted to China.",
-    "The Philippine Senate convicted and removed Vice President Sara Duterte 15-4 and barred her from public office for life.",
-    "The Bank of Japan raised its policy rate to about 1.5 percent on a 7-2 vote, the highest in 31 years.",
-    "The FDA approved Novo Nordisk’s Glemway, the first GLP-1 and amylin combination for obesity, at 22.7 percent average weight loss.",
-    "Newsweek filed the first US publisher class action against OpenAI, seeking up to $150,000 per article.",
-    "Russia and Ukraine swapped more than 2,000 prisoners over two days in Belarus, the largest exchange of the war.",
-    "Chicago Fed President Goolsbee said AI data-center demand is becoming embedded inflation, days after a hot November wholesale price print.",
-    "Anthropic published several hundred AI-generated biology hypotheses and put up $100 million for outside scientists to test them.",
-    "Rocket Lab closed its $8 billion purchase of satellite operator Iridium about six months ahead of schedule.",
-    "Congress overrode Trump’s Epstein files veto 415-5 and 98-1, the first override of his second term."
+    "Anthropic closed above a $2 trillion market value for the first time, up 12.8 percent, three days before it joins the Nasdaq-100.",
+    "Iran hit at least eight oil tankers in 24 hours and the attacks spread past the Strait of Hormuz, lifting crude more than 5 percent on the week.",
+    "US consumer sentiment finished December at 56.4, a 10-month high, with year-ahead inflation expectations easing to 3.5 percent.",
+    "The CDC put 2026 measles deaths at 22 and confirmed cases at 9,210, the worst US outbreak in 35 years.",
+    "Japan's cabinet approved a 66.3 trillion yen five-year defense plan, a 54 percent increase, and ordered a study of nuclear-powered submarines.",
+    "The UN Security Council voted 13-0 to end UNIFIL's mandate on December 31 and pull the force out of Lebanon during 2027.",
+    "Congo's Ebola epidemic passed 13,390 confirmed cases and 6,710 deaths, the largest outbreak ever recorded in the country.",
+    "Google DeepMind's interpretability lead, Neel Nanda, resigned and warned the industry is courting an \"AI Chernobyl.\"",
+    "Micron's quarterly revenue quadrupled to $63.6 billion, it said its AI memory is sold out through 2027, and the stock still fell about 6 percent.",
+    "A federal judge ruled it is illegal to hold immigration detainees at Guantanamo Bay, citing the \"astronomical cost\" of a site Trump said would hold 30,000 people."
   ],
   "items": [
     {
       "slot": 1,
       "category": "AI Industry",
-      "headline": "Commerce secretary says Nvidia’s CEO is “worthy of investigation” over chips diverted to China",
-      "body": "Commerce Secretary Howard Lutnick spent more than three hours before the Senate Banking Committee on Thursday defending his handling of restricted Nvidia hardware that reached China, after CBS News reported a June State Department cable describing “systemic, industrial-scale diversion” of at least $1.2 billion in chips through networks in and around Taiwan over 18 months, including Blackwell Ultra parts never legal to export. Asked about CEO Jensen Huang’s conduct, Lutnick said it “sounds suspicious and worthy of investigation,” though he does not believe Huang knew the Singapore-based reseller Megaspeed was smuggling. He said he suspected Megaspeed as early as October 2025 but deferred to an active criminal investigation, and denied slow-walking enforcement. Nvidia shares closed up 11.9 percent.",
-      "plain": "Export controls are US rules banning the sale of the most powerful AI chips to China. A cable is an internal diplomatic report, and this one said the rules were being broken at scale: buyers in third countries, mostly around Taiwan, bought chips legally and shipped them on. Commerce writes and enforces those rules, so the hearing was really about whether its own secretary let it happen. He blamed a slow multi-agency process and said he never discussed the investigations with Nvidia’s CEO.",
-      "why": "Export controls bind only if someone enforces them, and the cable’s own authors called $1.2 billion the documented floor rather than the true total, which means the main instrument Washington uses to slow Chinese AI has been leaking for a year and a half.",
+      "headline": "Anthropic closes above $2 trillion for the first time, days before joining the Nasdaq-100",
+      "body": "Anthropic shares rose 12.78 percent on Friday to close at $155.07, putting the company's market value above $2 trillion for the first time at roughly $2.07 trillion. The jump came three days before the company's entry into the Nasdaq-100 at Monday's open under the index's fast-entry rule, which Nasdaq announced on December 3. JPMorgan estimated that index funds tracking the benchmark will have to buy roughly $18 billion to $19 billion of the stock to match the new weighting. The rally followed the December 15 expiry of the first post-IPO lockup, which made up to 303 million shares eligible to be sold.",
+      "plain": "The Nasdaq-100 is a fixed list of the 100 largest non-financial companies on the Nasdaq exchange. Many pension and retirement funds promise to hold exactly what is on that list, so when a name is added they must buy it whether they want to or not. That forced buying is why the price often rises before the change takes effect. The lockup detail cuts the other way: it is the date early investors may first sell, which usually pushes a price down.",
+      "why": "Index inclusion converts a company from something investors choose into something they own by default, which ties the retirement savings of people who have never bought an AI stock to the fortunes of one AI lab.",
       "sources": [
         {
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+          "outlet": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-jumps-12-closes-above-230814410.html"
         },
         {
-          "outlet": "Washington Post",
-          "url": "https://www.washingtonpost.com/technology/2026/12/17/howard-lutnick-testifies-senate-hearing-nvidia-scandal-live-updates/"
+          "outlet": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4681746-anthropic-is-joining-the-nasdaq-100-what-does-this-mean"
         },
         {
-          "outlet": "NBC News",
-          "url": "https://www.nbcnews.com/business/economy/lutnick-senate-nvidia-bessent-greer-wall-street-rcna615190"
+          "outlet": "Stock Analysis",
+          "url": "https://stockanalysis.com/stocks/ant/"
         }
       ]
     },
     {
       "slot": 2,
       "category": "International Affairs",
-      "headline": "Philippine Senate removes Vice President Sara Duterte and bars her from office for life",
-      "body": "Sitting as an impeachment court, the Philippine Senate voted 15-4 on Thursday, with one senator recording a vote “for a mistrial,” to convict Vice President Sara Duterte of culpable violation of the Constitution and betrayal of public trust after a 50-day trial over roughly 817 million pesos in unexplained wealth, much of it confidential funds spent by her office. The judgment removes her and carries perpetual disqualification from public office, ending her expected 2028 presidential bid; she is the first elected Philippine official ever convicted by the Senate. President Ferdinand Marcos Jr. said the constitution had prevailed and will nominate a successor within days; her lawyers dispute the vote threshold.",
-      "plain": "Impeachment has two steps: the lower house accuses an official, then the Senate acts as the jury. Conviction needs two-thirds of the senators eligible to vote, which here came to 14 of 20, so 15 votes cleared the bar by one. “Confidential funds” are money an office may spend without itemizing publicly, and that is what investigators said she could not account for. The lifetime ban matters more than the removal, because her term was ending in 2028 and she was the front-runner to replace Marcos.",
-      "why": "The Marcos-Duterte alliance that won the 2022 election has now been ended by legal process rather than by an election, and Marcos gets to appoint the person who would succeed him if he left office.",
+      "headline": "Iranian attacks on oil tankers spread beyond the Strait of Hormuz",
+      "body": "Iran struck at least eight oil tankers in a 24-hour span, six of them carrying crude, the most in a single day since the US-Israeli war with Iran began in February, according to Reuters and shipping sources. The Revolutionary Guards said four tankers were burning and declared a \"new phase of management\" of the waterway. The risk is no longer confined to the strait: the consultancy Verisk Maplecroft counts more than half of the attacks since early December as occurring outside it, and a Saudi-owned tanker was attacked off Djibouti. Brent gained more than 5 percent on the week, and war-risk insurance for a Hormuz transit now runs about 7 percent of a ship's hull value, against roughly 0.25 percent before the conflict.",
+      "plain": "The Strait of Hormuz is a narrow neck of sea at the mouth of the Persian Gulf that about a fifth of the world's oil passes through. Iran cannot easily block it, but it can make shipping there expensive. War-risk insurance is priced as a share of what a ship is worth, so going from 0.25 to 7 percent turns a modest fee into millions per voyage. The spread to Djibouti matters more than the tanker count: a ship can sail around a strait, not around an ocean.",
+      "why": "Once the attacks reach the Red Sea approaches and the East African coast, rerouting stops being a defense, and the cost of oil starts tracking insurance premiums rather than barrels lost.",
       "sources": [
         {
-          "outlet": "Manila Times",
-          "url": "https://www.manilatimes.net/2026/12/17/news/sara-duterte-convicted/2493290"
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
         },
         {
-          "outlet": "GMA News",
-          "url": "https://www.gmanetwork.com/news/topstories/nation/1012946/senate-reaches-14-votes-to-convict-sara-duterte/story/"
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
         },
         {
-          "outlet": "Inquirer",
-          "url": "https://newsinfo.inquirer.net/2359594/marcos-welcomes-duterte-conviction-to-name-successor-soon"
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control"
         }
       ]
     },
     {
       "slot": 3,
       "category": "Economics",
-      "headline": "Bank of Japan raises its policy rate to 1.5 percent, the highest in 31 years",
-      "body": "The Bank of Japan’s policy board voted 7-2 on Friday to lift its short-term policy rate from 1.25 percent to about 1.5 percent, the highest since 1995 and the third increase of 2026, effective December 21. Governor Kazuo Ueda said the bank will weigh a further increase at every meeting, including January; the two dissenters wanted more time to see the delayed effects of earlier hikes. Core inflation hit 2.6 percent in November, the fastest since November 2025. The yen firmed only about 0.3 percent to roughly 161.1 per dollar and the Nikkei 225 closed up 1.2 percent, because the move was already priced in.",
-      "plain": "A policy rate is what a central bank charges banks to borrow, and it sets the floor under every other interest rate in the country. Japan spent decades at or below zero because prices were falling rather than rising, so 1.5 percent is ordinary almost everywhere else and remarkable there. The yen barely moved because traders had already bet on the hike; currencies respond to surprises, not to decisions. A stronger yen makes Japanese exports pricier abroad and imported fuel and food cheaper at home.",
-      "why": "Japan has been the cheapest place on earth to borrow for a generation, and each step toward normal rates there pulls Japanese savings home out of foreign bonds and stocks.",
+      "headline": "US consumer sentiment ends December at a 10-month high as inflation expectations ease",
+      "body": "The University of Michigan's final December reading of consumer sentiment came in at 56.4 on Friday, up from 51.5 in November and revised up from the preliminary 55.7, beating the consensus forecast. It is the second straight monthly gain and the highest reading since February. Current conditions rose to 52.9 from 49.4 and expectations to 58.7 from 52.9. Year-ahead inflation expectations eased to 3.5 percent from 3.7 percent and the long-run measure slipped to 3.2 percent from 3.3 percent. Survey director Joanne Hsu called the improvement tentative and noted that at least half of consumers still volunteer high prices as a problem. Interviews ran from November 17 to December 14.",
+      "plain": "The survey asks households how they feel about their finances and where they think prices are heading, then turns the answers into one number. The level matters more than the direction: readings in the 50s are historically what you see in a recession, so the mood is improving from a bad place rather than becoming good. The Federal Reserve watches the expectations figures because people who expect prices to rise ask for bigger raises and accept bigger increases, helping make it true.",
+      "why": "The Fed raised rates on December 9 and Cleveland Fed President Beth Hammack has said more hikes are likely next year, so easing inflation expectations are the first sign that tightening is reaching the public's assumptions rather than only the data.",
       "sources": [
         {
-          "outlet": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/live-blog/2026-12-18/bank-of-japan-monetary-policy-decision"
+          "outlet": "Advisor Perspectives",
+          "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/18/consumer-sentiment-university-michigan-december-2026-final-report"
         },
         {
-          "outlet": "StockAnalysis",
-          "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
+          "outlet": "Quartz",
+          "url": "https://qz.com/us-consumer-sentiment-10-month-high-michigan-121826"
         },
         {
-          "outlet": "InvestingLive",
-          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/"
+          "outlet": "Stock Analysis",
+          "url": "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/"
         }
       ]
     },
     {
       "slot": 4,
       "category": "Healthcare",
-      "headline": "FDA approves the first GLP-1 and amylin combination drug for obesity",
-      "body": "The FDA on Thursday approved Novo Nordisk’s Glemway, the once-weekly injection previously known as CagriSema, for long-term weight management in adults with obesity or with excess weight plus a related condition. It pairs semaglutide, the molecule in Wegovy, with cagrilintide, an analog of the hormone amylin, making it the first dual GLP-1 and amylin product cleared anywhere. In the phase 3 REDEFINE-1 trial, patients lost an average of 22.7 percent of body weight. The label carries a boxed warning for thyroid C-cell tumors. Novo plans a January launch priced below both Wegovy and Eli Lilly’s Zepbound.",
-      "plain": "GLP-1 and amylin are two hormones your gut and pancreas release after a meal. Both tell the brain you are full, but through separate pathways, so combining them was meant to add up to more weight loss than either alone. It did — 22.7 percent is about a fifth of body weight — but analysts had hoped for closer to 25 percent, and in a head-to-head trial reported in February it did not clearly beat Lilly’s Zepbound. That is why Novo is competing on price instead of on results.",
-      "why": "Launching a flagship obesity drug below the incumbent’s price on day one signals that the weight-loss market has shifted from a race on effectiveness to a race on cost.",
+      "headline": "CDC counts 22 measles deaths in 2026, the worst US outbreak in 35 years",
+      "body": "The CDC's weekly update on Friday raised the 2026 US measles death toll to 22, up five from 17 a week earlier, and put confirmed cases at 9,210 across 47 jurisdictions as of December 17. That is more than three times the 2,289 cases recorded in all of 2025, and outbreaks account for 96 percent of this year's total. Pennsylvania has 11 deaths, Wisconsin four, Indiana three, New York two, and Virginia and Ohio one each; Ohio's is its first in more than 40 years. CDC data show 97 percent of cases were in people unvaccinated or of unknown vaccination status. Epidemiologists quoted by Reuters say the true case count is higher.",
+      "plain": "Measles spreads through the air and is one of the most contagious diseases known, so it needs a very high share of a population vaccinated before it runs out of people to infect. The US lost its official measles-free status in 2026 because the virus has now circulated here without interruption for over a year. Part of this week's jump is a counting change: on December 11 the CDC began accepting all state-reported deaths under one national definition, pulling in cases it had excluded.",
+      "why": "Deaths rose faster than cases this week, which is what happens when an outbreak moves out of the original community and into populations with worse access to care rather than simply getting bigger.",
       "sources": [
         {
-          "outlet": "Novo Nordisk (PR Newswire)",
-          "url": "https://prnewswire.com/news-releases/fda-approves-novos-glemway-the-first-combination-glp-1-ra-and-amylin-analog-treatment-for-adults-with-obesity-302971286.html"
+          "outlet": "Reuters via US News",
+          "url": "https://www.usnews.com/news/us/articles/2026-12-18/us-cdc-reports-22-measles-deaths-in-2026"
         },
         {
-          "outlet": "BioSpace",
-          "url": "https://biospace.com/fda/novo-gains-fda-clearance-for-glemway-the-first-amylin-combo-for-weight-loss"
+          "outlet": "Contagion Live",
+          "url": "https://contagionlive.com/view/measles-update-december-18-2026"
         },
         {
-          "outlet": "KCRA",
-          "url": "https://kcra.com/article/fda-approves-combination-glp-1-drug-weight-loss/74737868"
+          "outlet": "CDC",
+          "url": "https://www.cdc.gov/han/php/notices/han00534.html"
         }
       ]
     },
     {
       "slot": 5,
-      "category": "Wildcard - AI Industry",
-      "headline": "Newsweek files the first US publisher class action against OpenAI",
-      "body": "Four Newsweek entities sued ten OpenAI entities in the Southern District of New York on Thursday, case 1:26-cv-11125, seeking to represent a class of newspaper, magazine, periodical and certain academic publishers whose articles were used to train GPT models; publishers that signed OpenAI licensing deals are excluded. The complaint pleads direct and vicarious copyright infringement plus removal of copyright management information under the DMCA, alleging OpenAI’s text extractors stripped author, title and copyright-notice fields. It seeks up to $150,000 per work for willful infringement, an injunction, and destruction of models trained on the works. No class has been certified.",
-      "plain": "A class action lets one plaintiff sue on behalf of everyone in the same position, so outlets too small to hire their own lawyers get represented. The New York Times and others already sued individually; this is the first attempt to sweep in thousands of smaller publishers at once. The claim about stripped copyright notices matters legally because deleting that information is its own violation, separate from the copying. A judge has to agree the group is coherent enough to sue as one before any of this proceeds.",
-      "why": "Statutory damages are counted per work, so a certified class of publishers turns a manageable set of lawsuits into exposure OpenAI cannot settle one newsroom at a time.",
+      "category": "Wildcard - International Affairs",
+      "headline": "Japan approves a record defense plan and opens the door to nuclear-powered submarines",
+      "body": "Japan's cabinet approved a revised national security strategy and a five-year defense program on Friday worth about 66.3 trillion yen, roughly $410 billion, a 54 percent increase over the current plan. Annual defense spending would reach about 20 trillion yen, or 3 percent of GDP, by 2031, short of the 3.5 percent President Trump has demanded of allies; with defense-industry and export measures, total security spending runs to 90 trillion yen through fiscal 2031. The strategy prioritizes drones and AI, targets domestic capacity of 80,000 commercial drones a year by 2030 and 75 percent domestic weapons production. Tokyo dropped a proposed emergency exception to its three non-nuclear principles but will decide by March 2028 whether to acquire nuclear-powered submarines.",
+      "plain": "Japan's postwar constitution renounces war, and for decades it kept military spending near 1 percent of its economy. This plan is less about buying more of the same than about building an arms industry, because weapons you cannot make yourself can be cut off by whoever sells them to you. The submarine line refers to the engine, not nuclear weapons: a reactor lets a sub stay under for months. In Japan, even agreeing to study anything nuclear is a shift.",
+      "why": "A Japan that builds and exports its own weapons is a different actor in Asia than one that buys American, and it changes what Washington can ask for and what Beijing has to plan against.",
       "sources": [
         {
-          "outlet": "Washington Post",
-          "url": "https://www.washingtonpost.com/business/2026/12/17/chatgpt-maker-openai-faces-new-class-action-lawsuit-filed-by-newsweek/"
+          "outlet": "Foreign Policy",
+          "url": "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/"
         },
         {
-          "outlet": "TheWrap",
-          "url": "https://www.thewrap.com/industry-news/public-policy-legal/newsweek-sues-openai-copyright-class-action-publishers/"
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/japan-adopts-security-strategy-calling-record-spending-military-139035195"
         },
         {
-          "outlet": "Cohen Milstein",
-          "url": "https://www.cohenmilstein.com/newsweek-files-first-in-the-nation-copyright-class-action-against-openai/"
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy"
         }
       ]
     },
     {
       "slot": 6,
       "category": "Wildcard - International Affairs",
-      "headline": "Russia and Ukraine complete the largest prisoner exchange of the war",
-      "body": "Russia and Ukraine exchanged about 1,000 prisoners on each of Wednesday and Thursday at the Belarus border, more than 2,000 in all and the largest swap since the 2022 invasion. US envoys Steve Witkoff and Jared Kushner oversaw it and met both delegations behind closed doors to work out how to document violations of a holiday ceasefire, which Putin has agreed to observe from December 31 to January 2 and again from January 6 to 8. Kushner called the exchange “a great breakthrough.” Zelensky said separately that Russia is not ready for a lasting ceasefire; territory and security guarantees remain unresolved.",
-      "plain": "Prisoner swaps are the one thing warring sides reliably agree on, because each gets its own people back, so they are a weak signal about whether peace is close. The holiday ceasefire is two short windows rather than a truce — three days, then three more — and the envoys’ meeting was largely about how to prove who shoots first. The hard questions are untouched: which land Ukraine would concede, and who guarantees what is left. Washington and Kyiv are describing the same talks very differently.",
-      "why": "Two short pauses with an agreed violation-reporting mechanism are the first real test of whether either side can hold fire at all, which is the precondition for anything larger.",
+      "headline": "UN Security Council votes to end the Lebanon peacekeeping mission after 48 years",
+      "body": "The Security Council adopted a French-drafted resolution on Friday by 13 votes to none, with Russia and China abstaining, ending the mandate of the UN Interim Force in Lebanon on December 31 and authorizing a phased withdrawal through the end of 2027. During the drawdown UNIFIL may still support the Lebanese army with demining and naval tasks and keep liaising with the Lebanese and Israeli militaries, but its reporting obligations were narrowed to \"major developments.\" The Council must decide on any future support arrangement for Lebanon by March 31, 2027. France's foreign minister called the vote \"good news for Lebanon\" and Lebanon's prime minister welcomed it; Hezbollah rejected the resolution for not demanding an Israeli withdrawal or an end to Israeli strikes.",
+      "plain": "UNIFIL is a force of UN soldiers that has sat between Israel and Lebanon since 1978. It never stopped either side fighting, but its patrols were the one neutral set of eyes on the border, and its reports were what diplomats argued over when each side blamed the other. Winding it down leaves the Lebanese army as the only force meant to control the south, and it is weaker than Hezbollah, the armed political movement that holds much of the area.",
+      "why": "Removing the monitors does not remove the dispute; it removes the shared record of who did what, which is usually what a ceasefire rests on.",
       "sources": [
         {
-          "outlet": "CBC",
-          "url": "https://www.cbc.ca/news/world/belarus-russia-ukraine-swap-day2-witkoff-kushner-9.7463475"
+          "outlet": "RTE",
+          "url": "https://www.rte.ie/news/world/2026/1218/1603450-unifil-lebanon/"
         },
         {
-          "outlet": "The Defense Post",
-          "url": "https://thedefensepost.com/2026/12/17/kushner-witkoff-talks-ukraine-russia/"
+          "outlet": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/18/lebanon-UN-secruity-council-OKs-troop-withdrawal/8781797624049"
         },
         {
-          "outlet": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russia-wants-to-keep-the-war-going-peace-talks-should-not-be-put-off-until-april-zelensky-says/"
+          "outlet": "Jerusalem Post",
+          "url": "https://www.jpost.com/middle-east/article-918665"
         }
       ]
     },
     {
       "slot": 7,
-      "category": "Wildcard - Economics",
-      "headline": "Chicago Fed president says AI data-center demand is becoming embedded inflation",
-      "body": "Austan Goolsbee said on Thursday that inflationary pressure from artificial intelligence is becoming embedded in the US economy, and described the inflation picture as shifting toward demand-driven pressure tied to data-center construction and the electricity it consumes. His remarks followed a November producer price index in which core wholesale prices rose 0.4 percent against a 0.2 percent forecast, and this month’s Fed increase to a 4 to 4.25 percent target range with a signal of more hikes in 2027 under Chair Kevin Warsh. New York Fed President John Williams said on December 15 that “underlying trends in inflation are not yet moving in the desired direction.” November PCE is due next week.",
-      "plain": "Central banks raise interest rates when too much money chases too few goods. Until now the Fed had mostly blamed tariffs and supply problems, meaning costs pushed up from the production side. Goolsbee is describing something different: data centers are an enormous new buyer of electricity, concrete, transformers and skilled labor, and when a buyer that large appears, prices rise because demand rose, not because supply broke. Demand-driven inflation is the kind interest rates actually work on, which is an argument for more hikes.",
-      "why": "If the Fed decides AI construction is the inflation, its remedy is to raise the cost of the borrowing that funds the construction, putting monetary policy directly at odds with the build-out.",
+      "category": "Wildcard - Healthcare",
+      "headline": "Congo's Ebola epidemic becomes the largest ever recorded there, with about half of patients dying",
+      "body": "The European Centre for Disease Prevention and Control's December 17 update put the Democratic Republic of the Congo's Ebola epidemic at 13,392 confirmed cases and 6,710 deaths, using data through December 15, a case fatality rate close to 50 percent. The WHO calls it the largest Ebola outbreak ever recorded in the DRC of any virus species, and reported 937 further cases and 531 further deaths in the three weeks to mid-December. The virus is Bundibugyo, one of the Ebola species; Ituri province is worst hit with 8,647 cases and 4,137 deaths. UN officials say fighting in eastern Congo is obstructing the response. Smaller case counts have been recorded in Uganda, Kenya, France and Nigeria.",
+      "plain": "Ebola spreads through contact with the fluids of someone already visibly sick, which is why it normally burns out in months: patients are too ill to travel far, and tracing their contacts contains it. That depends on health workers reaching villages and following up. Eastern Congo has an active war, so the tracing keeps breaking down and an outbreak that usually ends after a few hundred cases has run past 13,000. Bundibugyo is also a species with no licensed vaccine of its own.",
+      "why": "A near-50 percent fatality rate in the second year of an outbreak means the problem is access rather than medicine, and cases in Uganda, Kenya, France and Nigeria show what an unresolved reservoir eventually exports.",
       "sources": [
         {
-          "outlet": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+          "outlet": "ECDC",
+          "url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda"
         },
         {
-          "outlet": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-15/fed-s-williams-says-more-tightening-needed-to-curb-inflation"
+          "outlet": "WHO",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
         },
         {
-          "outlet": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/economy/policy/article/ppi-hotter-than-expected-wholesale-inflation-keeps-fed-rate-hike-in-play-for-january-152942880.html"
+          "outlet": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1168991"
         }
       ]
     },
     {
       "slot": 8,
       "category": "Wildcard - AI Industry",
-      "headline": "Anthropic publishes AI-generated biology hypotheses and $100 million to test them",
-      "body": "Anthropic released Claude Conjectures on Thursday, a public catalog of several hundred untested biology hypotheses that teams of Claude agents produced over roughly two months by searching public genomics data, narrowed by the company’s molecular biology team from tens of thousands of candidates. It is offering academic and nonprofit researchers $120,000 in cash per project plus $100,000 in Claude credits, up to $100 million in total, with no application deadline and review starting the first week of January. Anthropic says four conjectures have preliminary support from its own lab work and that some will be disproved. Several scientists called the launch premature without wet-lab evidence.",
-      "plain": "Genomics data is the public record of which genes exist and what they appear to do, and there is far more of it than any lab can read. A “conjecture” here is a specific, testable guess — this gene probably does that — produced by software reading the record, not by an experiment. Nothing is proven, which is why the grants exist: confirming any of it needs real cells on a bench. Four items with early support out of several hundred is the number to watch.",
-      "why": "Paying outside labs to test its model’s output is how an AI company turns a capability claim into evidence it does not control, and the failure rate will be public.",
+      "headline": "Google DeepMind's interpretability lead resigns, warning of an \"AI Chernobyl\"",
+      "body": "Neel Nanda, who led Google DeepMind's mechanistic interpretability team for three years, resigned on Friday and told The Guardian he believes the field will not solve interpretability or safety in time and that he is now \"focused on buying time.\" He said \"the whole industry is taking a very risky gamble in plain sight, and the world hasn't responded the way it should,\" and warned of an \"AI Chernobyl\" - an incident severe enough to turn the public and regulators against the industry. Nanda said he is not a whistleblower, does not accuse Google of hiding harm, and is not a fatalistic doomer. He has joined METR, a nonprofit that evaluates frontier AI systems. Google declined to comment.",
+      "plain": "Mechanistic interpretability is the attempt to look inside a model and work out what its internal machinery is computing, rather than judging it by its answers alone. It is the main technical hope for catching a model that behaves well in tests and badly in use. Nanda's argument is not that one model is dangerous, but that inspection tools are improving more slowly than the models. Nearly all coverage traces to a single Guardian interview, so other claims circulating with it are unverified.",
+      "why": "The people who build the inspection tools leaving for outside evaluators is a verdict on whether the inspection can be done from inside a company that is also shipping the product.",
       "sources": [
         {
-          "outlet": "Engadget",
-          "url": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/"
+          "outlet": "The Guardian via Yahoo",
+          "url": "https://tech.yahoo.com/ai/gemini/articles/top-google-deepmind-researcher-resigns-222402266.html"
         },
         {
-          "outlet": "pharmaphorum",
-          "url": "https://pharmaphorum.com/news/anthropic-puts-100m-offer-test-biology-conjectures"
+          "outlet": "Gizmodo",
+          "url": "https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503"
         },
         {
-          "outlet": "Anthropic",
-          "url": "https://www.anthropic.com/conjectures"
+          "outlet": "Times of Israel",
+          "url": "https://www.timesofisrael.com/leading-google-ai-researcher-resigns-warns-tech-industry-risks-an-ai-chernobyl/"
         }
       ]
     },
     {
       "slot": 9,
       "category": "Tech",
-      "headline": "Rocket Lab closes its $8 billion purchase of Iridium six months early",
-      "body": "Rocket Lab completed its acquisition of satellite operator Iridium on Thursday, a day after FCC approval, converting each Iridium share into $27.00 in cash plus 0.4 Rocket Lab shares. The deal was announced in June and had been expected to close in mid-2027. Iridium keeps its name as a subsidiary and CEO Matt Desch will stay several months to support integration. It brings a 66-satellite low-Earth-orbit constellation, about 2.6 million subscribers, and $871.7 million of 2025 revenue with $495 million of operational EBITDA. Iridium has asked Nasdaq to delist its shares and plans to deregister from the SEC.",
-      "plain": "Iridium runs the satellite phone and tracking network people use where there are no cell towers — ships, aircraft, remote industry, some military users — and it earns steady monthly subscription revenue. Rocket Lab builds and launches rockets and spacecraft, which is lumpy, contract-by-contract income. Buying Iridium means one company now builds the satellites, launches them, and collects the fees from the people using them. Closing six months early generally means regulators found nothing worth arguing about.",
-      "why": "Owning a revenue-generating constellation gives Rocket Lab the kind of recurring cash flow SpaceX gets from Starlink, which is what lets a launch company fund its next vehicle without raising outside money.",
+      "headline": "Micron's revenue quadruples, it sells out of AI memory through 2027, and the stock falls anyway",
+      "body": "Micron reported fiscal first-quarter revenue of $63.61 billion for the three months to December 3, up from $13.64 billion a year earlier and above the roughly $62.12 billion analysts expected, with adjusted earnings of $39.93 a share against a $38.34 consensus. It was the company's seventh consecutive quarterly revenue record. Micron guided the current quarter to about $68 billion plus or minus $1.5 billion at a gross margin of roughly 87 percent, flat with the quarter just reported, and said its high-bandwidth memory is sold out for calendar 2027 with all pricing finalized. It also committed $25 billion to a plant in Marcy, New York, to package AI memory. Shares fell about 6 percent on Friday to close near $806.",
+      "plain": "High-bandwidth memory is the stack of chips that sits beside an AI processor and feeds it data; without enough, the processor idles. Micron is one of three firms in the world that can make it, which is why its revenue rose almost fivefold in a year. The striking part is \"sold out with pricing finalized\": it has already agreed what it will charge for 2027, so it cannot raise prices if demand keeps climbing. That is why a record quarter sent the stock down.",
+      "why": "If the memory makers have locked in 2027 prices, the cost of building AI data centers is now largely fixed and visible, which removes a line of excuses from anyone whose AI budget overruns next year.",
       "sources": [
         {
-          "outlet": "Rocket Lab",
-          "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-iridium-acquisition-creating-end-end-space"
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
         },
         {
-          "outlet": "SEC filing",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001819994/000175392626002444/g086077_ex99-1.htm"
+          "outlet": "SEC 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
         },
         {
-          "outlet": "Light Reading",
-          "url": "https://www.lightreading.com/satellite/rocket-lab-wraps-iridium-deal"
+          "outlet": "The Next Web",
+          "url": "https://thenextweb.com/news/micron-earnings-marcy-new-york-hbm-packaging-plant"
         }
       ]
     },
     {
       "slot": 10,
       "category": "Trump News",
-      "headline": "Congress overrides Trump’s Epstein files veto by 415-5 and 98-1",
-      "body": "The House voted 415-5 on Thursday and the Senate 98-1 a few hours later to override President Trump’s veto of the Epstein Files Transparency Act II, making it law. It is the first veto override of his second term, and it came less than 12 hours after his veto message reached Congress. Trump had vetoed the bill late Wednesday, shortly before it would have become law without his signature, writing that the Justice Department had “already released every permissible Epstein document without violating the privacy rights of victims” and that the bill would “not result in any additional public transparency.” Speaker Mike Johnson voted to override, called the bill “terrible” to reporters, then said “that’s the will of the House, we follow the will of the House.” Senator Tommy Tuberville cast the only vote to sustain the veto.",
-      "plain": "A veto is the president refusing to sign a bill. Congress can cancel the refusal, but only with two-thirds of both chambers, which almost never happens because the president’s own party protects him. Here 415 of the 420 House members voting and 98 of 99 senators voted against him, which means nearly every Republican did. The speaker of the House, whose job includes running the chamber for the president’s party, voted to override while still saying the bill is bad.",
-      "why": "The override turns a disclosure the Justice Department could decline into a legal obligation it has to answer for in court, which is exactly the opening the survivor’s lawsuit filed hours later is built on.",
+      "headline": "Judge rules Guantanamo immigration detention illegal, citing the \"astronomical cost\" of a site Trump promised would hold 30,000",
+      "body": "US District Judge Sparkle Sooknanan ruled on Friday in Washington that holding immigration detainees at Guantanamo Bay is unlawful, finding that the Immigration and Nationality Act does not authorize detention outside the continental United States, Alaska, Hawaii and certain territories, and that the policy was arbitrary and capricious under the Administrative Procedure Act. The opinion said the policy came at \"a hefty price to taxpayers, given the astronomical cost of detention at Guantanamo,\" and \"entirely fails to explain why the Defendants chose to arrange for immigration detention at Guantanamo instead of domestic facilities.\" CBS News reported 227 noncitizens were sent there between June 4, 2025 and February 2, 2026. Signing the Laken Riley Act on January 29, 2025, Trump said he was directing DHS and the Pentagon to prepare a 30,000-bed migrant facility at the base. DHS general counsel James Percival accused the judge of judicial activism; the department has not said whether it will appeal.",
+      "plain": "A federal agency can only do what Congress empowered it to do, and the law on immigration detention lists where people may be held. The judge read that list and found Guantanamo, a US naval base in Cuba, is not on it. Her second reason stands on its own: under administrative law an agency must explain its reasoning, and she found this one never explained why it picked the most expensive option available. The 227 against the announced 30,000 is the arithmetic.",
+      "why": "The ruling faults the policy for its price rather than its purpose, which makes it harder to defend on appeal than a decision resting on immigration law alone.",
       "sources": [
         {
-          "outlet": "NBC News",
-          "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
-        },
-        {
-          "outlet": "Washington Post",
-          "url": "https://www.washingtonpost.com/politics/2026/12/17/house-votes-override-trumps-veto-epstein-bill-stunning-rebuke/"
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/"
         },
         {
           "outlet": "The Hill",
-          "url": "https://thehill.com/homenews/house/6289349-trump-veto-epstein-files-overridden/"
+          "url": "https://thehill.com/regulation/court-battles/6291710-trump-administration-detention-block/"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation"
         }
       ]
     }
