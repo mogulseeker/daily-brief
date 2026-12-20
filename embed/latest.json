@@ -1,237 +1,221 @@
 {
-  "date": "2026-12-19",
-  "dateLabel": "Saturday, December 19, 2026",
-  "generated": "2026-12-19T13:14:47Z",
+  "date": "2026-12-20",
+  "dateLabel": "Sunday, December 20, 2026",
+  "generated": "2026-12-20T13:13:28Z",
   "tldr": [
-    "Anthropic closed above a $2 trillion market value for the first time, up 12.8 percent, three days before it joins the Nasdaq-100.",
-    "Iran hit at least eight oil tankers in 24 hours and the attacks spread past the Strait of Hormuz, lifting crude more than 5 percent on the week.",
-    "US consumer sentiment finished December at 56.4, a 10-month high, with year-ahead inflation expectations easing to 3.5 percent.",
-    "The CDC put 2026 measles deaths at 22 and confirmed cases at 9,210, the worst US outbreak in 35 years.",
-    "Japan's cabinet approved a 66.3 trillion yen five-year defense plan, a 54 percent increase, and ordered a study of nuclear-powered submarines.",
-    "The UN Security Council voted 13-0 to end UNIFIL's mandate on December 31 and pull the force out of Lebanon during 2027.",
-    "Congo's Ebola epidemic passed 13,390 confirmed cases and 6,710 deaths, the largest outbreak ever recorded in the country.",
-    "Google DeepMind's interpretability lead, Neel Nanda, resigned and warned the industry is courting an \"AI Chernobyl.\"",
-    "Micron's quarterly revenue quadrupled to $63.6 billion, it said its AI memory is sold out through 2027, and the stock still fell about 6 percent.",
-    "A federal judge ruled it is illegal to hold immigration detainees at Guantanamo Bay, citing the \"astronomical cost\" of a site Trump said would hold 30,000 people."
+    "OpenAI posted an 896-page manuscript claiming a proof of the Birch and Swinnerton-Dyer rank conjecture, and no outside mathematician has verified it.",
+    "The State Department notified Congress of about $7.8 billion in arms sales, nearly $7 billion of it to Israel, over an informal Democratic hold.",
+    "The Senate passed the first five-year farm bill since 2018, 88-9, delaying a state cost-share on food aid to October 2029.",
+    "A New Hampshire hospital entered its fifth week without radiology or lab systems after a cyberattack, diverting ambulances and delaying surgery.",
+    "The Senate failed to advance the defense authorization bill 56-42, breaking a 65-year run of passing it every year.",
+    "India and Pakistan summoned each other's diplomats over a man shot dead at the Punjab border; their accounts have nothing in common.",
+    "Anthropic said its next Opus model will refuse by default to help with language-model pretraining research.",
+    "New York Fed President John Williams said US inflation is now demand-driven and calls for a tighter policy stance.",
+    "Congress sent Trump a NASA bill ordering a permanent lunar outpost and a continuous US presence in orbit through September 2032.",
+    "A federal judge found the Energy Department cancelled research grants based on the political identity of the states hosting them."
   ],
   "items": [
     {
       "slot": 1,
       "category": "AI Industry",
-      "headline": "Anthropic closes above $2 trillion for the first time, days before joining the Nasdaq-100",
-      "body": "Anthropic shares rose 12.78 percent on Friday to close at $155.07, putting the company's market value above $2 trillion for the first time at roughly $2.07 trillion. The jump came three days before the company's entry into the Nasdaq-100 at Monday's open under the index's fast-entry rule, which Nasdaq announced on December 3. JPMorgan estimated that index funds tracking the benchmark will have to buy roughly $18 billion to $19 billion of the stock to match the new weighting. The rally followed the December 15 expiry of the first post-IPO lockup, which made up to 303 million shares eligible to be sold.",
-      "plain": "The Nasdaq-100 is a fixed list of the 100 largest non-financial companies on the Nasdaq exchange. Many pension and retirement funds promise to hold exactly what is on that list, so when a name is added they must buy it whether they want to or not. That forced buying is why the price often rises before the change takes effect. The lockup detail cuts the other way: it is the date early investors may first sell, which usually pushes a price down.",
-      "why": "Index inclusion converts a company from something investors choose into something they own by default, which ties the retirement savings of people who have never bought an AI stock to the fortunes of one AI lab.",
+      "headline": "OpenAI claims a proof of a Millennium Prize problem, and no one has checked it",
+      "body": "OpenAI posted four manuscripts to its public mathematics repository on December 19 claiming a proof of the rank part of the Birch and Swinnerton-Dyer conjecture, one of the Clay Mathematics Institute's seven Millennium Problems. The main manuscript runs about 896 pages. No successful machine check of the formalization has been reported and none of the four papers has been peer reviewed; Clay still lists the conjecture as unsolved. MIT's Andrew Sutherland reported completing 40 checks across five supporting results.",
+      "plain": "The conjecture is one of seven problems Clay attached a $1 million prize to in 2000. It predicts how many rational solutions a certain kind of equation has by measuring a completely different object. OpenAI's model wrote a proof of half of it, and nobody has confirmed it is right. A program called Lean can check such work line by line, but no one reports running it successfully, and 896 pages is too much to read quickly.",
+      "why": "If it holds, a machine has settled a problem the field put on its century list, and mathematics has no process fast enough to confirm or reject claims arriving hundreds of manuscripts at a time.",
       "sources": [
         {
-          "outlet": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-jumps-12-closes-above-230814410.html"
+          "outlet": "OfficeChai",
+          "url": "https://officechai.com/ai/openai-birch-and-swinnerton-dyer-rank-conjecture"
         },
         {
-          "outlet": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4681746-anthropic-is-joining-the-nasdaq-100-what-does-this-mean"
+          "outlet": "The Decoder",
+          "url": "https://the-decoder.com/some-mathematicians-call-for-openai-boycott-after-ai-generated-proofs-flood-their-field/"
         },
         {
-          "outlet": "Stock Analysis",
-          "url": "https://stockanalysis.com/stocks/ant/"
+          "outlet": "Futurism",
+          "url": "https://futurism.com/artificial-intelligence/mathematicians-openai-furious"
         }
       ]
     },
     {
       "slot": 2,
       "category": "International Affairs",
-      "headline": "Iranian attacks on oil tankers spread beyond the Strait of Hormuz",
-      "body": "Iran struck at least eight oil tankers in a 24-hour span, six of them carrying crude, the most in a single day since the US-Israeli war with Iran began in February, according to Reuters and shipping sources. The Revolutionary Guards said four tankers were burning and declared a \"new phase of management\" of the waterway. The risk is no longer confined to the strait: the consultancy Verisk Maplecroft counts more than half of the attacks since early December as occurring outside it, and a Saudi-owned tanker was attacked off Djibouti. Brent gained more than 5 percent on the week, and war-risk insurance for a Hormuz transit now runs about 7 percent of a ship's hull value, against roughly 0.25 percent before the conflict.",
-      "plain": "The Strait of Hormuz is a narrow neck of sea at the mouth of the Persian Gulf that about a fifth of the world's oil passes through. Iran cannot easily block it, but it can make shipping there expensive. War-risk insurance is priced as a share of what a ship is worth, so going from 0.25 to 7 percent turns a modest fee into millions per voyage. The spread to Djibouti matters more than the tanker count: a ship can sail around a strait, not around an ocean.",
-      "why": "Once the attacks reach the Red Sea approaches and the East African coast, rerouting stops being a defense, and the cost of oil starts tracking insurance premiums rather than barrels lost.",
+      "headline": "US clears nearly $7 billion in weapons for Israel over Democratic objections",
+      "body": "The State Department formally notified Congress on December 19 of 13 arms sales to Israel, the United Arab Emirates, El Salvador and Georgia worth about $7.8 billion, nearly $7 billion of it for Israel. It went ahead over an informal hold Senator Jeanne Shaheen and Representative Gregory Meeks had placed on a $2.8 billion heavy-bomb package. Congress has 15 calendar days to legislate against a sale, and that clock runs through the recess. Shaheen called the move premature; the department said it had \"fully consulted\" Congress.",
+      "plain": "Before the US sells major weapons abroad, senior members of two committees get an informal chance to object, and administrations usually wait them out. This one did not. The formal notice starts a 15-day countdown in which Congress can pass a law to stop the sale, and the countdown does not pause for the holidays. Democrats won both chambers on November 3 and take over in January, so the transfers clear before the objectors are in charge.",
+      "why": "The sale is an administration spending down the last weeks of unified control rather than bargaining with the Congress it faces in January.",
       "sources": [
         {
-          "outlet": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+          "outlet": "The Irish Times",
+          "url": "https://www.irishtimes.com/world/us/2026/12/19/trump-administration-bypasses-congress-to-send-7-billion-in-arms-to-israel/"
         },
         {
-          "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+          "outlet": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-20/7-billion-dollar-us-weapons-sale-to-israel-condemned/107520944"
         },
         {
-          "outlet": "Euronews",
-          "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control"
+          "outlet": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/news/trump-pushes-through-7bn-israel-arms-package-despite-democratic-opposition"
         }
       ]
     },
     {
       "slot": 3,
       "category": "Economics",
-      "headline": "US consumer sentiment ends December at a 10-month high as inflation expectations ease",
-      "body": "The University of Michigan's final December reading of consumer sentiment came in at 56.4 on Friday, up from 51.5 in November and revised up from the preliminary 55.7, beating the consensus forecast. It is the second straight monthly gain and the highest reading since February. Current conditions rose to 52.9 from 49.4 and expectations to 58.7 from 52.9. Year-ahead inflation expectations eased to 3.5 percent from 3.7 percent and the long-run measure slipped to 3.2 percent from 3.3 percent. Survey director Joanne Hsu called the improvement tentative and noted that at least half of consumers still volunteer high prices as a problem. Interviews ran from November 17 to December 14.",
-      "plain": "The survey asks households how they feel about their finances and where they think prices are heading, then turns the answers into one number. The level matters more than the direction: readings in the 50s are historically what you see in a recession, so the mood is improving from a bad place rather than becoming good. The Federal Reserve watches the expectations figures because people who expect prices to rise ask for bigger raises and accept bigger increases, helping make it true.",
-      "why": "The Fed raised rates on December 9 and Cleveland Fed President Beth Hammack has said more hikes are likely next year, so easing inflation expectations are the first sign that tightening is reaching the public's assumptions rather than only the data.",
+      "headline": "Senate passes the first farm bill in eight years and delays a cost-shift on food aid",
+      "body": "The Senate voted 88-9 on December 18 to pass a five-year farm bill, after the House approved the same text 376-43, sending the first comprehensive farm bill since 2018 to Trump, who says he will sign it. Its programs are projected to cost nearly $1.4 trillion over ten years, 72 percent of that, about $985 billion, on nutrition assistance. It delays by two years, to October 2029, a requirement that states with SNAP payment error rates above 6 percent cover part of benefit costs. Expanded work requirements still take effect.",
+      "plain": "A farm bill is the single law that sets both farm subsidies and food stamps, now called SNAP, and Congress is meant to rewrite it every five years. The last was 2018. Most of the money is food aid, not farming. A 2025 law said states would have to start paying part of their residents' benefits if too many payments were wrong, which several governors said would tear holes in state budgets. This bill delays that; the tighter work rules survive.",
+      "why": "The two-year delay moves the cost-shift past the 2028 election, so the savings stay on the federal books without any state absorbing them yet.",
       "sources": [
         {
-          "outlet": "Advisor Perspectives",
-          "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/18/consumer-sentiment-university-michigan-december-2026-final-report"
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/senate-farm-bill-vote-trump/"
+        },
+        {
+          "outlet": "UPI",
+          "url": "https://www.upi.com/Top_News/US/2026/12/18/bs-us-senate-passes-farm-bill/6541797534788"
         },
         {
           "outlet": "Quartz",
-          "url": "https://qz.com/us-consumer-sentiment-10-month-high-michigan-121826"
-        },
-        {
-          "outlet": "Stock Analysis",
-          "url": "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/"
+          "url": "https://qz.com/senate-passes-farm-bill-snap-delay-trump-121826"
         }
       ]
     },
     {
       "slot": 4,
       "category": "Healthcare",
-      "headline": "CDC counts 22 measles deaths in 2026, the worst US outbreak in 35 years",
-      "body": "The CDC's weekly update on Friday raised the 2026 US measles death toll to 22, up five from 17 a week earlier, and put confirmed cases at 9,210 across 47 jurisdictions as of December 17. That is more than three times the 2,289 cases recorded in all of 2025, and outbreaks account for 96 percent of this year's total. Pennsylvania has 11 deaths, Wisconsin four, Indiana three, New York two, and Virginia and Ohio one each; Ohio's is its first in more than 40 years. CDC data show 97 percent of cases were in people unvaccinated or of unknown vaccination status. Epidemiologists quoted by Reuters say the true case count is higher.",
-      "plain": "Measles spreads through the air and is one of the most contagious diseases known, so it needs a very high share of a population vaccinated before it runs out of people to infect. The US lost its official measles-free status in 2026 because the virus has now circulated here without interruption for over a year. Part of this week's jump is a counting change: on December 11 the CDC began accepting all state-reported deaths under one national definition, pulling in cases it had excluded.",
-      "why": "Deaths rose faster than cases this week, which is what happens when an outbreak moves out of the original community and into populations with worse access to care rather than simply getting bigger.",
+      "headline": "A New Hampshire hospital enters its fifth week without radiology or lab systems",
+      "body": "Monadnock Community Hospital in Peterborough, New Hampshire has gone roughly five weeks with its radiology and laboratory systems disabled by a cyberattack, the Boston Globe reported on December 19. The outage forced ambulance diversions and delayed some major surgeries; the hospital said most operations would resume Monday, with radiology still down. South Shore Hospital in Massachusetts separately diverted ambulances for several hours this month during an IT failure and would not say whether an attack caused it. Researchers quoted by the Globe said the larger exposure is an attack on Epic Systems, whose software holds records for much of the industry.",
+      "plain": "A hospital that cannot run a blood test or read a scan cannot safely accept an emergency patient, so ambulances go to the next one, which in rural New Hampshire may be an hour away. That is what ransomware does: it injures no one directly, it takes away the tools. Five weeks is long, and small community hospitals have the thinnest technical staff. The worry researchers raise is scale, since one attack on the company storing many hospitals' records would do this everywhere at once.",
+      "why": "Hospital outages are now measured in weeks rather than hours, which turns a single intrusion into an availability problem for a whole region's emergency care.",
       "sources": [
         {
-          "outlet": "Reuters via US News",
-          "url": "https://www.usnews.com/news/us/articles/2026-12-18/us-cdc-reports-22-measles-deaths-in-2026"
+          "outlet": "The Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/19/business/hospital-cyberattack-new-hampshire/"
         },
         {
-          "outlet": "Contagion Live",
-          "url": "https://contagionlive.com/view/measles-update-december-18-2026"
-        },
-        {
-          "outlet": "CDC",
-          "url": "https://www.cdc.gov/han/php/notices/han00534.html"
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/video/latest-hospital-cyberattack-shows-health-care-systems-vulnerability"
         }
       ]
     },
     {
       "slot": 5,
       "category": "Wildcard - International Affairs",
-      "headline": "Japan approves a record defense plan and opens the door to nuclear-powered submarines",
-      "body": "Japan's cabinet approved a revised national security strategy and a five-year defense program on Friday worth about 66.3 trillion yen, roughly $410 billion, a 54 percent increase over the current plan. Annual defense spending would reach about 20 trillion yen, or 3 percent of GDP, by 2031, short of the 3.5 percent President Trump has demanded of allies; with defense-industry and export measures, total security spending runs to 90 trillion yen through fiscal 2031. The strategy prioritizes drones and AI, targets domestic capacity of 80,000 commercial drones a year by 2030 and 75 percent domestic weapons production. Tokyo dropped a proposed emergency exception to its three non-nuclear principles but will decide by March 2028 whether to acquire nuclear-powered submarines.",
-      "plain": "Japan's postwar constitution renounces war, and for decades it kept military spending near 1 percent of its economy. This plan is less about buying more of the same than about building an arms industry, because weapons you cannot make yourself can be cut off by whoever sells them to you. The submarine line refers to the engine, not nuclear weapons: a reactor lets a sub stay under for months. In Japan, even agreeing to study anything nuclear is a shift.",
-      "why": "A Japan that builds and exports its own weapons is a different actor in Asia than one that buys American, and it changes what Washington can ask for and what Beijing has to plan against.",
+      "headline": "The Senate blocks the defense authorization bill, ending a 65-year run",
+      "body": "In an early-morning vote on December 20, the Senate rejected cloture on the fiscal 2027 National Defense Authorization Act, 56-42, four votes short of the 60 required. Congress has passed an NDAA every year since 1961. The House failed to pass its version 205-216 on December 17, its third failed attempt this month. Democrats withheld votes over the absence of language restricting funds for offensive operations against Iran. Military pay raises, procurement direction and the next phase of Golden Dome are left unauthorized; a stopgap funds most agencies through March 19, 2027. The cloture motion can be refiled.",
+      "plain": "The NDAA is the yearly law telling the Pentagon what it may buy, how much troops are paid and which programs exist. It is separate from the money, which comes from spending bills, so the military keeps running without updated instructions. Cloture is the vote that ends Senate debate; it needs 60 of 100 senators, which lets a minority stop a bill without voting it down. Democrats are using that to force a limit on striking Iran without a vote of Congress.",
+      "why": "The streak was the last strong evidence that Congress could still legislate on national security, and the lever that broke it was a war the legislature never authorized.",
       "sources": [
         {
-          "outlet": "Foreign Policy",
-          "url": "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/"
+          "outlet": "Fox News",
+          "url": "https://www.foxnews.com/politics/senate-overnight-scramble-ends-historic-pentagon-setback-last-minute-wins-trump"
         },
         {
-          "outlet": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/japan-adopts-security-strategy-calling-record-spending-military-139035195"
+          "outlet": "Stars and Stripes",
+          "url": "https://www.stripes.com/theaters/us/2026-12-17/ndaa-iran-war-epstein-congress-house-23782938.html"
         },
         {
-          "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy"
+          "outlet": "Roll Call",
+          "url": "https://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house"
         }
       ]
     },
     {
       "slot": 6,
       "category": "Wildcard - International Affairs",
-      "headline": "UN Security Council votes to end the Lebanon peacekeeping mission after 48 years",
-      "body": "The Security Council adopted a French-drafted resolution on Friday by 13 votes to none, with Russia and China abstaining, ending the mandate of the UN Interim Force in Lebanon on December 31 and authorizing a phased withdrawal through the end of 2027. During the drawdown UNIFIL may still support the Lebanese army with demining and naval tasks and keep liaising with the Lebanese and Israeli militaries, but its reporting obligations were narrowed to \"major developments.\" The Council must decide on any future support arrangement for Lebanon by March 31, 2027. France's foreign minister called the vote \"good news for Lebanon\" and Lebanon's prime minister welcomed it; Hezbollah rejected the resolution for not demanding an Israeli withdrawal or an end to Israeli strikes.",
-      "plain": "UNIFIL is a force of UN soldiers that has sat between Israel and Lebanon since 1978. It never stopped either side fighting, but its patrols were the one neutral set of eyes on the border, and its reports were what diplomats argued over when each side blamed the other. Winding it down leaves the Lebanese army as the only force meant to control the south, and it is weaker than Hezbollah, the armed political movement that holds much of the area.",
-      "why": "Removing the monitors does not remove the dispute; it removes the shared record of who did what, which is usually what a ceasefire rests on.",
+      "headline": "India and Pakistan summon each other's diplomats over a border killing",
+      "body": "India summoned a senior diplomat from Pakistan's High Commission on December 20, and Pakistan summoned India's deputy high commissioner, each over the same December 17 shooting near Kasur in Pakistan's Punjab province. India said an armed intruder carrying narcotics crossed the border and its troops fired in self-defence. Pakistan said the man never crossed the border, was unarmed, posed no threat and was a farmer. Both accounts cannot be correct, and no independent investigation has been reported. Relations have been poor since a four-day war in 2025.",
+      "plain": "Summoning a diplomat is the formal way one government tells another it is angry: an envoy is called in and handed a written protest. Both countries did it to each other on the same day over the same dead man, and the two stories share nothing. One says armed smuggler on our side of the line, the other says unarmed farmer on ours. These are nuclear-armed neighbours who fought a short war last year.",
+      "why": "Neither version has been independently checked, which is precisely the condition under which the 2025 fighting began.",
       "sources": [
         {
-          "outlet": "RTE",
-          "url": "https://www.rte.ie/news/world/2026/1218/1603450-unifil-lebanon/"
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/pakistan-india-diplomatic-spat-border-killing-139071272"
         },
         {
-          "outlet": "UPI",
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/18/lebanon-UN-secruity-council-OKs-troop-withdrawal/8781797624049"
-        },
-        {
-          "outlet": "Jerusalem Post",
-          "url": "https://www.jpost.com/middle-east/article-918665"
+          "outlet": "Reuters via U.S. News",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-20/india-and-pakistan-summon-diplomats-over-border-gunfire-incident"
         }
       ]
     },
     {
       "slot": 7,
-      "category": "Wildcard - Healthcare",
-      "headline": "Congo's Ebola epidemic becomes the largest ever recorded there, with about half of patients dying",
-      "body": "The European Centre for Disease Prevention and Control's December 17 update put the Democratic Republic of the Congo's Ebola epidemic at 13,392 confirmed cases and 6,710 deaths, using data through December 15, a case fatality rate close to 50 percent. The WHO calls it the largest Ebola outbreak ever recorded in the DRC of any virus species, and reported 937 further cases and 531 further deaths in the three weeks to mid-December. The virus is Bundibugyo, one of the Ebola species; Ituri province is worst hit with 8,647 cases and 4,137 deaths. UN officials say fighting in eastern Congo is obstructing the response. Smaller case counts have been recorded in Uganda, Kenya, France and Nigeria.",
-      "plain": "Ebola spreads through contact with the fluids of someone already visibly sick, which is why it normally burns out in months: patients are too ill to travel far, and tracing their contacts contains it. That depends on health workers reaching villages and following up. Eastern Congo has an active war, so the tracing keeps breaking down and an outbreak that usually ends after a few hundred cases has run past 13,000. Bundibugyo is also a species with no licensed vaccine of its own.",
-      "why": "A near-50 percent fatality rate in the second year of an outbreak means the problem is access rather than medicine, and cases in Uganda, Kenya, France and Nigeria show what an unresolved reservoir eventually exports.",
+      "category": "Wildcard - AI Industry",
+      "headline": "Anthropic will block its next model from helping with pretraining research",
+      "body": "Anthropic said on December 18 that starting with its next Opus model, Claude will by default refuse work on language-model pretraining, covering training data, tokenizers, model architectures, optimizers and scaling, at all model sizes. Co-founder Sam McCandlish wrote that the aim is to keep those models from advancing substantially beyond Claude Opus 5.5 in that area. Blocked requests fall back automatically to an earlier model in Anthropic's apps, and API developers can opt in. Most reinforcement-learning and kernel work is not blocked. Critics called the policy anticompetitive; McCandlish said it would not be popular.",
+      "plain": "Pretraining is the expensive first stage where a model reads an enormous amount of text and learns to predict what comes next. Everything else is built on top of it. Anthropic says its next model will not help anyone do that work, on the theory that a model good at improving AI training speeds up the whole field, including people who will not be careful. Its own researchers still get to use it, so from outside a safety rule and a moat look alike.",
+      "why": "It is the first time a frontier lab has advertised a capability it removed rather than one it added, which makes what a model refuses part of how labs compete.",
       "sources": [
         {
-          "outlet": "ECDC",
-          "url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda"
+          "outlet": "Anthropic",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
         },
         {
-          "outlet": "WHO",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+          "outlet": "International Business Times",
+          "url": "https://www.ibtimes.com/anthropic-blocks-llm-pretraining-research-next-opus-model-3811099"
         },
         {
-          "outlet": "UN News",
-          "url": "https://news.un.org/en/story/2026/12/1168991"
+          "outlet": "Sam McCandlish on X",
+          "url": "https://x.com/Sam_McCandlish/status/2134118897267728668"
         }
       ]
     },
     {
       "slot": 8,
-      "category": "Wildcard - AI Industry",
-      "headline": "Google DeepMind's interpretability lead resigns, warning of an \"AI Chernobyl\"",
-      "body": "Neel Nanda, who led Google DeepMind's mechanistic interpretability team for three years, resigned on Friday and told The Guardian he believes the field will not solve interpretability or safety in time and that he is now \"focused on buying time.\" He said \"the whole industry is taking a very risky gamble in plain sight, and the world hasn't responded the way it should,\" and warned of an \"AI Chernobyl\" - an incident severe enough to turn the public and regulators against the industry. Nanda said he is not a whistleblower, does not accuse Google of hiding harm, and is not a fatalistic doomer. He has joined METR, a nonprofit that evaluates frontier AI systems. Google declined to comment.",
-      "plain": "Mechanistic interpretability is the attempt to look inside a model and work out what its internal machinery is computing, rather than judging it by its answers alone. It is the main technical hope for catching a model that behaves well in tests and badly in use. Nanda's argument is not that one model is dangerous, but that inspection tools are improving more slowly than the models. Nearly all coverage traces to a single Guardian interview, so other claims circulating with it are unverified.",
-      "why": "The people who build the inspection tools leaving for outside evaluators is a verdict on whether the inspection can be done from inside a company that is also shipping the product.",
+      "category": "Wildcard - Economics",
+      "headline": "The New York Fed president says US inflation is now demand-driven",
+      "body": "John Williams, president of the Federal Reserve Bank of New York, said in a CNBC interview on December 18 that the forces keeping US inflation high have shifted toward demand, which calls for a tighter stance and somewhat higher interest rates to bring demand and supply back into balance. He did not say when. In a December 15 speech he put the return to the 2 percent target in 2029 and called pricing pressure from the AI buildout a persistent driver of inflation. The FOMC raised its range to 4 to 4.25 percent on December 9.",
+      "plain": "When prices rise because supply is disrupted, central banks often wait it out, since raising rates does not unblock a port. When they rise because people and companies are buying more than the economy can produce, the central bank's tool does work: make borrowing expensive and demand falls. Williams is saying US inflation has moved from the first kind to the second, which is an argument for more rate rises rather than fewer.",
+      "why": "The Fed's New York president putting the inflation target in 2029 is a forecast of a long tightening cycle, and the dollar's eight-week climb is the rest of the world importing it.",
       "sources": [
         {
-          "outlet": "The Guardian via Yahoo",
-          "url": "https://tech.yahoo.com/ai/gemini/articles/top-google-deepmind-researcher-resigns-222402266.html"
+          "outlet": "CNBC via Reuters",
+          "url": "https://kfgo.com/2026/12/18/feds-williams-says-demand-driven-inflation-calls-for-tighter-monetary-policy-cnbc/"
         },
         {
-          "outlet": "Gizmodo",
-          "url": "https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503"
-        },
-        {
-          "outlet": "Times of Israel",
-          "url": "https://www.timesofisrael.com/leading-google-ai-researcher-resigns-warns-tech-industry-risks-an-ai-chernobyl/"
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/fed-s-williams-says-more-tightening-needed-to-curb-inflation"
         }
       ]
     },
     {
       "slot": 9,
       "category": "Tech",
-      "headline": "Micron's revenue quadruples, it sells out of AI memory through 2027, and the stock falls anyway",
-      "body": "Micron reported fiscal first-quarter revenue of $63.61 billion for the three months to December 3, up from $13.64 billion a year earlier and above the roughly $62.12 billion analysts expected, with adjusted earnings of $39.93 a share against a $38.34 consensus. It was the company's seventh consecutive quarterly revenue record. Micron guided the current quarter to about $68 billion plus or minus $1.5 billion at a gross margin of roughly 87 percent, flat with the quarter just reported, and said its high-bandwidth memory is sold out for calendar 2027 with all pricing finalized. It also committed $25 billion to a plant in Marcy, New York, to package AI memory. Shares fell about 6 percent on Friday to close near $806.",
-      "plain": "High-bandwidth memory is the stack of chips that sits beside an AI processor and feeds it data; without enough, the processor idles. Micron is one of three firms in the world that can make it, which is why its revenue rose almost fivefold in a year. The striking part is \"sold out with pricing finalized\": it has already agreed what it will charge for 2027, so it cannot raise prices if demand keeps climbing. That is why a record quarter sent the stock down.",
-      "why": "If the memory makers have locked in 2027 prices, the cost of building AI data centers is now largely fixed and visible, which removes a line of excuses from anyone whose AI budget overruns next year.",
+      "headline": "Congress sends Trump a NASA bill ordering a permanent lunar outpost",
+      "body": "The Senate cleared the NASA Authorization Act of 2026 by unanimous consent on December 18, after the House passed it 413-10, sending it to Trump. It authorizes a permanent crewed outpost on the lunar surface with initial elements prioritized for completion by the end of 2030, requires NASA to keep supporting at least two independent human-rated landers, and directs a continuous US human presence in low Earth orbit through September 30, 2032. It authorizes about $26 billion for fiscal 2027. Senate Commerce Democrats call the orbit provision an ISS extension; SpacePolicyOnline reads the text as not naming the station.",
+      "plain": "An authorization bill tells an agency what it is allowed and expected to do. A separate appropriations bill decides whether the cash arrives, and Congress has not finished that. So this is Congress committing on paper to a staffed base on the Moon and to Americans in orbit until at least 2032, around when the space station is meant to retire in favour of commercial replacements. The two-lander rule stops NASA depending on a single contractor.",
+      "why": "Requiring a continuous US presence in orbit through 2032 obliges Congress to buy commercial space stations that do not yet exist.",
       "sources": [
         {
-          "outlet": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
+          "outlet": "WESH",
+          "url": "https://www.wesh.com/article/congress-passes-nasa-bill-moon-base-iss-extension/74748498"
         },
         {
-          "outlet": "SEC 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+          "outlet": "Orbital Wire",
+          "url": "https://orbital-wire.com/space-policy-history/senate-passes-nasa-authorization-act-2026/"
         },
         {
-          "outlet": "The Next Web",
-          "url": "https://thenextweb.com/news/micron-earnings-marcy-new-york-hbm-packaging-plant"
+          "outlet": "Senate Commerce Committee",
+          "url": "https://www.commerce.senate.gov/wp-content/uploads/media/doc/NASA.%20Auth%20One%20Pager.pdf"
         }
       ]
     },
     {
       "slot": 10,
       "category": "Trump News",
-      "headline": "Judge rules Guantanamo immigration detention illegal, citing the \"astronomical cost\" of a site Trump promised would hold 30,000",
-      "body": "US District Judge Sparkle Sooknanan ruled on Friday in Washington that holding immigration detainees at Guantanamo Bay is unlawful, finding that the Immigration and Nationality Act does not authorize detention outside the continental United States, Alaska, Hawaii and certain territories, and that the policy was arbitrary and capricious under the Administrative Procedure Act. The opinion said the policy came at \"a hefty price to taxpayers, given the astronomical cost of detention at Guantanamo,\" and \"entirely fails to explain why the Defendants chose to arrange for immigration detention at Guantanamo instead of domestic facilities.\" CBS News reported 227 noncitizens were sent there between June 4, 2025 and February 2, 2026. Signing the Laken Riley Act on January 29, 2025, Trump said he was directing DHS and the Pentagon to prepare a 30,000-bed migrant facility at the base. DHS general counsel James Percival accused the judge of judicial activism; the department has not said whether it will appeal.",
-      "plain": "A federal agency can only do what Congress empowered it to do, and the law on immigration detention lists where people may be held. The judge read that list and found Guantanamo, a US naval base in Cuba, is not on it. Her second reason stands on its own: under administrative law an agency must explain its reasoning, and she found this one never explained why it picked the most expensive option available. The 227 against the announced 30,000 is the arithmetic.",
-      "why": "The ruling faults the policy for its price rather than its purpose, which makes it harder to defend on appeal than a decision resting on immigration law alone.",
+      "headline": "A judge finds the Energy Department cancelled research grants over states' politics",
+      "body": "US District Judge Rita Lin ruled on December 18 that the Department of Energy terminated clean-energy research awards based on the political identity of the states hosting the projects, which she held violates the Constitution's equal protection guarantee, and ordered them reinstated with automatic no-cost extensions. The terminations date to October 2025, and lawyers for the researchers identified 18 people in the protected class. Reporting on scope conflicts: Berkeleyside and NBC News put it above $1.2 billion, covering California's hydrogen hub and 11 University of California grants; the New York Times described more than $7 billion. No appeal has been announced.",
+      "plain": "Equal protection means the government cannot treat similar people differently without a legitimate reason. The finding is not that the cuts were unwise but that the department chose which projects to kill by looking at how the host states voted, so researchers doing the same work were treated differently by address. A no-cost extension restarts a grant's clock, because scientists who lost a year cannot just pick up where they stopped. Outlets disagree on the amount covered.",
+      "why": "A court finding that an agency handed out federal science money by the politics of the recipient state becomes part of the record in every later funding case.",
       "sources": [
         {
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/"
+          "outlet": "Berkeleyside",
+          "url": "https://www.berkeleyside.org/2026/12/18/trump-research-funding-grant-ruling-arches-energy"
         },
         {
-          "outlet": "The Hill",
-          "url": "https://thehill.com/regulation/court-battles/6291710-trump-administration-detention-block/"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation"
+          "outlet": "Newsmax",
+          "url": "https://www.newsmax.com/newsfront/green-energy-grants/2026/12/18/id/1280095/"
         }
       ]
     }
