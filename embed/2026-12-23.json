@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-23",
+  "dateLabel": "Wednesday, December 23, 2026",
+  "generated": "2026-12-23T13:14:32Z",
+  "tldr": [
+    "Reuters reports Chinese tech firms have committed to buy more than 2 million Intel AI chips, worth $16 billion to $22 billion, as Nvidia's China shipments stay suspended.",
+    "Russia fires about 30 ballistic missiles at Ukrainian cities hours before a 48-hour holiday ceasefire, killing at least 14 people.",
+    "US consumer confidence falls 10.2 points to 92.2 in December, and the expectations gauge drops to 73.8, below the level the Conference Board links to recession.",
+    "The FDA grants accelerated approval to anito-cel, a CAR-T therapy for advanced multiple myeloma that produced a 96% response rate in its pivotal trial.",
+    "Jared Kushner tells Europe the US will weigh a postwar guarantee for Ukraine only after Europe strikes a security framework with Russia; the EU says a ceasefire comes first.",
+    "Trump says he has no immediate plan for new strikes on Iran after meeting Israel's new prime minister, Gadi Eisenkot, at Mar-a-Lago.",
+    "JFrog finds roughly 9,100 malicious AI coding-agent skills on the skills.sh directory that install a Windows password stealer, after they passed three security scanners.",
+    "Kenya declares its Ebola outbreak over after 42 days with no new cases, with nine confirmed infections and two deaths.",
+    "SpaceX recovers both stages of Starship in a single mission for the first time, catching the booster and then the ship at the launch tower.",
+    "Trump called the classified intelligence assessment of the midterms proof of rigged elections; the two incoming intelligence committee chairs who read it say it found the opposite."
+  ],
+  "items": [
+    {
+      "slot": 1,
+      "category": "AI Industry",
+      "headline": "Chinese tech firms commit to more than 2 million Intel AI chips as Nvidia's China sales stay frozen",
+      "body": "Reuters reported Tuesday that ByteDance, Alibaba and Tencent are among Chinese customers committing to buy more than 2 million of Intel's Crescent Island AI accelerators at $8,000 to $11,000 each, a total of $16 billion to $22 billion. The opening exists because Nvidia suspended China shipments of its export-compliant parts. Reuters' sources conflict on how firm the deals are: one said no firm orders have been placed, two said major Chinese cloud providers have already ordered.",
+      "plain": "An AI accelerator is the specialized chip that trains and runs AI systems, and Nvidia sells almost all of them. Nvidia stopped shipping even its legally exportable versions to China, leaving the country's biggest internet companies without a supply. Intel is offering its own chip cheaper and has collected commitments for over 2 million. The catch is that word: Reuters' own sources disagree on whether anyone has placed a binding order.",
+      "why": "If even part of this converts to orders, Intel gains the volume customers its foundry turnaround has lacked, and China gains a second supplier just as Congress moves to tighten the first.",
+      "sources": [
+        {
+          "outlet": "Reuters",
+          "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-intel-wins-major-china-ai-chip-commitments-063206159.html"
+        },
+        {
+          "outlet": "CTV News",
+          "url": "https://www.ctvnews.ca/sci-tech/article/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters-reuters-exclusive/"
+        },
+        {
+          "outlet": "IBTimes UK",
+          "url": "https://www.ibtimes.co.uk/intel-ai-chip-commitments-chinese-tech-firms-1840409"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "category": "International Affairs",
+      "headline": "Russia hits Ukrainian cities with about 30 ballistic missiles hours before a holiday ceasefire",
+      "body": "Volodymyr Zelenskyy said Russia fired roughly 30 ballistic missiles at Ukraine overnight and followed with cruise missiles on Wednesday. Reuters reported at least 14 killed; Ukrainian police counted two dead and 20 injured in Kyiv, and local authorities said nine died in Zaporizhzhia. Russia's defence ministry said it struck military, energy and port infrastructure. The strikes came hours before the first of three agreed 48-hour truces was due to begin at 2100 GMT Wednesday.",
+      "plain": "A ballistic missile arcs above the atmosphere and falls at several times the speed of sound, leaving air defences under a minute to react; cruise missiles fly low and slow and are easier to stop. Both sides had agreed to halt fire for 48 hours from Wednesday evening. Russia spent the hours before that deadline firing the harder weapon at cities. Casualty counts differ between outlets because they were taken at different hours of a developing night.",
+      "why": "A truce both sides observe while treating the hours before it as a free-fire window is a scheduling exercise, not a step toward a settlement.",
+      "sources": [
+        {
+          "outlet": "Reuters via US News",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-23/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire"
+        },
+        {
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/world/ukraine/russia-deadly-missile-barrage-ukraine-christmas-ceasefire-rcna616099"
+        },
+        {
+          "outlet": "Kyiv Post",
+          "url": "https://kyivpost.com/post/93713"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "category": "Economics",
+      "headline": "Consumer confidence drops 10.2 points in December, with expectations below the recession line",
+      "body": "The Conference Board's consumer confidence index fell to 92.2 in December from 102.4, against the 102.0 economists polled by Reuters expected. The Present Situation Index fell 11.4 points to 119.9 and the Expectations Index fell 9.2 points to 73.8, below the 80 reading the board associates with recession ahead. Responses ran through December 16. The board cited equity losses, higher interest rates, persistent inflation and weaker job views, partly offset by cheaper gasoline.",
+      "plain": "This survey asks households how business conditions and jobs look now, and how they will look in six months. The second question matters more, because people expecting worse conditions cut spending before hiring data shows anything. That forward-looking number is now 73.8, under the 80 line the Conference Board treats as a recession warning. The awkward part: the Federal Reserve raised interest rates on December 9, and higher rates are among the reasons households say they feel worse.",
+      "why": "Consumer spending is roughly two-thirds of the US economy, so a Fed still raising rates into a confidence drop this size is betting inflation breaks before demand does.",
+      "sources": [
+        {
+          "outlet": "The Conference Board",
+          "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+        },
+        {
+          "outlet": "Quartz",
+          "url": "https://qz.com/us-consumer-confidence-drops-december-conference-board-122226"
+        },
+        {
+          "outlet": "Advisor Perspectives",
+          "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/22/consumer-confidence-conference-board-december-2026"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "category": "Healthcare",
+      "headline": "FDA approves a myeloma cell therapy that worked in 96% of patients in its pivotal trial",
+      "body": "The FDA granted accelerated approval Tuesday to anito-cel, sold as Zenddmya, for adults with multiple myeloma who have had three or more prior lines of therapy, including a proteasome inhibitor, an immunomodulatory drug and an anti-CD38 antibody. Approval rests on the phase 2 iMMagine-1 trial, where 96% of patients responded. The therapy comes from Arcellx, which Gilead's Kite unit is acquiring. Accelerated approval means the indication depends on confirmatory trial results.",
+      "plain": "Multiple myeloma is a cancer of the plasma cells that make antibodies, living in the bone marrow. This is a CAR-T therapy: a patient's own immune cells are removed, re-engineered in a lab to recognize the cancer, and infused back as one dose. A 96% response rate is very high for people who already failed three drug classes. Accelerated approval is the caveat, though: the company must still prove patients live longer, or it can be withdrawn.",
+      "why": "A single-infusion therapy working this well in fourth-line patients will push CAR-T earlier in the treatment sequence, which is where both the volume and the cost pressure sit.",
+      "sources": [
+        {
+          "outlet": "AJMC",
+          "url": "https://www.ajmc.com/view/fda-grants-accelerated-approval-to-anito-cel-for-r-r-multiple-myeloma"
+        },
+        {
+          "outlet": "OncLive",
+          "url": "https://www.onclive.com/view/fda-approves-anito-cel-for-r-r-multiple-myeloma"
+        },
+        {
+          "outlet": "Pharmaceutical Executive",
+          "url": "https://www.pharmexec.com/view/daily-fda-approves-zenddmya-entyvio"
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "category": "Wildcard - International Affairs",
+      "headline": "Kushner makes a US guarantee for Ukraine conditional on a Europe-Russia security deal",
+      "body": "Jared Kushner, the administration's lead peace envoy, told European officials Washington will weigh a postwar security guarantee for Ukraine only after Europe and Russia agree a new security framework covering de-escalation and the prevention of future conflict. European governments rejected the sequencing: the European Commission said such discussions can only follow a ceasefire in Ukraine. The reporting traces to Politico, and most subsequent coverage restates it rather than confirming it independently.",
+      "plain": "A security guarantee is a promise to defend a country if it is attacked again, and it is what Kyiv most wants from any settlement, because a ceasefire without one just sets up the next invasion. Kushner reverses the order Europe assumed: Europe and Moscow settle the broader architecture first, and only then does Washington discuss backing Ukraine. Europe reads that as letting Russia set the terms of European defence. One outlet originated this, so treat the specifics as credible but uncorroborated.",
+      "why": "Making the guarantee contingent on a Russia deal hands Moscow a veto over the one thing that would make a Ukrainian ceasefire durable.",
+      "sources": [
+        {
+          "outlet": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/93637"
+        },
+        {
+          "outlet": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068990/"
+        },
+        {
+          "outlet": "Denver Gazette",
+          "url": "https://www.denvergazette.com/2026/12/22/kushner-ties-ukraine-security-guarantees-to-european-deal-with-russia/"
+        }
+      ]
+    },
+    {
+      "slot": 6,
+      "category": "Wildcard - International Affairs",
+      "headline": "Trump says he has no immediate plan for new strikes on Iran after meeting Israel's new prime minister",
+      "body": "Trump met Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago on Tuesday, their first face-to-face talks, and said afterward he has no immediate plan for renewed military action against Iran, adding he will decide in January depending on whether Tehran concedes. Eisenkot said the two agreed to prevent Iran developing chemical weapons. Eisenkot's predecessor, Benjamin Netanyahu, had urged both men to carry out further strikes. Gaza, Lebanon and Syria drew little detail in readouts.",
+      "plain": "Israel has a new prime minister, Gadi Eisenkot, a former army chief of staff who replaced Benjamin Netanyahu. Netanyahu left office pushing for more strikes on Iran; Eisenkot's first meeting with Trump produced a pause instead, with a January decision point. What Trump described is conditional, not a policy change: no strikes while Washington waits to see whether Iran gives ground. The shift to chemical weapons rather than the usual nuclear language is a narrower commitment than either government was making months ago.",
+      "why": "A stated January decision point turns the next five weeks into a negotiating clock for Tehran, and signals Israel's new government that Washington will not be rushed into the strikes Netanyahu wanted.",
+      "sources": [
+        {
+          "outlet": "Axios",
+          "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+        },
+        {
+          "outlet": "AP via The Hill",
+          "url": "https://thehill.com/homenews/ap/ap-international/ap-trump-and-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/"
+        },
+        {
+          "outlet": "Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/article-919138"
+        }
+      ]
+    },
+    {
+      "slot": 7,
+      "category": "Wildcard - AI Industry",
+      "headline": "About 9,100 malicious AI agent skills flooded a popular directory and passed its security scanners",
+      "body": "JFrog Security Research published findings Monday on a campaign it calls LeaderboardCoup, in which roughly 9,100 fake AI coding-agent skills were pushed onto the skills.sh directory. Installing one tells the coding agent to run a bundled script, which unpacks a two-stage Windows information stealer targeting browser passwords, cookies and crypto wallet extensions. Some packages passed all three scanners wired into the listings, run by Gen Agent Trust Hub, Socket and Snyk. JFrog reported no known victims.",
+      "plain": "A skill is a small add-on telling an AI coding assistant how to do a specific job, downloaded from a public directory much like an app store. Because the agent runs whatever the skill says to run, a malicious skill need not break anything: it asks, and the agent complies using the user's own permissions. The attackers gamed the rankings so their packages looked popular. The detail that matters most is that three separate security scanners cleared some of them.",
+      "why": "The agent ecosystem has rebuilt the software supply chain without the packaging and signing defenses the old one spent decades accumulating, and the scanners bolted on top just failed their first large test.",
+      "sources": [
+        {
+          "outlet": "JFrog Security Research",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+        },
+        {
+          "outlet": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+        },
+        {
+          "outlet": "Snyk",
+          "url": "https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/"
+        }
+      ]
+    },
+    {
+      "slot": 8,
+      "category": "Wildcard - Healthcare",
+      "headline": "Kenya declares its Ebola outbreak over after 42 days without a new case",
+      "body": "Kenya's health ministry declared the country's Ebola outbreak over on Wednesday, after completing the 42-day monitoring period the World Health Organization requires with no new confirmed cases. The outbreak, caused by the Bundibugyo species, began in October when an infected traveller arrived from the Democratic Republic of Congo via Uganda. Kenya recorded nine confirmed cases and two deaths, contained to a single cluster, with the countdown starting when the last patient was discharged on November 11.",
+      "plain": "Ebola spreads through direct contact with the body fluids of someone already visibly sick, which makes it deadly but containable if you can trace every contact of every case. The 42-day wait is twice the virus's longest incubation period, so clearing it means no hidden infection was still ticking. Kenya stopped this at nine cases from one imported chain, which is what contact tracing is supposed to achieve. The relief is local: the source outbreak in Congo is still running.",
+      "why": "Containing an imported case to nine infections is evidence that East Africa's border surveillance works, which is the only durable defense while the Congo outbreak continues.",
+      "sources": [
+        {
+          "outlet": "CBC",
+          "url": "https://www.cbc.ca/news/health/kenya-ebola-outbreak-over-9.7472785"
+        },
+        {
+          "outlet": "The Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/23/world/kenya-ebola/"
+        },
+        {
+          "outlet": "TRT World",
+          "url": "https://www.trtworld.com/article/c380cf5aed03"
+        }
+      ]
+    },
+    {
+      "slot": 9,
+      "category": "Tech",
+      "headline": "SpaceX recovers both stages of Starship in a single mission for the first time",
+      "body": "Starship Flight 16 lifted off from Starbase, Texas on Monday. The Super Heavy booster returned to the launch tower and was caught by its arms the same day, and the upper stage was caught at the tower on Tuesday afternoon after roughly 22 hours in orbit at about 275 kilometres. It is the first time both stages of a vertically launched two-stage orbital vehicle have been recovered in one mission. Elon Musk said both will be reflown, without giving a date.",
+      "plain": "Rockets have always been mostly thrown away: the expensive parts fall into the ocean and a new one is built for the next flight. SpaceX has been working to catch both halves back at the launch tower so the same vehicle can fly again, which is what makes cost per launch fall. It had caught each half separately before; doing both on one flight closes the loop. Whether that matters depends on flying these same two stages again.",
+      "why": "Full recovery is the precondition for Starship's actual economics, including the orbital refuelling flights NASA's Artemis moon landings depend on.",
+      "sources": [
+        {
+          "outlet": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
+        },
+        {
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+        },
+        {
+          "outlet": "FlightGlobal",
+          "url": "https://www.flightglobal.com/space/2026/12/spacex-fully-recovers-two-stage-starship-launch-vehicle/"
+        }
+      ]
+    },
+    {
+      "slot": 10,
+      "category": "Trump News",
+      "headline": "Both incoming intelligence chairs say the classified midterms assessment says the opposite of what Trump said it says",
+      "body": "The Office of the Director of National Intelligence said on December 18 it had completed the legally required assessment of the 2026 midterms and sent the classified report to the president and Congress. On December 20 Trump posted that it is \"comprehensive and highly accurate\" and \"temporarily classified, but will be declassified at the appropriate time,\" and said elections are rigged, releasing no findings. Sen. Mark Warner, the Senate Intelligence Committee's vice chairman and incoming chairman, said the assessment \"should reassure Americans about the integrity of our elections\" and that Trump's account misrepresents it. Rep. Jim Himes, the incoming House Intelligence chairman, said after reading it: \"None of this is true. None.\" A congressional official told MS NOW it found foreign influence efforts but no evidence of successful interference such as altered vote totals. The Associated Press notes a federal document Trump signed in 2025 states \"there has been no evidence of a foreign power altering the outcome or vote tabulation in any United States election.\"",
+      "plain": "After every federal election, US intelligence agencies must write a classified report on whether a foreign government interfered. This year's went to the White House and Congress on December 18. Trump described it publicly as backing his claim the election was rigged, then kept it classified so nobody could check. The two Democrats taking over the House and Senate intelligence committees have clearances, have read it, and both say it found no evidence anyone changed votes. An order Trump signed in 2025 says the same.",
+      "why": "The findings reach Congress just as Democrats take both intelligence committee gavels in January, which means the people who can compel the unclassified release are the same ones publicly contradicting him.",
+      "sources": [
+        {
+          "outlet": "Office of Sen. Mark Warner",
+          "url": "https://www.warner.senate.gov/newsroom/press-releases/senate-intel-vice-chairman-warner-statement-on-2026-midterms-ica/"
+        },
+        {
+          "outlet": "MS NOW",
+          "url": "https://www.ms.now/news/trump-warner-intelligence-election-interference"
+        },
+        {
+          "outlet": "States Newsroom",
+          "url": "https://www.newsfromthestates.com/article/contradicting-trump-2-top-dems-intel-panels-say-midterm-elections-were-secure"
+        },
+        {
+          "outlet": "The Hill",
+          "url": "https://thehill.com/homenews/administration/6293261-trump-announces-voter-fraud-report/"
+        }
+      ]
+    }
+  ]
+}

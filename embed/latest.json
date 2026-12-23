@@ -1,221 +1,241 @@
 {
-  "date": "2026-12-22",
-  "dateLabel": "Tuesday, December 22, 2026",
-  "generated": "2026-12-22T13:14:52Z",
+  "date": "2026-12-23",
+  "dateLabel": "Wednesday, December 23, 2026",
+  "generated": "2026-12-23T13:14:32Z",
   "tldr": [
-    "Congress sends sweeping AI chip export controls to Trump's desk on a 331-0 House vote; Nvidia falls 4% premarket and Beijing vows countermeasures.",
-    "US-Iran fighting around the Strait of Hormuz reaches its highest intensity since summer, with 14 vessels reported hit since Sunday.",
-    "Brent crude rallies to about $90.50 on the shipping attacks, lifting Treasury yields and reviving bets on more Fed rate hikes.",
-    "A $12.5 billion bipartisan health package clears Congress and heads to Trump, carrying PBM reform, price transparency and electronic prior authorization.",
-    "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 while negotiating a roughly $17 billion debt deal to buy Nvidia chips.",
-    "Netanyahu says he ordered a strike on Iran on his last day as prime minister; new premier Eisenkot asks a Knesset panel to investigate.",
-    "The UN Security Council again delays its straw poll for the next secretary-general, with Guterres's term expiring December 31.",
-    "A federal judge blocks the administration's new political conditions on Title X family planning grants.",
-    "The FTC, with Utah and Pennsylvania, sues Roblox over claims it misled parents about child safety on the platform.",
-    "The administration consents to sell a federal city block including Red Cross headquarters, assessed above $111 million, to Trump's library foundation for $25 million."
+    "Reuters reports Chinese tech firms have committed to buy more than 2 million Intel AI chips, worth $16 billion to $22 billion, as Nvidia's China shipments stay suspended.",
+    "Russia fires about 30 ballistic missiles at Ukrainian cities hours before a 48-hour holiday ceasefire, killing at least 14 people.",
+    "US consumer confidence falls 10.2 points to 92.2 in December, and the expectations gauge drops to 73.8, below the level the Conference Board links to recession.",
+    "The FDA grants accelerated approval to anito-cel, a CAR-T therapy for advanced multiple myeloma that produced a 96% response rate in its pivotal trial.",
+    "Jared Kushner tells Europe the US will weigh a postwar guarantee for Ukraine only after Europe strikes a security framework with Russia; the EU says a ceasefire comes first.",
+    "Trump says he has no immediate plan for new strikes on Iran after meeting Israel's new prime minister, Gadi Eisenkot, at Mar-a-Lago.",
+    "JFrog finds roughly 9,100 malicious AI coding-agent skills on the skills.sh directory that install a Windows password stealer, after they passed three security scanners.",
+    "Kenya declares its Ebola outbreak over after 42 days with no new cases, with nine confirmed infections and two deaths.",
+    "SpaceX recovers both stages of Starship in a single mission for the first time, catching the booster and then the ship at the launch tower.",
+    "Trump called the classified intelligence assessment of the midterms proof of rigged elections; the two incoming intelligence committee chairs who read it say it found the opposite."
   ],
   "items": [
     {
       "slot": 1,
       "category": "AI Industry",
-      "headline": "Congress sends sweeping AI chip export controls to Trump's desk",
-      "body": "The House passed the Export Controls Modernization Act 331-0 on Monday under suspension of the rules, with 101 members not voting, a day after the Senate cleared it by unanimous consent. It bundles the Chip Security Act, AI OVERWATCH Act, MATCH Act, BLADE Act and ECRA Penalty Increase Act, giving Congress oversight of export decisions, restricting high-end chipmaking tool sales abroad, and requiring a mechanism verifying restricted chips are not diverted. The White House has not said whether Trump will sign. Nvidia fell about 4% premarket Tuesday; Beijing called the bill \"egregious.\"",
-      "plain": "Advanced AI chips are the processors that train modern AI systems, and the best ones come from one American company, Nvidia. Export limits on China already existed, but the executive branch wrote them and could loosen them at will. This bill puts them in law, so Congress controls them, and requires chips to carry a mechanism proving where they ended up. The vote was unanimous largely because lawmakers were angry that restricted chips reached China anyway.",
-      "why": "A unanimous vote in both chambers makes this veto-proof on paper, shifting control of the biggest lever in US-China technology policy from the White House to Congress.",
+      "headline": "Chinese tech firms commit to more than 2 million Intel AI chips as Nvidia's China sales stay frozen",
+      "body": "Reuters reported Tuesday that ByteDance, Alibaba and Tencent are among Chinese customers committing to buy more than 2 million of Intel's Crescent Island AI accelerators at $8,000 to $11,000 each, a total of $16 billion to $22 billion. The opening exists because Nvidia suspended China shipments of its export-compliant parts. Reuters' sources conflict on how firm the deals are: one said no firm orders have been placed, two said major Chinese cloud providers have already ordered.",
+      "plain": "An AI accelerator is the specialized chip that trains and runs AI systems, and Nvidia sells almost all of them. Nvidia stopped shipping even its legally exportable versions to China, leaving the country's biggest internet companies without a supply. Intel is offering its own chip cheaper and has collected commitments for over 2 million. The catch is that word: Reuters' own sources disagree on whether anyone has placed a binding order.",
+      "why": "If even part of this converts to orders, Intel gains the volume customers its foundry turnaround has lacked, and China gains a second supplier just as Congress moves to tighten the first.",
       "sources": [
         {
-          "outlet": "Axios",
-          "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
+          "outlet": "Reuters",
+          "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-intel-wins-major-china-ai-chip-commitments-063206159.html"
         },
         {
-          "outlet": "The Hill",
-          "url": "https://thehill.com/homenews/house/6295726-house-passes-chip-bills-export-controls-china/"
+          "outlet": "CTV News",
+          "url": "https://www.ctvnews.ca/sci-tech/article/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters-reuters-exclusive/"
         },
         {
-          "outlet": "Semafor",
-          "url": "https://semafor.com/article/12/21/2026/us-house-passes-tighter-restrictions-on-chip-exports"
-        },
-        {
-          "outlet": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules"
+          "outlet": "IBTimes UK",
+          "url": "https://www.ibtimes.co.uk/intel-ai-chip-commitments-chinese-tech-firms-1840409"
         }
       ]
     },
     {
       "slot": 2,
       "category": "International Affairs",
-      "headline": "Fighting around the Strait of Hormuz hits its highest intensity since summer",
-      "body": "Iranian attacks on shipping in and around the Strait of Hormuz have widened in number and range, with 14 vessels reported struck since Sunday on a Washington Institute count cited by the Washington Post. Times of Israel reported Monday that US-Iran fighting there is at its highest intensity since summer, and that at least eight tankers were hit regionally within 24 hours. The US naval blockade has cut Iranian crude exports to nearly zero. CENTCOM's Tim Hawkins said the attacks aim to frighten rather than achieve strategic effect.",
-      "plain": "The Strait of Hormuz is a narrow sea passage that a large share of the world's oil must travel through. The US Navy is blockading it to stop Iran selling oil, and that has worked almost completely. Iran cannot break the blockade, so it is attacking everyone else's tankers instead. Notice the logic: this is not an attempt to reopen the strait for Iranian oil, but to make the passage costly for everyone while it stays closed.",
-      "why": "Iran has shifted from evading the blockade to taxing everyone else's shipping, turning a bilateral standoff into a freight-and-insurance problem that worsens the longer the blockade succeeds.",
+      "headline": "Russia hits Ukrainian cities with about 30 ballistic missiles hours before a holiday ceasefire",
+      "body": "Volodymyr Zelenskyy said Russia fired roughly 30 ballistic missiles at Ukraine overnight and followed with cruise missiles on Wednesday. Reuters reported at least 14 killed; Ukrainian police counted two dead and 20 injured in Kyiv, and local authorities said nine died in Zaporizhzhia. Russia's defence ministry said it struck military, energy and port infrastructure. The strikes came hours before the first of three agreed 48-hour truces was due to begin at 2100 GMT Wednesday.",
+      "plain": "A ballistic missile arcs above the atmosphere and falls at several times the speed of sound, leaving air defences under a minute to react; cruise missiles fly low and slow and are easier to stop. Both sides had agreed to halt fire for 48 hours from Wednesday evening. Russia spent the hours before that deadline firing the harder weapon at cities. Casualty counts differ between outlets because they were taken at different hours of a developing night.",
+      "why": "A truce both sides observe while treating the hours before it as a free-fire window is a scheduling exercise, not a step toward a settlement.",
       "sources": [
         {
-          "outlet": "Washington Post",
-          "url": "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
+          "outlet": "Reuters via US News",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-23/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire"
         },
         {
-          "outlet": "Times of Israel",
-          "url": "https://www.timesofisrael.com/us-iran-fighting-around-hormuz-said-to-reach-highest-intensity-since-summer/"
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/world/ukraine/russia-deadly-missile-barrage-ukraine-christmas-ceasefire-rcna616099"
         },
         {
-          "outlet": "Times of Israel",
-          "url": "https://www.timesofisrael.com/iran-reportedly-hits-at-least-8-oil-tankers-across-mideast-within-24-hours/"
+          "outlet": "Kyiv Post",
+          "url": "https://kyivpost.com/post/93713"
         }
       ]
     },
     {
       "slot": 3,
       "category": "Economics",
-      "headline": "Oil's rebound on shipping attacks pushes bond yields up and revives rate-hike bets",
-      "body": "Brent crude traded near $90.50 a barrel Monday after four straight sessions of gains, having hit a four-month low around $82 a week earlier, the recovery driven by the Gulf shipping attacks. Bloomberg reported the rebound lifted Treasury yields and expectations of further Federal Reserve tightening; gold held near $3,620 an ounce. The Fed raised its target range a quarter point to 4%-4.25% on December 9 and projected two more hikes in 2027. RBC rejects \"the now omnipresent large glut narrative\"; Barclays sees Brent risking an average above its $88 forecast.",
-      "plain": "When oil gets more expensive, most things that must be moved or made get more expensive too, so traders read rising crude as a sign inflation will stay high. The Federal Reserve raises interest rates to fight inflation, and higher rates make existing bonds less attractive, pushing their yields up. So an attack on a tanker changes what Americans pay on a mortgage. What does not fit the story: oil sat at a four-month low a week ago.",
-      "why": "The Fed is already signalling hikes into 2027, so an oil shock now removes the falling-energy-price effect that made November's cooler inflation print possible.",
+      "headline": "Consumer confidence drops 10.2 points in December, with expectations below the recession line",
+      "body": "The Conference Board's consumer confidence index fell to 92.2 in December from 102.4, against the 102.0 economists polled by Reuters expected. The Present Situation Index fell 11.4 points to 119.9 and the Expectations Index fell 9.2 points to 73.8, below the 80 reading the board associates with recession ahead. Responses ran through December 16. The board cited equity losses, higher interest rates, persistent inflation and weaker job views, partly offset by cheaper gasoline.",
+      "plain": "This survey asks households how business conditions and jobs look now, and how they will look in six months. The second question matters more, because people expecting worse conditions cut spending before hiring data shows anything. That forward-looking number is now 73.8, under the 80 line the Conference Board treats as a recession warning. The awkward part: the Federal Reserve raised interest rates on December 9, and higher rates are among the reasons households say they feel worse.",
+      "why": "Consumer spending is roughly two-thirds of the US economy, so a Fed still raising rates into a confidence drop this size is betting inflation breaks before demand does.",
       "sources": [
         {
-          "outlet": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks"
+          "outlet": "The Conference Board",
+          "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
         },
         {
-          "outlet": "Axios",
-          "url": "https://www.axios.com/2026/12/21/holiday-oil-surplus"
+          "outlet": "Quartz",
+          "url": "https://qz.com/us-consumer-confidence-drops-december-conference-board-122226"
+        },
+        {
+          "outlet": "Advisor Perspectives",
+          "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/22/consumer-confidence-conference-board-december-2026"
         }
       ]
     },
     {
       "slot": 4,
       "category": "Healthcare",
-      "headline": "A $12.5 billion bipartisan health package clears Congress and goes to Trump",
-      "body": "The Senate passed the Health Care Extenders and Improvement Act by voice vote early Sunday in the session's final hours, after the House approved it 358-6 on December 14. The roughly $12.5 billion package offsets a 2.3% cut to Medicare physician pay for a year, adds price transparency requirements for hospitals and insurers, requires Medicare Advantage plans to accept prior authorization electronically and report denial rates and approval times, reforms pharmacy benefit managers, and delays Medicaid disproportionate share hospital cuts to January 1, 2028. It awaits Trump's signature.",
-      "plain": "Prior authorization is when an insurer makes a doctor get permission before covering treatment, and much of it still runs on faxes and phone calls, which is where delays come from. Pharmacy benefit managers are middlemen who negotiate drug prices and, critics say, keep some savings. This bill forces that paperwork online and makes insurers publish how often they refuse. Mostly, though, it is the annual package of deadline extensions, with reforms attached because it was certain to pass.",
-      "why": "Requiring Medicare Advantage insurers to publish denial rates and approval times creates, for the first time, a public dataset allowing plan-by-plan comparison of denials.",
+      "headline": "FDA approves a myeloma cell therapy that worked in 96% of patients in its pivotal trial",
+      "body": "The FDA granted accelerated approval Tuesday to anito-cel, sold as Zenddmya, for adults with multiple myeloma who have had three or more prior lines of therapy, including a proteasome inhibitor, an immunomodulatory drug and an anti-CD38 antibody. Approval rests on the phase 2 iMMagine-1 trial, where 96% of patients responded. The therapy comes from Arcellx, which Gilead's Kite unit is acquiring. Accelerated approval means the indication depends on confirmatory trial results.",
+      "plain": "Multiple myeloma is a cancer of the plasma cells that make antibodies, living in the bone marrow. This is a CAR-T therapy: a patient's own immune cells are removed, re-engineered in a lab to recognize the cancer, and infused back as one dose. A 96% response rate is very high for people who already failed three drug classes. Accelerated approval is the caveat, though: the company must still prove patients live longer, or it can be withdrawn.",
+      "why": "A single-infusion therapy working this well in fourth-line patients will push CAR-T earlier in the treatment sequence, which is where both the volume and the cost pressure sit.",
       "sources": [
         {
-          "outlet": "Healthcare Dive",
-          "url": "https://www.healthcaredive.com/news/senate-passes-healthcare-package-congress-final-hours/886393/"
+          "outlet": "AJMC",
+          "url": "https://www.ajmc.com/view/fda-grants-accelerated-approval-to-anito-cel-for-r-r-multiple-myeloma"
         },
         {
-          "outlet": "The Hill",
-          "url": "https://thehill.com/policy/healthcare/6282542-senate-passes-bipartisan-health-act/"
+          "outlet": "OncLive",
+          "url": "https://www.onclive.com/view/fda-approves-anito-cel-for-r-r-multiple-myeloma"
         },
         {
-          "outlet": "Becker's Hospital Review",
-          "url": "https://www.beckershospitalreview.com/hospital-management-administration/senate-passes-healthcare-package-7-things-to-know/"
-        },
-        {
-          "outlet": "KFF Health News",
-          "url": "https://kffhealthnews.org/morning-breakout/capitol-watch-122126/"
+          "outlet": "Pharmaceutical Executive",
+          "url": "https://www.pharmexec.com/view/daily-fda-approves-zenddmya-entyvio"
         }
       ]
     },
     {
       "slot": 5,
-      "category": "Wildcard - AI Industry",
-      "headline": "Anthropic ships Claude Opus 5.6 while negotiating a $17 billion debt deal for Nvidia chips",
-      "body": "Anthropic released Claude Opus 5.6 and a cheaper Sonnet 5.6 on Monday, saying both are stronger at coding, writing, legal and healthcare work, with pricing unchanged. The launch followed criticism of recent Claude restrictions, including a revised model constitution. Separately, Bloomberg reported Anthropic is in talks with Apollo, Blackstone and Goldman Sachs to raise roughly $17 billion in debt for Nvidia chips, and Semafor reported Nvidia would effectively backstop about 25% of the deal by supporting the chips' future value. The financing has not closed.",
-      "plain": "Training a frontier AI model means buying vast quantities of expensive chips before earning anything from them, so AI companies borrow rather than spend cash. The unusual part is who carries the risk: Nvidia, which sells the chips, would guarantee part of the loan used to buy them by promising they hold their value. Lenders accept that because used AI chips have held value so far, which is an assumption, not a fact. The deal is still being negotiated.",
-      "why": "A chip vendor guaranteeing the resale value of its own product to get a sale financed is the clearest example yet of the circular arrangements propping up AI capital spending.",
+      "category": "Wildcard - International Affairs",
+      "headline": "Kushner makes a US guarantee for Ukraine conditional on a Europe-Russia security deal",
+      "body": "Jared Kushner, the administration's lead peace envoy, told European officials Washington will weigh a postwar security guarantee for Ukraine only after Europe and Russia agree a new security framework covering de-escalation and the prevention of future conflict. European governments rejected the sequencing: the European Commission said such discussions can only follow a ceasefire in Ukraine. The reporting traces to Politico, and most subsequent coverage restates it rather than confirming it independently.",
+      "plain": "A security guarantee is a promise to defend a country if it is attacked again, and it is what Kyiv most wants from any settlement, because a ceasefire without one just sets up the next invasion. Kushner reverses the order Europe assumed: Europe and Moscow settle the broader architecture first, and only then does Washington discuss backing Ukraine. Europe reads that as letting Russia set the terms of European defence. One outlet originated this, so treat the specifics as credible but uncorroborated.",
+      "why": "Making the guarantee contingent on a Russia deal hands Moscow a veto over the one thing that would make a Ukrainian ceasefire durable.",
       "sources": [
         {
-          "outlet": "Bloomberg",
-          "url": "https://bloomberg.com/news/articles/2026-12-21/anthropic-unveils-ai-models-after-claude-restrictions-spark-criticism"
+          "outlet": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/93637"
         },
         {
-          "outlet": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+          "outlet": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068990/"
         },
         {
-          "outlet": "Semafor",
-          "url": "https://www.semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape"
+          "outlet": "Denver Gazette",
+          "url": "https://www.denvergazette.com/2026/12/22/kushner-ties-ukraine-security-guarantees-to-european-deal-with-russia/"
         }
       ]
     },
     {
       "slot": 6,
       "category": "Wildcard - International Affairs",
-      "headline": "Netanyahu says he ordered an Iran strike on his last day in office; Eisenkot asks a Knesset panel to investigate",
-      "body": "Opposition leader Benjamin Netanyahu said he issued an order to prepare an attack on Iran on his final day as prime minister, on the eve of Gadi Eisenkot's swearing-in. Eisenkot says he was never told and has asked a Knesset panel to investigate; Netanyahu accuses him of concealing a decision to cancel the strike. A senior US military official said Monday that Central Command received no directive from Trump to prepare an imminent December attack. Eisenkot was due at Mar-a-Lago at 4 p.m. Tuesday, after this brief was written.",
-      "plain": "Israel recently changed prime ministers, and the outgoing one says he left behind an order to prepare an attack on Iran. The new prime minister says nobody told him, which would mean a military order existed that the person responsible for carrying it out did not know about. Each accuses the other of hiding something, and a parliamentary committee has been asked to find out. It matters because US and Iranian forces are already exchanging fire near the Gulf.",
-      "why": "A public fight over whether a standing order to strike Iran exists signals to allies and Tehran that Israeli decision-making on the question is contested rather than settled.",
+      "headline": "Trump says he has no immediate plan for new strikes on Iran after meeting Israel's new prime minister",
+      "body": "Trump met Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago on Tuesday, their first face-to-face talks, and said afterward he has no immediate plan for renewed military action against Iran, adding he will decide in January depending on whether Tehran concedes. Eisenkot said the two agreed to prevent Iran developing chemical weapons. Eisenkot's predecessor, Benjamin Netanyahu, had urged both men to carry out further strikes. Gaza, Lebanon and Syria drew little detail in readouts.",
+      "plain": "Israel has a new prime minister, Gadi Eisenkot, a former army chief of staff who replaced Benjamin Netanyahu. Netanyahu left office pushing for more strikes on Iran; Eisenkot's first meeting with Trump produced a pause instead, with a January decision point. What Trump described is conditional, not a policy change: no strikes while Washington waits to see whether Iran gives ground. The shift to chemical weapons rather than the usual nuclear language is a narrower commitment than either government was making months ago.",
+      "why": "A stated January decision point turns the next five weeks into a negotiating clock for Tehran, and signals Israel's new government that Washington will not be rushed into the strikes Netanyahu wanted.",
       "sources": [
         {
           "outlet": "Axios",
-          "url": "https://axios.com/2026/12/21/netanyahu-claims-ordered-iran-strike-eisenkot"
+          "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
         },
         {
-          "outlet": "Times of Israel",
-          "url": "https://timesofisrael.com/liveblog-december-22-2026"
+          "outlet": "AP via The Hill",
+          "url": "https://thehill.com/homenews/ap/ap-international/ap-trump-and-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/"
         },
         {
-          "outlet": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/trump-israel-s-eisenkot-set-to-discuss-iran-regional-security"
+          "outlet": "Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/article-919138"
         }
       ]
     },
     {
       "slot": 7,
-      "category": "Wildcard - International Affairs",
-      "headline": "The UN again delays its poll for the next secretary-general, nine days before the post falls vacant",
-      "body": "The Security Council has pushed its next straw poll on a successor to Secretary-General Antonio Guterres to early Wednesday afternoon, after inconclusive votes stretching back to July. Britain is holding firm against the Emirati candidate, Lana Nusseibeh, over the UAE's alleged role in Sudan's civil war, and no candidate has assembled the necessary votes. Guterres's term ends December 31. One analyst quoted in the coverage said \"there will be no SG on December 31\" is now the most probable outcome. The Council has no agreed fallback for a vacancy.",
-      "plain": "The UN secretary-general runs the organisation's staff and is its chief diplomat. The job is filled by the Security Council recommending one name, and any of its five permanent members can block a candidate. Britain is blocking the front-runner over the UAE's alleged role in Sudan's war. Straw polls are informal test votes meant to find someone acceptable to all five, and they have failed since July. The current chief's term simply ends, with no procedure for a gap.",
-      "why": "An unfilled post would leave the UN's mediation and humanitarian machinery without clear leadership during active wars in Sudan, Ukraine and the Gulf.",
+      "category": "Wildcard - AI Industry",
+      "headline": "About 9,100 malicious AI agent skills flooded a popular directory and passed its security scanners",
+      "body": "JFrog Security Research published findings Monday on a campaign it calls LeaderboardCoup, in which roughly 9,100 fake AI coding-agent skills were pushed onto the skills.sh directory. Installing one tells the coding agent to run a bundled script, which unpacks a two-stage Windows information stealer targeting browser passwords, cookies and crypto wallet extensions. Some packages passed all three scanners wired into the listings, run by Gen Agent Trust Hub, Socket and Snyk. JFrog reported no known victims.",
+      "plain": "A skill is a small add-on telling an AI coding assistant how to do a specific job, downloaded from a public directory much like an app store. Because the agent runs whatever the skill says to run, a malicious skill need not break anything: it asks, and the agent complies using the user's own permissions. The attackers gamed the rankings so their packages looked popular. The detail that matters most is that three separate security scanners cleared some of them.",
+      "why": "The agent ecosystem has rebuilt the software supply chain without the packaging and signing defenses the old one spent decades accumulating, and the scanners bolted on top just failed their first large test.",
       "sources": [
         {
-          "outlet": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/europe/article/3377650/un-delay-poll-next-leader-britain-holds-firm-against-uae-candidate-sources-say"
+          "outlet": "JFrog Security Research",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
         },
         {
-          "outlet": "Times of Israel",
-          "url": "https://www.timesofisrael.com/latest-straw-poll-on-next-un-leader-delayed-as-britain-holds-firm-against-uae-pick/"
+          "outlet": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+        },
+        {
+          "outlet": "Snyk",
+          "url": "https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/"
         }
       ]
     },
     {
       "slot": 8,
       "category": "Wildcard - Healthcare",
-      "headline": "A federal judge blocks new political conditions on Title X family planning grants",
-      "body": "Judge Deborah Boardman of the federal district court in Maryland ruled for a multistate coalition and blocked conditions the administration attached to the next five-year cycle of Title X family planning grants. The HHS funding notice, published in July, for the first time required applicants to align programs with stated priorities, including eliminating DEI practices, favoring abstinence and natural family planning over contraception, recognizing only two genders, and counseling patients toward marriage and parenthood. Only The Hill has reported the ruling; the written reasoning is not yet public.",
-      "plain": "Title X is a federal program, running since 1970, that pays clinics to provide contraception and reproductive health care to people on low incomes. Grants come with conditions, and this year the government added ones about politics rather than medicine. States sued, arguing the law creating Title X does not allow that, and a judge has now stopped the conditions taking effect. Only one outlet has this so far, so treat it as credible but uncorroborated, and expect an appeal.",
-      "why": "The ruling sets up an appeal over how far an administration can attach ideological conditions to a grant program that Congress created by statute.",
+      "headline": "Kenya declares its Ebola outbreak over after 42 days without a new case",
+      "body": "Kenya's health ministry declared the country's Ebola outbreak over on Wednesday, after completing the 42-day monitoring period the World Health Organization requires with no new confirmed cases. The outbreak, caused by the Bundibugyo species, began in October when an infected traveller arrived from the Democratic Republic of Congo via Uganda. Kenya recorded nine confirmed cases and two deaths, contained to a single cluster, with the countdown starting when the last patient was discharged on November 11.",
+      "plain": "Ebola spreads through direct contact with the body fluids of someone already visibly sick, which makes it deadly but containable if you can trace every contact of every case. The 42-day wait is twice the virus's longest incubation period, so clearing it means no hidden infection was still ticking. Kenya stopped this at nine cases from one imported chain, which is what contact tracing is supposed to achieve. The relief is local: the source outbreak in Congo is still running.",
+      "why": "Containing an imported case to nine infections is evidence that East Africa's border surveillance works, which is the only durable defense while the Congo outbreak continues.",
       "sources": [
         {
-          "outlet": "The Hill",
-          "url": "https://thehill.com/policy/healthcare/6295732-judge-blocks-trump-title-x-restrictions/"
+          "outlet": "CBC",
+          "url": "https://www.cbc.ca/news/health/kenya-ebola-outbreak-over-9.7472785"
+        },
+        {
+          "outlet": "The Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/23/world/kenya-ebola/"
+        },
+        {
+          "outlet": "TRT World",
+          "url": "https://www.trtworld.com/article/c380cf5aed03"
         }
       ]
     },
     {
       "slot": 9,
       "category": "Tech",
-      "headline": "The FTC and two states sue Roblox over child safety claims",
-      "body": "The Federal Trade Commission, joined by the attorneys general of Utah and Pennsylvania, sued Roblox on Monday in federal court in Utah, alleging it violated children's privacy law and deceived parents into believing the gaming platform was safe. Roblox settled with a group of states for $35.8 million in April and has since added age-estimation technology and global age checks for chat; Texas and Louisiana sued separately. The company disputes that its platform is unsafe. Bloomberg is the only outlet in today's results carrying the filing.",
-      "plain": "Roblox is an online platform where tens of millions of children play games other users build, which means children spend time in spaces run by strangers. The federal consumer-protection agency and two state attorneys general say the company told parents it was safe while knowing otherwise, and broke the law on collecting data from children. The pattern worth noticing: Roblox already paid $35.8 million in April and added age checks, and is being sued again anyway.",
-      "why": "A federal case rather than another state settlement raises the ceiling from fines to court-ordered changes in how the platform is built.",
+      "headline": "SpaceX recovers both stages of Starship in a single mission for the first time",
+      "body": "Starship Flight 16 lifted off from Starbase, Texas on Monday. The Super Heavy booster returned to the launch tower and was caught by its arms the same day, and the upper stage was caught at the tower on Tuesday afternoon after roughly 22 hours in orbit at about 275 kilometres. It is the first time both stages of a vertically launched two-stage orbital vehicle have been recovered in one mission. Elon Musk said both will be reflown, without giving a date.",
+      "plain": "Rockets have always been mostly thrown away: the expensive parts fall into the ocean and a new one is built for the next flight. SpaceX has been working to catch both halves back at the launch tower so the same vehicle can fly again, which is what makes cost per launch fall. It had caught each half separately before; doing both on one flight closes the loop. Whether that matters depends on flying these same two stages again.",
+      "why": "Full recovery is the precondition for Starship's actual economics, including the orbital refuelling flights NASA's Artemis moon landings depend on.",
       "sources": [
         {
-          "outlet": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/ftc-is-suing-roblox-over-claims-parents-were-misled-about-safety"
+          "outlet": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
+        },
+        {
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+        },
+        {
+          "outlet": "FlightGlobal",
+          "url": "https://www.flightglobal.com/space/2026/12/spacex-fully-recovers-two-stage-starship-launch-vehicle/"
         }
       ]
     },
     {
       "slot": 10,
       "category": "Trump News",
-      "headline": "A federal block assessed above $111 million is being sold to Trump's library foundation for $25 million",
-      "body": "The administration has consented to sell a federally owned city block near the White House, including American Red Cross headquarters, to the Donald J. Trump Presidential Library Foundation for $25 million, the Washington Post reported December 21. Representative James Walkinshaw said the property is assessed above $111 million. The GSA said the foundation made an unsolicited offer; the Post reported it was never publicly listed and alternative bidders were not considered. Red Cross chief executive Cliff Holtz said the organization sees \"no legal basis\" for the sale. House Minority Leader Hakeem Jeffries called it \"the classic definition of corrupt self-dealing.\" The Hill describes a sale to be finalized in 90 days; the Post reports a signed contract.",
-      "plain": "The federal government owns a block of land next to the White House, and one building on it is the American Red Cross headquarters. The government has agreed to sell that block to the foundation building Trump's presidential library for $25 million, while a member of Congress says assessors value it above $111 million. It was never advertised, so nobody else could bid. A preservation group says a statute requires the government to keep the property.",
-      "why": "The dispute will turn on whether the statute governing the property permits a sale at all, making the $86 million gap between assessment and price a secondary question rather than the central one.",
+      "headline": "Both incoming intelligence chairs say the classified midterms assessment says the opposite of what Trump said it says",
+      "body": "The Office of the Director of National Intelligence said on December 18 it had completed the legally required assessment of the 2026 midterms and sent the classified report to the president and Congress. On December 20 Trump posted that it is \"comprehensive and highly accurate\" and \"temporarily classified, but will be declassified at the appropriate time,\" and said elections are rigged, releasing no findings. Sen. Mark Warner, the Senate Intelligence Committee's vice chairman and incoming chairman, said the assessment \"should reassure Americans about the integrity of our elections\" and that Trump's account misrepresents it. Rep. Jim Himes, the incoming House Intelligence chairman, said after reading it: \"None of this is true. None.\" A congressional official told MS NOW it found foreign influence efforts but no evidence of successful interference such as altered vote totals. The Associated Press notes a federal document Trump signed in 2025 states \"there has been no evidence of a foreign power altering the outcome or vote tabulation in any United States election.\"",
+      "plain": "After every federal election, US intelligence agencies must write a classified report on whether a foreign government interfered. This year's went to the White House and Congress on December 18. Trump described it publicly as backing his claim the election was rigged, then kept it classified so nobody could check. The two Democrats taking over the House and Senate intelligence committees have clearances, have read it, and both say it found no evidence anyone changed votes. An order Trump signed in 2025 says the same.",
+      "why": "The findings reach Congress just as Democrats take both intelligence committee gavels in January, which means the people who can compel the unclassified release are the same ones publicly contradicting him.",
       "sources": [
         {
-          "outlet": "Washington Post",
-          "url": "https://www.washingtonpost.com/politics/2026/12/22/democrats-vow-block-trump-foundations-25m-deal-red-cross-headquarters/"
+          "outlet": "Office of Sen. Mark Warner",
+          "url": "https://www.warner.senate.gov/newsroom/press-releases/senate-intel-vice-chairman-warner-statement-on-2026-midterms-ica/"
+        },
+        {
+          "outlet": "MS NOW",
+          "url": "https://www.ms.now/news/trump-warner-intelligence-election-interference"
+        },
+        {
+          "outlet": "States Newsroom",
+          "url": "https://www.newsfromthestates.com/article/contradicting-trump-2-top-dems-intel-panels-say-midterm-elections-were-secure"
         },
         {
           "outlet": "The Hill",
-          "url": "https://thehill.com/homenews/administration/6296171-trump-library-buys-red-cross-hq/"
-        },
-        {
-          "outlet": "Washington Post",
-          "url": "https://www.washingtonpost.com/history/2026/12/21/historic-red-cross-headquarters-eyed-by-trump-was-built-monument-women/"
+          "url": "https://thehill.com/homenews/administration/6293261-trump-announces-voter-fraud-report/"
         }
       ]
     }
