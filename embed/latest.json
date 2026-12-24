@@ -1,241 +1,201 @@
 {
-  "date": "2026-12-23",
-  "dateLabel": "Wednesday, December 23, 2026",
-  "generated": "2026-12-23T13:14:32Z",
+  "date": "2026-12-24",
+  "dateLabel": "Thursday, December 24, 2026",
+  "generated": "2026-12-24T13:04:44Z",
   "tldr": [
-    "Reuters reports Chinese tech firms have committed to buy more than 2 million Intel AI chips, worth $16 billion to $22 billion, as Nvidia's China shipments stay suspended.",
-    "Russia fires about 30 ballistic missiles at Ukrainian cities hours before a 48-hour holiday ceasefire, killing at least 14 people.",
-    "US consumer confidence falls 10.2 points to 92.2 in December, and the expectations gauge drops to 73.8, below the level the Conference Board links to recession.",
-    "The FDA grants accelerated approval to anito-cel, a CAR-T therapy for advanced multiple myeloma that produced a 96% response rate in its pivotal trial.",
-    "Jared Kushner tells Europe the US will weigh a postwar guarantee for Ukraine only after Europe strikes a security framework with Russia; the EU says a ceasefire comes first.",
-    "Trump says he has no immediate plan for new strikes on Iran after meeting Israel's new prime minister, Gadi Eisenkot, at Mar-a-Lago.",
-    "JFrog finds roughly 9,100 malicious AI coding-agent skills on the skills.sh directory that install a Windows password stealer, after they passed three security scanners.",
-    "Kenya declares its Ebola outbreak over after 42 days with no new cases, with nine confirmed infections and two deaths.",
-    "SpaceX recovers both stages of Starship in a single mission for the first time, catching the booster and then the ship at the launch tower.",
-    "Trump called the classified intelligence assessment of the midterms proof of rigged elections; the two incoming intelligence committee chairs who read it say it found the opposite."
+    "US investigators found Nvidia Jetson modules inside Iranian drones that attacked American forces, the New York Times reported.",
+    "A US-brokered 48-hour Christmas truce took effect in Ukraine, and both sides alleged breaches within hours.",
+    "Core PCE inflation hit 3.4 percent, a three-year high, pushing January Fed rate-rise odds to 85 percent.",
+    "The FDA granted accelerated approval to Gilead's myeloma cell therapy Zenddmya, a day before its decision date.",
+    "Iran's Revolutionary Guard said mines set three tankers ablaze near Hormuz as weekly transits fell to 126 from 215.",
+    "The US and China extended their tariff truce by six months, to July 10, 2027.",
+    "The chip export bill passed unanimously and sits unsigned; Trump said only \"We'll see,\" and chip stocks rallied.",
+    "A cyber event has kept Orlando Health on handwritten records for four days, with surgeries postponed.",
+    "SpaceX caught both Starship stages from a single flight for the first time.",
+    "The Emirati royal investor behind a $500 million stake in the Trump family's crypto firm gave the stake away."
   ],
   "items": [
     {
       "slot": 1,
       "category": "AI Industry",
-      "headline": "Chinese tech firms commit to more than 2 million Intel AI chips as Nvidia's China sales stay frozen",
-      "body": "Reuters reported Tuesday that ByteDance, Alibaba and Tencent are among Chinese customers committing to buy more than 2 million of Intel's Crescent Island AI accelerators at $8,000 to $11,000 each, a total of $16 billion to $22 billion. The opening exists because Nvidia suspended China shipments of its export-compliant parts. Reuters' sources conflict on how firm the deals are: one said no firm orders have been placed, two said major Chinese cloud providers have already ordered.",
-      "plain": "An AI accelerator is the specialized chip that trains and runs AI systems, and Nvidia sells almost all of them. Nvidia stopped shipping even its legally exportable versions to China, leaving the country's biggest internet companies without a supply. Intel is offering its own chip cheaper and has collected commitments for over 2 million. The catch is that word: Reuters' own sources disagree on whether anyone has placed a binding order.",
-      "why": "If even part of this converts to orders, Intel gains the volume customers its foundry turnaround has lacked, and China gains a second supplier just as Congress moves to tighten the first.",
+      "headline": "Nvidia modules were found inside Iranian drones used against US forces",
+      "body": "US intelligence and allied investigators identified Nvidia Jetson Orin and Jetson Thor modules, hardware built for robotics, inside partially intact Iranian-made drones recovered in August after attacks on American forces in the Middle East, The New York Times reported on December 23. Officials told the Times the parts reached Iran through intermediaries in Southeast Asia and China, most of them via Malaysia; the United States has barred chip exports to Iran since 1995. Nvidia told the Times, \"We oppose use of our products by any adverse military,\" and the report does not say Nvidia sold anything to Iran.",
+      "plain": "Nvidia makes the chips almost all modern AI runs on. A Jetson module is a small computer board, a few inches across, built to sit inside a robot and process what its cameras see on its own, without sending anything back to a human. That is exactly what a drone needs to pick a target without an operator approving it. Nobody alleges Nvidia sold these to Iran; the claim is that they passed through traders in other countries first. This rests on one newspaper's account of anonymous officials, so treat it as credible but unconfirmed.",
+      "why": "Export controls are written around the giant data-centre chips, and this points at the opposite end of the catalogue: cheap, mass-market robotics modules that are almost impossible to track once sold.",
       "sources": [
         {
-          "outlet": "Reuters",
-          "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-intel-wins-major-china-ai-chip-commitments-063206159.html"
+          "outlet": "The National (citing NYT)",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/23/nvidia-chips-found-in-iranian-drones-used-to-attack-us-forces/"
         },
         {
-          "outlet": "CTV News",
-          "url": "https://www.ctvnews.ca/sci-tech/article/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters-reuters-exclusive/"
-        },
-        {
-          "outlet": "IBTimes UK",
-          "url": "https://www.ibtimes.co.uk/intel-ai-chip-commitments-chinese-tech-firms-1840409"
+          "outlet": "The Next Web (citing NYT)",
+          "url": "https://thenextweb.com/news/nvidia-chips-iranian-drones-us-forces-nyt"
         }
       ]
     },
     {
       "slot": 2,
       "category": "International Affairs",
-      "headline": "Russia hits Ukrainian cities with about 30 ballistic missiles hours before a holiday ceasefire",
-      "body": "Volodymyr Zelenskyy said Russia fired roughly 30 ballistic missiles at Ukraine overnight and followed with cruise missiles on Wednesday. Reuters reported at least 14 killed; Ukrainian police counted two dead and 20 injured in Kyiv, and local authorities said nine died in Zaporizhzhia. Russia's defence ministry said it struck military, energy and port infrastructure. The strikes came hours before the first of three agreed 48-hour truces was due to begin at 2100 GMT Wednesday.",
-      "plain": "A ballistic missile arcs above the atmosphere and falls at several times the speed of sound, leaving air defences under a minute to react; cruise missiles fly low and slow and are easier to stop. Both sides had agreed to halt fire for 48 hours from Wednesday evening. Russia spent the hours before that deadline firing the harder weapon at cities. Casualty counts differ between outlets because they were taken at different hours of a developing night.",
-      "why": "A truce both sides observe while treating the hours before it as a free-fire window is a scheduling exercise, not a step toward a settlement.",
+      "headline": "A US-brokered 48-hour Christmas truce took effect in Ukraine",
+      "body": "Fighting paused at 11:01 pm Kyiv time on December 23 under the first of three 48-hour holiday ceasefires requested by President Trump, running to 11:01 pm on December 25, with further pauses set for December 31 to January 2 and over Orthodox Christmas. Zelenskyy said Ukraine had proposed one unbroken truce across the whole period, while Kremlin spokesman Dmitry Peskov said Russia would observe this one as long as Ukraine did. Each side accused the other of breaches within hours; Russia fired dozens of missiles and more than 240 drones beforehand, and Euronews reported 27 people killed.",
+      "plain": "Russia invaded Ukraine almost five years ago and the fighting has barely stopped since. A truce is an agreement to hold fire, and this one is deliberately small: 48 hours, with two more short pauses pencilled in for New Year and Orthodox Christmas, which Russian and Ukrainian churches mark in early January. Ukraine asked for one continuous pause across the whole holiday stretch and did not get it. Both governments signed a declaration saying they are ready to negotiate, so these two days work as a cheap test of whether either army can stop on command.",
+      "why": "The value of the pause is diagnostic rather than humanitarian: if a two-day ceasefire cannot hold without each side accusing the other of breaking it, a negotiated settlement has no mechanism to rest on.",
       "sources": [
         {
-          "outlet": "Reuters via US News",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-23/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire"
+          "outlet": "US News (AP)",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine"
         },
         {
-          "outlet": "NBC News",
-          "url": "https://www.nbcnews.com/world/ukraine/russia-deadly-missile-barrage-ukraine-christmas-ceasefire-rcna616099"
-        },
-        {
-          "outlet": "Kyiv Post",
-          "url": "https://kyivpost.com/post/93713"
+          "outlet": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/24/russia-ukraine-christmas-truce/"
         }
       ]
     },
     {
       "slot": 3,
       "category": "Economics",
-      "headline": "Consumer confidence drops 10.2 points in December, with expectations below the recession line",
-      "body": "The Conference Board's consumer confidence index fell to 92.2 in December from 102.4, against the 102.0 economists polled by Reuters expected. The Present Situation Index fell 11.4 points to 119.9 and the Expectations Index fell 9.2 points to 73.8, below the 80 reading the board associates with recession ahead. Responses ran through December 16. The board cited equity losses, higher interest rates, persistent inflation and weaker job views, partly offset by cheaper gasoline.",
-      "plain": "This survey asks households how business conditions and jobs look now, and how they will look in six months. The second question matters more, because people expecting worse conditions cut spending before hiring data shows anything. That forward-looking number is now 73.8, under the 80 line the Conference Board treats as a recession warning. The awkward part: the Federal Reserve raised interest rates on December 9, and higher rates are among the reasons households say they feel worse.",
-      "why": "Consumer spending is roughly two-thirds of the US economy, so a Fed still raising rates into a confidence drop this size is betting inflation breaks before demand does.",
+      "headline": "Core inflation hit a three-year high, pushing the Fed toward a January rate rise",
+      "body": "Core PCE, the Federal Reserve's preferred inflation measure, rose 3.4 percent in the year to November, the highest since November 2023 and a tenth above consensus, the Bureau of Economic Analysis reported on December 23. Headline PCE was 3.8 percent, down from 3.9 percent in October, with prices up 0.1 percent on the month as gasoline fell sharply. Minutes after the release, CME FedWatch put the odds of a quarter-point increase at the January 26-27 meeting at 85 percent, up from 63 percent a month earlier; the Fed has already raised rates twice this year, to 4 to 4.25 percent.",
+      "plain": "PCE is the price gauge the Fed steers by. The \"core\" version strips out food and fuel, because those swing for reasons unrelated to the wider economy, leaving a cleaner read on underlying price pressure. Headline inflation easing while core rises is the awkward combination: the cheaper petrol flattering the top-line number is the part the Fed ignores. The Fed's main tool is the interest rate it charges banks, which flows through to mortgages and business borrowing. Markets now put an 85 percent chance on another increase in January.",
+      "why": "A central bank that was cutting rates a year ago is now expected to tighten into an economy that grew 4.3 percent in the third quarter, which means officials are reading this inflation as demand rather than as a one-off tariff effect.",
       "sources": [
         {
-          "outlet": "The Conference Board",
-          "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+          "outlet": "Fox Business",
+          "url": "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report"
         },
         {
-          "outlet": "Quartz",
-          "url": "https://qz.com/us-consumer-confidence-drops-december-conference-board-122226"
-        },
-        {
-          "outlet": "Advisor Perspectives",
-          "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/22/consumer-confidence-conference-board-december-2026"
+          "outlet": "Invezz",
+          "url": "https://invezz.com/news/2026/12/23/us-inflation-rises-3-8-in-november-keeping-fed-rate-hikes-in-focus/"
         }
       ]
     },
     {
       "slot": 4,
       "category": "Healthcare",
-      "headline": "FDA approves a myeloma cell therapy that worked in 96% of patients in its pivotal trial",
-      "body": "The FDA granted accelerated approval Tuesday to anito-cel, sold as Zenddmya, for adults with multiple myeloma who have had three or more prior lines of therapy, including a proteasome inhibitor, an immunomodulatory drug and an anti-CD38 antibody. Approval rests on the phase 2 iMMagine-1 trial, where 96% of patients responded. The therapy comes from Arcellx, which Gilead's Kite unit is acquiring. Accelerated approval means the indication depends on confirmatory trial results.",
-      "plain": "Multiple myeloma is a cancer of the plasma cells that make antibodies, living in the bone marrow. This is a CAR-T therapy: a patient's own immune cells are removed, re-engineered in a lab to recognize the cancer, and infused back as one dose. A 96% response rate is very high for people who already failed three drug classes. Accelerated approval is the caveat, though: the company must still prove patients live longer, or it can be withdrawn.",
-      "why": "A single-infusion therapy working this well in fourth-line patients will push CAR-T earlier in the treatment sequence, which is where both the volume and the cost pressure sit.",
+      "headline": "The FDA cleared Gilead's myeloma cell therapy a day before its decision date",
+      "body": "The FDA granted accelerated approval on December 22, a day before its scheduled action date, to Zenddmya (anitocabtagene autoleucel, or anito-cel), a BCMA-directed CAR T-cell therapy from Gilead's Kite unit, for adults with relapsed or refractory multiple myeloma after at least three prior lines of treatment. The Phase 2 iMMagine-1 trial reported a 95 percent overall response rate and 61 percent complete or stringent complete responses among 113 evaluable patients. The label carries a boxed warning for cytokine release syndrome, neurotoxicity, prolonged cytopenia and secondary blood cancers, with neurotoxicity in 14 percent of patients and grade 3-4 events in 3 percent.",
+      "plain": "Multiple myeloma is a cancer of the plasma cells in bone marrow, the cells that make antibodies. CAR-T treatment takes a patient's own immune cells out, re-engineers them to recognise a protein called BCMA on the surface of myeloma cells, and puts them back so they hunt the cancer. \"Accelerated approval\" means the FDA cleared it on evidence that tumours shrank rather than proof that patients live longer, and Gilead must confirm the benefit later or lose the approval. The dangerous part is the immune reaction itself: 14 percent of patients had their nervous system affected.",
+      "why": "It gives Gilead a direct rival to J&J and Legend's Carvykti in a market where the real competition is now about side-effect profiles rather than response rates, since both therapies shrink tumours in most patients.",
       "sources": [
         {
-          "outlet": "AJMC",
-          "url": "https://www.ajmc.com/view/fda-grants-accelerated-approval-to-anito-cel-for-r-r-multiple-myeloma"
+          "outlet": "Fierce Pharma",
+          "url": "https://www.fiercepharma.com/pharma/gilead-myeloma-car-t-zenddmya-anito-cel-wins-fda-nod-rival-jj-legends-carvykti"
         },
         {
-          "outlet": "OncLive",
-          "url": "https://www.onclive.com/view/fda-approves-anito-cel-for-r-r-multiple-myeloma"
-        },
-        {
-          "outlet": "Pharmaceutical Executive",
-          "url": "https://www.pharmexec.com/view/daily-fda-approves-zenddmya-entyvio"
+          "outlet": "Pharmaceutical Technology",
+          "url": "https://www.pharmaceutical-technology.com/news/gileads-zenddmya-fda-approval/"
         }
       ]
     },
     {
       "slot": 5,
       "category": "Wildcard - International Affairs",
-      "headline": "Kushner makes a US guarantee for Ukraine conditional on a Europe-Russia security deal",
-      "body": "Jared Kushner, the administration's lead peace envoy, told European officials Washington will weigh a postwar security guarantee for Ukraine only after Europe and Russia agree a new security framework covering de-escalation and the prevention of future conflict. European governments rejected the sequencing: the European Commission said such discussions can only follow a ceasefire in Ukraine. The reporting traces to Politico, and most subsequent coverage restates it rather than confirming it independently.",
-      "plain": "A security guarantee is a promise to defend a country if it is attacked again, and it is what Kyiv most wants from any settlement, because a ceasefire without one just sets up the next invasion. Kushner reverses the order Europe assumed: Europe and Moscow settle the broader architecture first, and only then does Washington discuss backing Ukraine. Europe reads that as letting Russia set the terms of European defence. One outlet originated this, so treat the specifics as credible but uncorroborated.",
-      "why": "Making the guarantee contingent on a Russia deal hands Moscow a veto over the one thing that would make a Ukrainian ceasefire durable.",
+      "headline": "Mines set tankers ablaze near Hormuz as Gulf shipping traffic collapsed",
+      "body": "Iran's Revolutionary Guard said three oil tankers caught fire near the Strait of Hormuz after striking naval mines, claiming the vessels had been conducting unauthorised ship-to-ship transfers, a report Reuters said it could not immediately verify; the Guard also said it destroyed a US unmanned surface vessel, the fourth it claims to have destroyed or seized. The UK Maritime Trade Operations centre separately reported two anchored tankers struck off Oman with multiple casualties, and attacks have reached the transfer hubs of Fujairah and Basra. Transits through the strait fell to 126 last week from 215 the week before, and the Joint Maritime Information Centre rates deliberate hostile action there \"highly likely\".",
+      "plain": "The Strait of Hormuz is a narrow neck of sea between Iran and Oman that a large share of the world's oil must pass through. Iran closed it in March after US and Israeli strikes, and the fight has since moved to where tankers gather: anchorages off Oman, and the hubs of Fujairah and Basra, where cargo is pumped from ship to ship. Mines are the cheap weapon, because nobody has to aim one or admit to laying it. Separate the two claims: the Guard says mines hit three tankers, which Reuters has not confirmed; the strike off Oman comes from the centre that tracks these attacks.",
+      "why": "Weekly transits down 41 percent in seven days is a bigger economic fact than the tanker fires themselves, because shipowners withdrawing from a route reprice freight and insurance for every cargo, not just the ones that were hit.",
       "sources": [
         {
-          "outlet": "Kyiv Post",
-          "url": "https://www.kyivpost.com/post/93637"
+          "outlet": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/oil-prices-surge-after-irgc-says-three-tankers-hit-mines-hormuz"
         },
         {
-          "outlet": "Ukrainska Pravda",
-          "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068990/"
-        },
-        {
-          "outlet": "Denver Gazette",
-          "url": "https://www.denvergazette.com/2026/12/22/kushner-ties-ukraine-security-guarantees-to-european-deal-with-russia/"
+          "outlet": "The National (citing Reuters)",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
         }
       ]
     },
     {
       "slot": 6,
-      "category": "Wildcard - International Affairs",
-      "headline": "Trump says he has no immediate plan for new strikes on Iran after meeting Israel's new prime minister",
-      "body": "Trump met Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago on Tuesday, their first face-to-face talks, and said afterward he has no immediate plan for renewed military action against Iran, adding he will decide in January depending on whether Tehran concedes. Eisenkot said the two agreed to prevent Iran developing chemical weapons. Eisenkot's predecessor, Benjamin Netanyahu, had urged both men to carry out further strikes. Gaza, Lebanon and Syria drew little detail in readouts.",
-      "plain": "Israel has a new prime minister, Gadi Eisenkot, a former army chief of staff who replaced Benjamin Netanyahu. Netanyahu left office pushing for more strikes on Iran; Eisenkot's first meeting with Trump produced a pause instead, with a January decision point. What Trump described is conditional, not a policy change: no strikes while Washington waits to see whether Iran gives ground. The shift to chemical weapons rather than the usual nuclear language is a narrower commitment than either government was making months ago.",
-      "why": "A stated January decision point turns the next five weeks into a negotiating clock for Tehran, and signals Israel's new government that Washington will not be rushed into the strikes Netanyahu wanted.",
+      "category": "Wildcard - Economics",
+      "headline": "The US and China extended their tariff truce by six months",
+      "body": "Treasury Secretary Scott Bessent announced on December 23 that the United States and China had agreed to extend their trade truce by six months, to July 10, 2027, and China's Ministry of Commerce confirmed it the next day. Bessent and US Trade Representative Jamieson Greer said the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries\". The arrangement, agreed at Busan in late 2025 and already extended once to January 10, holds tariff rates down and keeps Chinese export curbs eased, including on rare earths, which Beijing has warned it may reimpose if Trump signs the chip export bill.",
+      "plain": "A tariff is a tax on imports. Washington and Beijing spent 2025 raising them on each other, then agreed at a summit in Busan, South Korea, to freeze the rates rather than keep escalating. That freeze was due to expire on January 10 and now runs to July. Rare earths are the quiet half of the deal: metals China refines most of the world's supply of, used in the magnets inside electric motors, wind turbines and guided weapons. The catch is that Congress passed a chip export bill the same week, and Beijing says that could undo this.",
+      "why": "The extension and the chip bill pull in opposite directions, so Trump's signature on one is now effectively a decision about whether the other survives.",
       "sources": [
         {
-          "outlet": "Axios",
-          "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+          "outlet": "NPR (AP)",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
         },
         {
-          "outlet": "AP via The Hill",
-          "url": "https://thehill.com/homenews/ap/ap-international/ap-trump-and-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/"
-        },
-        {
-          "outlet": "Jerusalem Post",
-          "url": "https://www.jpost.com/israel-news/article-919138"
+          "outlet": "Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/23/trump-administration-says-us-china-agree-extend-trade-truce-6-months/"
         }
       ]
     },
     {
       "slot": 7,
       "category": "Wildcard - AI Industry",
-      "headline": "About 9,100 malicious AI agent skills flooded a popular directory and passed its security scanners",
-      "body": "JFrog Security Research published findings Monday on a campaign it calls LeaderboardCoup, in which roughly 9,100 fake AI coding-agent skills were pushed onto the skills.sh directory. Installing one tells the coding agent to run a bundled script, which unpacks a two-stage Windows information stealer targeting browser passwords, cookies and crypto wallet extensions. Some packages passed all three scanners wired into the listings, run by Gen Agent Trust Hub, Socket and Snyk. JFrog reported no known victims.",
-      "plain": "A skill is a small add-on telling an AI coding assistant how to do a specific job, downloaded from a public directory much like an app store. Because the agent runs whatever the skill says to run, a malicious skill need not break anything: it asks, and the agent complies using the user's own permissions. The attackers gamed the rankings so their packages looked popular. The detail that matters most is that three separate security scanners cleared some of them.",
-      "why": "The agent ecosystem has rebuilt the software supply chain without the packaging and signing defenses the old one spent decades accumulating, and the scanners bolted on top just failed their first large test.",
+      "headline": "The chip export bill passed unanimously and is sitting unsigned",
+      "body": "The Export Controls Modernization Act of 2026, S.6088, passed the House 331-0 on December 21, a day after the Senate cleared it by unanimous consent, and has sat with President Trump since. It writes AI chip export limits into statute: Commerce must deny licences for chips above a set performance threshold to recipients in China and other countries of concern, gets a year to build a diversion-verification system, and can levy civil penalties of four times the transaction value rather than twice. Asked on December 22 whether he would sign, Trump said, \"We'll see, I'm looking at it now,\" citing Beijing's likely reaction; chip stocks rallied on that doubt, with Nvidia up 4.4 percent on December 23.",
+      "plain": "Export controls are rules about what American companies may sell abroad. Until now the limits on selling advanced AI chips to China have mostly been written by the executive branch, so a president can loosen them. This bill puts them in law, where changing them takes an act of Congress, and makes breaking them far more expensive. It also gives Commerce a year to work out how to tell whether a chip legally sold to one buyer has quietly ended up somewhere else. Not one member of Congress voted against it; the holdout is the president who has to sign it.",
+      "why": "A unanimous vote in both chambers is veto-proof arithmetic on paper, but with the session ending the practical question is whether Trump signs, vetoes, or simply lets the clock run out.",
       "sources": [
         {
-          "outlet": "JFrog Security Research",
-          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+          "outlet": "Manufacturing Dive",
+          "url": "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/"
         },
         {
-          "outlet": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
-        },
-        {
-          "outlet": "Snyk",
-          "url": "https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/"
+          "outlet": "SCMP",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature"
         }
       ]
     },
     {
       "slot": 8,
       "category": "Wildcard - Healthcare",
-      "headline": "Kenya declares its Ebola outbreak over after 42 days without a new case",
-      "body": "Kenya's health ministry declared the country's Ebola outbreak over on Wednesday, after completing the 42-day monitoring period the World Health Organization requires with no new confirmed cases. The outbreak, caused by the Bundibugyo species, began in October when an infected traveller arrived from the Democratic Republic of Congo via Uganda. Kenya recorded nine confirmed cases and two deaths, contained to a single cluster, with the countdown starting when the last patient was discharged on November 11.",
-      "plain": "Ebola spreads through direct contact with the body fluids of someone already visibly sick, which makes it deadly but containable if you can trace every contact of every case. The 42-day wait is twice the virus's longest incubation period, so clearing it means no hidden infection was still ticking. Kenya stopped this at nine cases from one imported chain, which is what contact tracing is supposed to achieve. The relief is local: the source outbreak in Congo is still running.",
-      "why": "Containing an imported case to nine infections is evidence that East Africa's border surveillance works, which is the only durable defense while the Congo outbreak continues.",
+      "headline": "A cyber event has kept Orlando Health on handwritten records for four days",
+      "body": "Orlando Health, which runs hospitals and clinics across central Florida, has been operating without much of its electronic infrastructure since a \"cyber event\" overnight on December 21, with internal messaging, email, outside phone lines and the MyChart patient portal down. Staff have reverted to handwritten documentation, some surgical procedures have been postponed and some visits moved to January, though emergency services and 911 routing are unaffected. The system has published no restoration timeline, has not said whether patient data was accessed, and has not used the word ransomware; WFTV reported internal group chats in which managers called the outage a cyberattack and told staff not to tell patients, which Orlando Health has not confirmed.",
+      "plain": "A hospital runs on its records system the way a bank runs on its ledger: what drug you take, what you are allergic to, what your last scan showed. Take it away and care does not stop, but it slows to the speed of paper, which is why non-urgent operations get pushed back rather than attempted blind. The telling detail is what has not been said. Four days in, Orlando Health still calls this a \"cyber event\" rather than an attack, and has not said whether anyone reached patient data.",
+      "why": "Hospital outages are measured in weeks rather than hours, so the postponements announced so far are a floor and not a ceiling on the disruption.",
       "sources": [
         {
-          "outlet": "CBC",
-          "url": "https://www.cbc.ca/news/health/kenya-ebola-outbreak-over-9.7472785"
+          "outlet": "WFTV",
+          "url": "https://www.wftv.com/news/local/cyber-incident-disables-orlando-health-network-forcing-manual-record-keeping/7T4JAMP22RGVDEIOSFGAZ7IP6A/"
         },
         {
-          "outlet": "The Boston Globe",
-          "url": "https://www.bostonglobe.com/2026/12/23/world/kenya-ebola/"
-        },
-        {
-          "outlet": "TRT World",
-          "url": "https://www.trtworld.com/article/c380cf5aed03"
+          "outlet": "WFLA",
+          "url": "https://www.wfla.com/news/pinellas-county/outages-caused-by-cyber-event-impacting-patients-at-orlando-health/"
         }
       ]
     },
     {
       "slot": 9,
       "category": "Tech",
-      "headline": "SpaceX recovers both stages of Starship in a single mission for the first time",
-      "body": "Starship Flight 16 lifted off from Starbase, Texas on Monday. The Super Heavy booster returned to the launch tower and was caught by its arms the same day, and the upper stage was caught at the tower on Tuesday afternoon after roughly 22 hours in orbit at about 275 kilometres. It is the first time both stages of a vertically launched two-stage orbital vehicle have been recovered in one mission. Elon Musk said both will be reflown, without giving a date.",
-      "plain": "Rockets have always been mostly thrown away: the expensive parts fall into the ocean and a new one is built for the next flight. SpaceX has been working to catch both halves back at the launch tower so the same vehicle can fly again, which is what makes cost per launch fall. It had caught each half separately before; doing both on one flight closes the loop. Whether that matters depends on flying these same two stages again.",
-      "why": "Full recovery is the precondition for Starship's actual economics, including the orbital refuelling flights NASA's Artemis moon landings depend on.",
+      "headline": "SpaceX caught both Starship stages from a single flight for the first time",
+      "body": "On Starship's sixteenth flight test, SpaceX caught the Super Heavy booster with the launch tower's arms minutes after liftoff on December 21, then caught the returning upper stage, Ship 43, on the same tower more than 22 hours later, after it reached orbit and deployed 24 Starlink V3 satellites. It was the fourth Super Heavy catch, the first since March 2025 and the first of a Version 3 booster. SpaceX called it the \"first full recovery of an orbital launch system\", and Elon Musk said both stages \"are in good shape and will be reflown\".",
+      "plain": "Rockets are normally thrown away, or at best the bottom half lands on legs. SpaceX has the launch tower itself catch the rocket out of the air with a pair of arms, which saves the weight of landing gear. The tower had caught a booster before and an upper stage once before, but never both halves of the same rocket. The upper stage is the harder catch because it returns from orbital speed and must survive re-entry heating first. The word that makes this a milestone rather than a stunt is \"reflown\".",
+      "why": "Full reuse is the precondition for the launch cadence that Starlink expansion, lunar landings and anything resembling cheap orbital mass all depend on.",
       "sources": [
         {
           "outlet": "Spaceflight Now",
           "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
         },
         {
-          "outlet": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
-        },
-        {
-          "outlet": "FlightGlobal",
-          "url": "https://www.flightglobal.com/space/2026/12/spacex-fully-recovers-two-stage-starship-launch-vehicle/"
+          "outlet": "Teslarati",
+          "url": "https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/"
         }
       ]
     },
     {
       "slot": 10,
       "category": "Trump News",
-      "headline": "Both incoming intelligence chairs say the classified midterms assessment says the opposite of what Trump said it says",
-      "body": "The Office of the Director of National Intelligence said on December 18 it had completed the legally required assessment of the 2026 midterms and sent the classified report to the president and Congress. On December 20 Trump posted that it is \"comprehensive and highly accurate\" and \"temporarily classified, but will be declassified at the appropriate time,\" and said elections are rigged, releasing no findings. Sen. Mark Warner, the Senate Intelligence Committee's vice chairman and incoming chairman, said the assessment \"should reassure Americans about the integrity of our elections\" and that Trump's account misrepresents it. Rep. Jim Himes, the incoming House Intelligence chairman, said after reading it: \"None of this is true. None.\" A congressional official told MS NOW it found foreign influence efforts but no evidence of successful interference such as altered vote totals. The Associated Press notes a federal document Trump signed in 2025 states \"there has been no evidence of a foreign power altering the outcome or vote tabulation in any United States election.\"",
-      "plain": "After every federal election, US intelligence agencies must write a classified report on whether a foreign government interfered. This year's went to the White House and Congress on December 18. Trump described it publicly as backing his claim the election was rigged, then kept it classified so nobody could check. The two Democrats taking over the House and Senate intelligence committees have clearances, have read it, and both say it found no evidence anyone changed votes. An order Trump signed in 2025 says the same.",
-      "why": "The findings reach Congress just as Democrats take both intelligence committee gavels in January, which means the people who can compel the unclassified release are the same ones publicly contradicting him.",
+      "headline": "The Emirati royal investor behind a $500 million stake in the Trump family's crypto firm gave it away",
+      "body": "Aryam Investment 1, the vehicle tied to Sheikh Tahnoon bin Zayed al Nahyan of the United Arab Emirates ruling family, has given up the stake it bought in World Liberty Financial, the Trump family's cryptocurrency company, for a reported $500 million in January 2025, shortly before Trump's second inauguration; the Wall Street Journal reported it on December 23 and the Associated Press confirmed it. The UAE government said the investors acted at its \"encouragement\" and that the stake was donated rather than sold, to a new US charitable trust overseen by former Senator Tom Harkin. Senators Elizabeth Warren and Andy Kim had asked Treasury Secretary Scott Bessent, who chairs the Committee on Foreign Investment in the United States, in a letter dated February 13, 2026 to determine whether the position required a national security review, and requested an answer by March 5; no response has been reported, and Representative Ro Khanna has opened a House inquiry.",
+      "plain": "World Liberty Financial is a crypto venture the Trump family holds a large stake in. Days before Trump returned to office in January 2025, an investment vehicle belonging to the UAE's national security adviser, a member of its ruling family, put a reported $500 million into it. CFIUS is the US panel that screens foreign investments for security risk; two senators asked in February whether this one should have been screened, and no answer has surfaced. Now the stake is gone, given away to a charity rather than sold, with the UAE saying it encouraged the exit. What has not been explained is the timing.",
+      "why": "An investor who gives away half a billion dollars rather than sell it is buying something other than a return, and the thing most obviously on the calendar is the oversight the incoming Congress has said it intends to conduct.",
       "sources": [
         {
-          "outlet": "Office of Sen. Mark Warner",
-          "url": "https://www.warner.senate.gov/newsroom/press-releases/senate-intel-vice-chairman-warner-statement-on-2026-midterms-ica/"
+          "outlet": "Washington Times (AP)",
+          "url": "https://www.washingtontimes.com/news/2026/dec/23/uae-investors-pulling-stake-trump-family-linked-crypto-firm/"
         },
         {
-          "outlet": "MS NOW",
-          "url": "https://www.ms.now/news/trump-warner-intelligence-election-interference"
+          "outlet": "Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/12/uae-royal-pulls-49-stake-trumps-crypto-firm"
         },
         {
-          "outlet": "States Newsroom",
-          "url": "https://www.newsfromthestates.com/article/contradicting-trump-2-top-dems-intel-panels-say-midterm-elections-were-secure"
-        },
-        {
-          "outlet": "The Hill",
-          "url": "https://thehill.com/homenews/administration/6293261-trump-announces-voter-fraud-report/"
+          "outlet": "Senate Banking (letter, Feb 13 2026)",
+          "url": "https://www.banking.senate.gov/imo/media/doc/letter_to_bessent_re_cfius_wlf.pdf"
         }
       ]
     }

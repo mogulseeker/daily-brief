@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-24",
+  "dateLabel": "Thursday, December 24, 2026",
+  "generated": "2026-12-24T13:04:44Z",
+  "tldr": [
+    "US investigators found Nvidia Jetson modules inside Iranian drones that attacked American forces, the New York Times reported.",
+    "A US-brokered 48-hour Christmas truce took effect in Ukraine, and both sides alleged breaches within hours.",
+    "Core PCE inflation hit 3.4 percent, a three-year high, pushing January Fed rate-rise odds to 85 percent.",
+    "The FDA granted accelerated approval to Gilead's myeloma cell therapy Zenddmya, a day before its decision date.",
+    "Iran's Revolutionary Guard said mines set three tankers ablaze near Hormuz as weekly transits fell to 126 from 215.",
+    "The US and China extended their tariff truce by six months, to July 10, 2027.",
+    "The chip export bill passed unanimously and sits unsigned; Trump said only \"We'll see,\" and chip stocks rallied.",
+    "A cyber event has kept Orlando Health on handwritten records for four days, with surgeries postponed.",
+    "SpaceX caught both Starship stages from a single flight for the first time.",
+    "The Emirati royal investor behind a $500 million stake in the Trump family's crypto firm gave the stake away."
+  ],
+  "items": [
+    {
+      "slot": 1,
+      "category": "AI Industry",
+      "headline": "Nvidia modules were found inside Iranian drones used against US forces",
+      "body": "US intelligence and allied investigators identified Nvidia Jetson Orin and Jetson Thor modules, hardware built for robotics, inside partially intact Iranian-made drones recovered in August after attacks on American forces in the Middle East, The New York Times reported on December 23. Officials told the Times the parts reached Iran through intermediaries in Southeast Asia and China, most of them via Malaysia; the United States has barred chip exports to Iran since 1995. Nvidia told the Times, \"We oppose use of our products by any adverse military,\" and the report does not say Nvidia sold anything to Iran.",
+      "plain": "Nvidia makes the chips almost all modern AI runs on. A Jetson module is a small computer board, a few inches across, built to sit inside a robot and process what its cameras see on its own, without sending anything back to a human. That is exactly what a drone needs to pick a target without an operator approving it. Nobody alleges Nvidia sold these to Iran; the claim is that they passed through traders in other countries first. This rests on one newspaper's account of anonymous officials, so treat it as credible but unconfirmed.",
+      "why": "Export controls are written around the giant data-centre chips, and this points at the opposite end of the catalogue: cheap, mass-market robotics modules that are almost impossible to track once sold.",
+      "sources": [
+        {
+          "outlet": "The National (citing NYT)",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/23/nvidia-chips-found-in-iranian-drones-used-to-attack-us-forces/"
+        },
+        {
+          "outlet": "The Next Web (citing NYT)",
+          "url": "https://thenextweb.com/news/nvidia-chips-iranian-drones-us-forces-nyt"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "category": "International Affairs",
+      "headline": "A US-brokered 48-hour Christmas truce took effect in Ukraine",
+      "body": "Fighting paused at 11:01 pm Kyiv time on December 23 under the first of three 48-hour holiday ceasefires requested by President Trump, running to 11:01 pm on December 25, with further pauses set for December 31 to January 2 and over Orthodox Christmas. Zelenskyy said Ukraine had proposed one unbroken truce across the whole period, while Kremlin spokesman Dmitry Peskov said Russia would observe this one as long as Ukraine did. Each side accused the other of breaches within hours; Russia fired dozens of missiles and more than 240 drones beforehand, and Euronews reported 27 people killed.",
+      "plain": "Russia invaded Ukraine almost five years ago and the fighting has barely stopped since. A truce is an agreement to hold fire, and this one is deliberately small: 48 hours, with two more short pauses pencilled in for New Year and Orthodox Christmas, which Russian and Ukrainian churches mark in early January. Ukraine asked for one continuous pause across the whole holiday stretch and did not get it. Both governments signed a declaration saying they are ready to negotiate, so these two days work as a cheap test of whether either army can stop on command.",
+      "why": "The value of the pause is diagnostic rather than humanitarian: if a two-day ceasefire cannot hold without each side accusing the other of breaking it, a negotiated settlement has no mechanism to rest on.",
+      "sources": [
+        {
+          "outlet": "US News (AP)",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine"
+        },
+        {
+          "outlet": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/24/russia-ukraine-christmas-truce/"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "category": "Economics",
+      "headline": "Core inflation hit a three-year high, pushing the Fed toward a January rate rise",
+      "body": "Core PCE, the Federal Reserve's preferred inflation measure, rose 3.4 percent in the year to November, the highest since November 2023 and a tenth above consensus, the Bureau of Economic Analysis reported on December 23. Headline PCE was 3.8 percent, down from 3.9 percent in October, with prices up 0.1 percent on the month as gasoline fell sharply. Minutes after the release, CME FedWatch put the odds of a quarter-point increase at the January 26-27 meeting at 85 percent, up from 63 percent a month earlier; the Fed has already raised rates twice this year, to 4 to 4.25 percent.",
+      "plain": "PCE is the price gauge the Fed steers by. The \"core\" version strips out food and fuel, because those swing for reasons unrelated to the wider economy, leaving a cleaner read on underlying price pressure. Headline inflation easing while core rises is the awkward combination: the cheaper petrol flattering the top-line number is the part the Fed ignores. The Fed's main tool is the interest rate it charges banks, which flows through to mortgages and business borrowing. Markets now put an 85 percent chance on another increase in January.",
+      "why": "A central bank that was cutting rates a year ago is now expected to tighten into an economy that grew 4.3 percent in the third quarter, which means officials are reading this inflation as demand rather than as a one-off tariff effect.",
+      "sources": [
+        {
+          "outlet": "Fox Business",
+          "url": "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report"
+        },
+        {
+          "outlet": "Invezz",
+          "url": "https://invezz.com/news/2026/12/23/us-inflation-rises-3-8-in-november-keeping-fed-rate-hikes-in-focus/"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "category": "Healthcare",
+      "headline": "The FDA cleared Gilead's myeloma cell therapy a day before its decision date",
+      "body": "The FDA granted accelerated approval on December 22, a day before its scheduled action date, to Zenddmya (anitocabtagene autoleucel, or anito-cel), a BCMA-directed CAR T-cell therapy from Gilead's Kite unit, for adults with relapsed or refractory multiple myeloma after at least three prior lines of treatment. The Phase 2 iMMagine-1 trial reported a 95 percent overall response rate and 61 percent complete or stringent complete responses among 113 evaluable patients. The label carries a boxed warning for cytokine release syndrome, neurotoxicity, prolonged cytopenia and secondary blood cancers, with neurotoxicity in 14 percent of patients and grade 3-4 events in 3 percent.",
+      "plain": "Multiple myeloma is a cancer of the plasma cells in bone marrow, the cells that make antibodies. CAR-T treatment takes a patient's own immune cells out, re-engineers them to recognise a protein called BCMA on the surface of myeloma cells, and puts them back so they hunt the cancer. \"Accelerated approval\" means the FDA cleared it on evidence that tumours shrank rather than proof that patients live longer, and Gilead must confirm the benefit later or lose the approval. The dangerous part is the immune reaction itself: 14 percent of patients had their nervous system affected.",
+      "why": "It gives Gilead a direct rival to J&J and Legend's Carvykti in a market where the real competition is now about side-effect profiles rather than response rates, since both therapies shrink tumours in most patients.",
+      "sources": [
+        {
+          "outlet": "Fierce Pharma",
+          "url": "https://www.fiercepharma.com/pharma/gilead-myeloma-car-t-zenddmya-anito-cel-wins-fda-nod-rival-jj-legends-carvykti"
+        },
+        {
+          "outlet": "Pharmaceutical Technology",
+          "url": "https://www.pharmaceutical-technology.com/news/gileads-zenddmya-fda-approval/"
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "category": "Wildcard - International Affairs",
+      "headline": "Mines set tankers ablaze near Hormuz as Gulf shipping traffic collapsed",
+      "body": "Iran's Revolutionary Guard said three oil tankers caught fire near the Strait of Hormuz after striking naval mines, claiming the vessels had been conducting unauthorised ship-to-ship transfers, a report Reuters said it could not immediately verify; the Guard also said it destroyed a US unmanned surface vessel, the fourth it claims to have destroyed or seized. The UK Maritime Trade Operations centre separately reported two anchored tankers struck off Oman with multiple casualties, and attacks have reached the transfer hubs of Fujairah and Basra. Transits through the strait fell to 126 last week from 215 the week before, and the Joint Maritime Information Centre rates deliberate hostile action there \"highly likely\".",
+      "plain": "The Strait of Hormuz is a narrow neck of sea between Iran and Oman that a large share of the world's oil must pass through. Iran closed it in March after US and Israeli strikes, and the fight has since moved to where tankers gather: anchorages off Oman, and the hubs of Fujairah and Basra, where cargo is pumped from ship to ship. Mines are the cheap weapon, because nobody has to aim one or admit to laying it. Separate the two claims: the Guard says mines hit three tankers, which Reuters has not confirmed; the strike off Oman comes from the centre that tracks these attacks.",
+      "why": "Weekly transits down 41 percent in seven days is a bigger economic fact than the tanker fires themselves, because shipowners withdrawing from a route reprice freight and insurance for every cargo, not just the ones that were hit.",
+      "sources": [
+        {
+          "outlet": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/oil-prices-surge-after-irgc-says-three-tankers-hit-mines-hormuz"
+        },
+        {
+          "outlet": "The National (citing Reuters)",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+        }
+      ]
+    },
+    {
+      "slot": 6,
+      "category": "Wildcard - Economics",
+      "headline": "The US and China extended their tariff truce by six months",
+      "body": "Treasury Secretary Scott Bessent announced on December 23 that the United States and China had agreed to extend their trade truce by six months, to July 10, 2027, and China's Ministry of Commerce confirmed it the next day. Bessent and US Trade Representative Jamieson Greer said the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries\". The arrangement, agreed at Busan in late 2025 and already extended once to January 10, holds tariff rates down and keeps Chinese export curbs eased, including on rare earths, which Beijing has warned it may reimpose if Trump signs the chip export bill.",
+      "plain": "A tariff is a tax on imports. Washington and Beijing spent 2025 raising them on each other, then agreed at a summit in Busan, South Korea, to freeze the rates rather than keep escalating. That freeze was due to expire on January 10 and now runs to July. Rare earths are the quiet half of the deal: metals China refines most of the world's supply of, used in the magnets inside electric motors, wind turbines and guided weapons. The catch is that Congress passed a chip export bill the same week, and Beijing says that could undo this.",
+      "why": "The extension and the chip bill pull in opposite directions, so Trump's signature on one is now effectively a decision about whether the other survives.",
+      "sources": [
+        {
+          "outlet": "NPR (AP)",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+        },
+        {
+          "outlet": "Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/23/trump-administration-says-us-china-agree-extend-trade-truce-6-months/"
+        }
+      ]
+    },
+    {
+      "slot": 7,
+      "category": "Wildcard - AI Industry",
+      "headline": "The chip export bill passed unanimously and is sitting unsigned",
+      "body": "The Export Controls Modernization Act of 2026, S.6088, passed the House 331-0 on December 21, a day after the Senate cleared it by unanimous consent, and has sat with President Trump since. It writes AI chip export limits into statute: Commerce must deny licences for chips above a set performance threshold to recipients in China and other countries of concern, gets a year to build a diversion-verification system, and can levy civil penalties of four times the transaction value rather than twice. Asked on December 22 whether he would sign, Trump said, \"We'll see, I'm looking at it now,\" citing Beijing's likely reaction; chip stocks rallied on that doubt, with Nvidia up 4.4 percent on December 23.",
+      "plain": "Export controls are rules about what American companies may sell abroad. Until now the limits on selling advanced AI chips to China have mostly been written by the executive branch, so a president can loosen them. This bill puts them in law, where changing them takes an act of Congress, and makes breaking them far more expensive. It also gives Commerce a year to work out how to tell whether a chip legally sold to one buyer has quietly ended up somewhere else. Not one member of Congress voted against it; the holdout is the president who has to sign it.",
+      "why": "A unanimous vote in both chambers is veto-proof arithmetic on paper, but with the session ending the practical question is whether Trump signs, vetoes, or simply lets the clock run out.",
+      "sources": [
+        {
+          "outlet": "Manufacturing Dive",
+          "url": "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/"
+        },
+        {
+          "outlet": "SCMP",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature"
+        }
+      ]
+    },
+    {
+      "slot": 8,
+      "category": "Wildcard - Healthcare",
+      "headline": "A cyber event has kept Orlando Health on handwritten records for four days",
+      "body": "Orlando Health, which runs hospitals and clinics across central Florida, has been operating without much of its electronic infrastructure since a \"cyber event\" overnight on December 21, with internal messaging, email, outside phone lines and the MyChart patient portal down. Staff have reverted to handwritten documentation, some surgical procedures have been postponed and some visits moved to January, though emergency services and 911 routing are unaffected. The system has published no restoration timeline, has not said whether patient data was accessed, and has not used the word ransomware; WFTV reported internal group chats in which managers called the outage a cyberattack and told staff not to tell patients, which Orlando Health has not confirmed.",
+      "plain": "A hospital runs on its records system the way a bank runs on its ledger: what drug you take, what you are allergic to, what your last scan showed. Take it away and care does not stop, but it slows to the speed of paper, which is why non-urgent operations get pushed back rather than attempted blind. The telling detail is what has not been said. Four days in, Orlando Health still calls this a \"cyber event\" rather than an attack, and has not said whether anyone reached patient data.",
+      "why": "Hospital outages are measured in weeks rather than hours, so the postponements announced so far are a floor and not a ceiling on the disruption.",
+      "sources": [
+        {
+          "outlet": "WFTV",
+          "url": "https://www.wftv.com/news/local/cyber-incident-disables-orlando-health-network-forcing-manual-record-keeping/7T4JAMP22RGVDEIOSFGAZ7IP6A/"
+        },
+        {
+          "outlet": "WFLA",
+          "url": "https://www.wfla.com/news/pinellas-county/outages-caused-by-cyber-event-impacting-patients-at-orlando-health/"
+        }
+      ]
+    },
+    {
+      "slot": 9,
+      "category": "Tech",
+      "headline": "SpaceX caught both Starship stages from a single flight for the first time",
+      "body": "On Starship's sixteenth flight test, SpaceX caught the Super Heavy booster with the launch tower's arms minutes after liftoff on December 21, then caught the returning upper stage, Ship 43, on the same tower more than 22 hours later, after it reached orbit and deployed 24 Starlink V3 satellites. It was the fourth Super Heavy catch, the first since March 2025 and the first of a Version 3 booster. SpaceX called it the \"first full recovery of an orbital launch system\", and Elon Musk said both stages \"are in good shape and will be reflown\".",
+      "plain": "Rockets are normally thrown away, or at best the bottom half lands on legs. SpaceX has the launch tower itself catch the rocket out of the air with a pair of arms, which saves the weight of landing gear. The tower had caught a booster before and an upper stage once before, but never both halves of the same rocket. The upper stage is the harder catch because it returns from orbital speed and must survive re-entry heating first. The word that makes this a milestone rather than a stunt is \"reflown\".",
+      "why": "Full reuse is the precondition for the launch cadence that Starlink expansion, lunar landings and anything resembling cheap orbital mass all depend on.",
+      "sources": [
+        {
+          "outlet": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
+        },
+        {
+          "outlet": "Teslarati",
+          "url": "https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/"
+        }
+      ]
+    },
+    {
+      "slot": 10,
+      "category": "Trump News",
+      "headline": "The Emirati royal investor behind a $500 million stake in the Trump family's crypto firm gave it away",
+      "body": "Aryam Investment 1, the vehicle tied to Sheikh Tahnoon bin Zayed al Nahyan of the United Arab Emirates ruling family, has given up the stake it bought in World Liberty Financial, the Trump family's cryptocurrency company, for a reported $500 million in January 2025, shortly before Trump's second inauguration; the Wall Street Journal reported it on December 23 and the Associated Press confirmed it. The UAE government said the investors acted at its \"encouragement\" and that the stake was donated rather than sold, to a new US charitable trust overseen by former Senator Tom Harkin. Senators Elizabeth Warren and Andy Kim had asked Treasury Secretary Scott Bessent, who chairs the Committee on Foreign Investment in the United States, in a letter dated February 13, 2026 to determine whether the position required a national security review, and requested an answer by March 5; no response has been reported, and Representative Ro Khanna has opened a House inquiry.",
+      "plain": "World Liberty Financial is a crypto venture the Trump family holds a large stake in. Days before Trump returned to office in January 2025, an investment vehicle belonging to the UAE's national security adviser, a member of its ruling family, put a reported $500 million into it. CFIUS is the US panel that screens foreign investments for security risk; two senators asked in February whether this one should have been screened, and no answer has surfaced. Now the stake is gone, given away to a charity rather than sold, with the UAE saying it encouraged the exit. What has not been explained is the timing.",
+      "why": "An investor who gives away half a billion dollars rather than sell it is buying something other than a return, and the thing most obviously on the calendar is the oversight the incoming Congress has said it intends to conduct.",
+      "sources": [
+        {
+          "outlet": "Washington Times (AP)",
+          "url": "https://www.washingtontimes.com/news/2026/dec/23/uae-investors-pulling-stake-trump-family-linked-crypto-firm/"
+        },
+        {
+          "outlet": "Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/12/uae-royal-pulls-49-stake-trumps-crypto-firm"
+        },
+        {
+          "outlet": "Senate Banking (letter, Feb 13 2026)",
+          "url": "https://www.banking.senate.gov/imo/media/doc/letter_to_bessent_re_cfius_wlf.pdf"
+        }
+      ]
+    }
+  ]
+}
