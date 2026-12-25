@@ -1,201 +1,249 @@
 {
-  "date": "2026-12-24",
-  "dateLabel": "Thursday, December 24, 2026",
-  "generated": "2026-12-24T13:04:44Z",
+  "date": "2026-12-25",
+  "dateLabel": "Friday, December 25, 2026",
+  "generated": "2026-12-25T13:17:31Z",
   "tldr": [
-    "US investigators found Nvidia Jetson modules inside Iranian drones that attacked American forces, the New York Times reported.",
-    "A US-brokered 48-hour Christmas truce took effect in Ukraine, and both sides alleged breaches within hours.",
-    "Core PCE inflation hit 3.4 percent, a three-year high, pushing January Fed rate-rise odds to 85 percent.",
-    "The FDA granted accelerated approval to Gilead's myeloma cell therapy Zenddmya, a day before its decision date.",
-    "Iran's Revolutionary Guard said mines set three tankers ablaze near Hormuz as weekly transits fell to 126 from 215.",
-    "The US and China extended their tariff truce by six months, to July 10, 2027.",
-    "The chip export bill passed unanimously and sits unsigned; Trump said only \"We'll see,\" and chip stocks rallied.",
-    "A cyber event has kept Orlando Health on handwritten records for four days, with surgeries postponed.",
-    "SpaceX caught both Starship stages from a single flight for the first time.",
-    "The Emirati royal investor behind a $500 million stake in the Trump family's crypto firm gave the stake away."
+    "Trump says he will sign the chip export law he warned could start a trade war; Beijing threatens countermeasures.",
+    "Iran now ties reopening the Strait of Hormuz to an end of the war, hardening the position it took three weeks ago.",
+    "Traders put a January Fed rate hike at 86% even as fourth-quarter growth tracking falls to 0.8%.",
+    "The FDA accepted the first psilocybin drug application for depression and signaled it may rule before July.",
+    "Ukraine's Christmas truce largely held and expires tonight with no extension agreed.",
+    "Trump says he will decide within weeks whether to take military action against Cuba.",
+    "The 340B rebate pilot starts January 1 with hospitals' emergency appeal still unanswered.",
+    "The US-led Board of Peace says Hamas must be disarmed \"one way or another.\"",
+    "A failed ammonia pump leaves the space station on one cooling loop, with two more spacewalks scheduled.",
+    "Trump says a 100% anthracite tariff will make US mines \"BOOM\"; last year's imports were $43 million."
   ],
   "items": [
     {
       "slot": 1,
       "category": "AI Industry",
-      "headline": "Nvidia modules were found inside Iranian drones used against US forces",
-      "body": "US intelligence and allied investigators identified Nvidia Jetson Orin and Jetson Thor modules, hardware built for robotics, inside partially intact Iranian-made drones recovered in August after attacks on American forces in the Middle East, The New York Times reported on December 23. Officials told the Times the parts reached Iran through intermediaries in Southeast Asia and China, most of them via Malaysia; the United States has barred chip exports to Iran since 1995. Nvidia told the Times, \"We oppose use of our products by any adverse military,\" and the report does not say Nvidia sold anything to Iran.",
-      "plain": "Nvidia makes the chips almost all modern AI runs on. A Jetson module is a small computer board, a few inches across, built to sit inside a robot and process what its cameras see on its own, without sending anything back to a human. That is exactly what a drone needs to pick a target without an operator approving it. Nobody alleges Nvidia sold these to Iran; the claim is that they passed through traders in other countries first. This rests on one newspaper's account of anonymous officials, so treat it as credible but unconfirmed.",
-      "why": "Export controls are written around the giant data-centre chips, and this points at the opposite end of the catalogue: cheap, mass-market robotics modules that are almost impossible to track once sold.",
+      "headline": "Trump says he will sign the chip export bill he warned could start a trade war",
+      "body": "Trump told NBC News in a Christmas Eve phone call that he will sign the Export Control Modernization Act of 2026, which the House passed 331-0 and the Senate approved unanimously. The law sorts advanced chips into two tiers by computing capability, bars the Commerce Department from licensing exports of the top tier to China and other countries of concern, requires companies to track their chips to prevent smuggling, and presses US allies to tighten exports of chipmaking equipment. Trump had warned the measure could cause a \"large-scale trade war, and worse\"; he now says it \"can cause lots of problems but I'm going to sign it.\" He had not signed it as of December 24. China's foreign ministry called the legislation detrimental to bilateral ties and threatened countermeasures.",
+      "plain": "The chips that train AI are America's most valuable technology export, and Congress has now written the limits on selling them into law rather than leaving them to officials who can loosen them case by case. The bill splits chips into two grades, forbids selling the top grade to China, and makes companies track where their chips physically end up, because many have been quietly resold through other countries. Trump called the bill dangerous for weeks, then said he would sign it anyway.",
+      "why": "Once the ban sits in statute rather than in a licensing decision, it stops being something the president can trade away in the next round of talks with Beijing, which is why China is threatening retaliation now rather than after a signing.",
       "sources": [
         {
-          "outlet": "The National (citing NYT)",
-          "url": "https://www.thenationalnews.com/news/gulf/2026/12/23/nvidia-chips-found-in-iranian-drones-used-to-attack-us-forces/"
+          "outlet": "UPI",
+          "url": "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013"
         },
         {
-          "outlet": "The Next Web (citing NYT)",
-          "url": "https://thenextweb.com/news/nvidia-chips-iranian-drones-us-forces-nyt"
+          "outlet": "Quartz",
+          "url": "https://qz.com/trump-sign-ai-chip-export-controls-bill-122426"
+        },
+        {
+          "outlet": "MS NOW",
+          "url": "https://www.ms.now/news/trump-ai-chip-export-bill-veto"
         }
       ]
     },
     {
       "slot": 2,
       "category": "International Affairs",
-      "headline": "A US-brokered 48-hour Christmas truce took effect in Ukraine",
-      "body": "Fighting paused at 11:01 pm Kyiv time on December 23 under the first of three 48-hour holiday ceasefires requested by President Trump, running to 11:01 pm on December 25, with further pauses set for December 31 to January 2 and over Orthodox Christmas. Zelenskyy said Ukraine had proposed one unbroken truce across the whole period, while Kremlin spokesman Dmitry Peskov said Russia would observe this one as long as Ukraine did. Each side accused the other of breaches within hours; Russia fired dozens of missiles and more than 240 drones beforehand, and Euronews reported 27 people killed.",
-      "plain": "Russia invaded Ukraine almost five years ago and the fighting has barely stopped since. A truce is an agreement to hold fire, and this one is deliberately small: 48 hours, with two more short pauses pencilled in for New Year and Orthodox Christmas, which Russian and Ukrainian churches mark in early January. Ukraine asked for one continuous pause across the whole holiday stretch and did not get it. Both governments signed a declaration saying they are ready to negotiate, so these two days work as a cheap test of whether either army can stop on command.",
-      "why": "The value of the pause is diagnostic rather than humanitarian: if a two-day ceasefire cannot hold without each side accusing the other of breaking it, a negotiated settlement has no mechanism to rest on.",
+      "headline": "Iran now ties reopening the Strait of Hormuz to an end of the war",
+      "body": "Iranian Foreign Minister Abbas Araghchi, speaking in Uzbekistan on December 25, said the Strait of Hormuz will reopen only if the United States halts its \"aggression\" and ends the war: \"if the United States accepts these conditions, the war will end.\" That hardens the position he took around December 7, when he said traffic could resume within two days if Washington implemented the Islamabad memorandum, which paired a toll-free reopening with US sanctions waivers, released frozen assets and at least $300 billion in reconstruction funding. The IRGC said the same day that two more tankers exploded after striking mines east of the strait near Ghanem Island, part of an Iranian-claimed tally of seven vessels in roughly 24 hours. Central Command denied the earlier mine claims on December 13, posting that \"NO ships have ever hit sea mines while transiting internationally recognized\" lanes; the Iranian figures are unverified.",
+      "plain": "The Strait of Hormuz is a narrow sea passage at the mouth of the Persian Gulf that about a fifth of the world's oil normally travels through. Iran has kept it closed during this year's war with the United States, and until this month said it would reopen within days if a deal signed in Islamabad was honored. Now it says the strait stays shut until the fighting stops, which makes the passage a bargaining lever rather than a problem being fixed. The mine claims come only from Iran, and the US military denies them.",
+      "why": "Reopening the strait was the one concession Iran had already priced into a negotiation, and withdrawing it converts the blockade from a consequence of the war into an instrument of it.",
       "sources": [
         {
-          "outlet": "US News (AP)",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine"
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
         },
         {
-          "outlet": "The Defense Post",
-          "url": "https://thedefensepost.com/2026/12/24/russia-ukraine-christmas-truce/"
+          "outlet": "LaPresse",
+          "url": "https://uk.lapresse.it/world-en/2026/12/25/middle-east-araghchi-reopening-of-the-strait-of-hormuz-depends-on-an-end-to-us-aggression/"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"
         }
       ]
     },
     {
       "slot": 3,
       "category": "Economics",
-      "headline": "Core inflation hit a three-year high, pushing the Fed toward a January rate rise",
-      "body": "Core PCE, the Federal Reserve's preferred inflation measure, rose 3.4 percent in the year to November, the highest since November 2023 and a tenth above consensus, the Bureau of Economic Analysis reported on December 23. Headline PCE was 3.8 percent, down from 3.9 percent in October, with prices up 0.1 percent on the month as gasoline fell sharply. Minutes after the release, CME FedWatch put the odds of a quarter-point increase at the January 26-27 meeting at 85 percent, up from 63 percent a month earlier; the Fed has already raised rates twice this year, to 4 to 4.25 percent.",
-      "plain": "PCE is the price gauge the Fed steers by. The \"core\" version strips out food and fuel, because those swing for reasons unrelated to the wider economy, leaving a cleaner read on underlying price pressure. Headline inflation easing while core rises is the awkward combination: the cheaper petrol flattering the top-line number is the part the Fed ignores. The Fed's main tool is the interest rate it charges banks, which flows through to mortgages and business borrowing. Markets now put an 85 percent chance on another increase in January.",
-      "why": "A central bank that was cutting rates a year ago is now expected to tighten into an economy that grew 4.3 percent in the third quarter, which means officials are reading this inflation as demand rather than as a one-off tariff effect.",
+      "headline": "Markets price a January rate hike at 86% while growth trackers fall",
+      "body": "CME FedWatch's implied probability of a 25-basis-point Federal Reserve rate increase in January rose to 86.1% from 83.0% after the November PCE report showed headline inflation at 3.8% year over year and core at 3.4%, the fastest core reading since November 2023. The activity data pointed the other way: durable goods orders fell 1.6% in November to $340.6 billion, ending five straight monthly gains; the Conference Board's consumer confidence index dropped 10.2 points to 92.2; and the Atlanta Fed's GDPNow estimate for the fourth quarter slipped to 0.8% from 1.5%. The labor market has not cracked, with initial jobless claims steady at 181,000 for the week ended December 19 against a roughly 190,000 consensus. The 10-year Treasury yield sat near 5.03% on Christmas Eve.",
+      "plain": "A central bank raises interest rates to cool an economy when prices are rising too fast, and cuts them to warm one up. The two signals now point in opposite directions: inflation is at a three-year high, which argues for raising, while factory orders, consumer confidence and the Atlanta Fed's running estimate of growth are all falling, which argues against. Traders are betting the Fed raises anyway next month, which would be its first increase since 2023. Tightening into a slowing economy is the call central bankers least like to make.",
+      "why": "At 86% the January decision is effectively settled, so the open question is no longer whether the Fed hikes but whether it will keep hiking into a quarter tracking below 1% growth.",
       "sources": [
         {
-          "outlet": "Fox Business",
-          "url": "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report"
+          "outlet": "TheStreet",
+          "url": "https://www.thestreet.com/fed/federal-reserve-warning-inflation-3-year-high"
         },
         {
-          "outlet": "Invezz",
-          "url": "https://invezz.com/news/2026/12/23/us-inflation-rises-3-8-in-november-keeping-fed-rate-hikes-in-focus/"
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+        },
+        {
+          "outlet": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/articles/us-weekly-economic-data-growth-183656203.html"
+        },
+        {
+          "outlet": "Conference Board",
+          "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
         }
       ]
     },
     {
       "slot": 4,
       "category": "Healthcare",
-      "headline": "The FDA cleared Gilead's myeloma cell therapy a day before its decision date",
-      "body": "The FDA granted accelerated approval on December 22, a day before its scheduled action date, to Zenddmya (anitocabtagene autoleucel, or anito-cel), a BCMA-directed CAR T-cell therapy from Gilead's Kite unit, for adults with relapsed or refractory multiple myeloma after at least three prior lines of treatment. The Phase 2 iMMagine-1 trial reported a 95 percent overall response rate and 61 percent complete or stringent complete responses among 113 evaluable patients. The label carries a boxed warning for cytokine release syndrome, neurotoxicity, prolonged cytopenia and secondary blood cancers, with neurotoxicity in 14 percent of patients and grade 3-4 events in 3 percent.",
-      "plain": "Multiple myeloma is a cancer of the plasma cells in bone marrow, the cells that make antibodies. CAR-T treatment takes a patient's own immune cells out, re-engineers them to recognise a protein called BCMA on the surface of myeloma cells, and puts them back so they hunt the cancer. \"Accelerated approval\" means the FDA cleared it on evidence that tumours shrank rather than proof that patients live longer, and Gilead must confirm the benefit later or lose the approval. The dangerous part is the immune reaction itself: 14 percent of patients had their nervous system affected.",
-      "why": "It gives Gilead a direct rival to J&J and Legend's Carvykti in a market where the real competition is now about side-effect profiles rather than response rates, since both therapies shrink tumours in most patients.",
+      "headline": "The FDA accepted the first psilocybin application for depression and said it may rule early",
+      "body": "Compass Pathways announced on December 23 that the FDA accepted its new drug application for COMP360, a synthetic psilocybin, for treatment-resistant depression, granting priority review with an action date of July 4, 2027. The acceptance letter said the agency intends to act early because the drug holds a National Priority Voucher, identified no potential review issues, and does not currently plan to convene an advisory committee. The application draws on more than 1,000 participants across two Phase 3 trials and a Phase 2b study, all of which met their primary endpoints, and was accepted six weeks after Compass completed its rolling submission on November 9. Approval alone would not put the drug in clinics: psilocybin remains Schedule I, and distribution would require rescheduling by the DEA.",
+      "plain": "Psilocybin is the active compound in magic mushrooms, and US law currently files it alongside heroin as a drug with no accepted medical use. \"Treatment-resistant depression\" means depression that has not improved after at least two antidepressants. The FDA has now agreed to formally review a psilocybin medicine for it, on a fast track, and says it does not plan to call the outside expert panel it often convenes for contested drugs. Even a yes would not reach patients until the DEA moved psilocybin out of its most restricted category.",
+      "why": "Skipping the advisory committee signals the FDA no longer treats a psychedelic as an exceptional case, which moves the bottleneck from the medical review to the DEA's scheduling decision.",
       "sources": [
         {
-          "outlet": "Fierce Pharma",
-          "url": "https://www.fiercepharma.com/pharma/gilead-myeloma-car-t-zenddmya-anito-cel-wins-fda-nod-rival-jj-legends-carvykti"
+          "outlet": "Compass Pathways",
+          "url": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression/default.aspx"
         },
         {
-          "outlet": "Pharmaceutical Technology",
-          "url": "https://www.pharmaceutical-technology.com/news/gileads-zenddmya-fda-approval/"
+          "outlet": "Psychiatric Times",
+          "url": "https://www.psychiatrictimes.com/view/fda-accepts-comp360-psilocybin-nda-for-treatment-resistant-depression"
+        },
+        {
+          "outlet": "HCPLive",
+          "url": "https://www.hcplive.com/view/fda-accepts-comp360-psilocybin-nda-treatment-resistant-depression"
         }
       ]
     },
     {
       "slot": 5,
       "category": "Wildcard - International Affairs",
-      "headline": "Mines set tankers ablaze near Hormuz as Gulf shipping traffic collapsed",
-      "body": "Iran's Revolutionary Guard said three oil tankers caught fire near the Strait of Hormuz after striking naval mines, claiming the vessels had been conducting unauthorised ship-to-ship transfers, a report Reuters said it could not immediately verify; the Guard also said it destroyed a US unmanned surface vessel, the fourth it claims to have destroyed or seized. The UK Maritime Trade Operations centre separately reported two anchored tankers struck off Oman with multiple casualties, and attacks have reached the transfer hubs of Fujairah and Basra. Transits through the strait fell to 126 last week from 215 the week before, and the Joint Maritime Information Centre rates deliberate hostile action there \"highly likely\".",
-      "plain": "The Strait of Hormuz is a narrow neck of sea between Iran and Oman that a large share of the world's oil must pass through. Iran closed it in March after US and Israeli strikes, and the fight has since moved to where tankers gather: anchorages off Oman, and the hubs of Fujairah and Basra, where cargo is pumped from ship to ship. Mines are the cheap weapon, because nobody has to aim one or admit to laying it. Separate the two claims: the Guard says mines hit three tankers, which Reuters has not confirmed; the strike off Oman comes from the centre that tracks these attacks.",
-      "why": "Weekly transits down 41 percent in seven days is a bigger economic fact than the tanker fires themselves, because shipowners withdrawing from a route reprice freight and insurance for every cargo, not just the ones that were hit.",
+      "headline": "Ukraine's Christmas truce held and expires tonight with no extension agreed",
+      "body": "The US-brokered ceasefire took effect at 21:01 GMT on December 23 and runs to the end of December 25. Zelensky said no Russian missile or drone strikes were recorded after it began, while Ukraine's military documented more than 100 Russian violations on Thursday and Ukrainian police reported one person killed in Sloviansk and one in Malotaranivka near Kramatorsk; Putin called the reported violations \"minor.\" Trump said Putin has agreed to further pauses from December 31 to January 2 and January 6 to 8, but the Kremlin said it has not discussed extending the current truce. Zelensky told Axios that Kyiv has asked Washington to extend the pause past January 7; European leaders have called for a two-week truce.",
+      "plain": "A ceasefire is an agreement to stop shooting for a fixed period. This one covered two days over Christmas and was arranged by the United States rather than agreed directly between Kyiv and Moscow. Both sides mostly stopped, and both accused the other of cheating, which is normal because a \"violation\" can mean anything from an artillery shell to a drone flight. The real question is what happens at midnight: Ukraine wants the pause stretched into a long one, and Russia says no such proposal is even on the table.",
+      "why": "Three disconnected two-day pauses let both governments claim restraint without either conceding anything, so the test is whether Washington can convert a holiday gesture into a timetable Moscow has refused to discuss.",
       "sources": [
         {
-          "outlet": "Middle East Eye",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/oil-prices-surge-after-irgc-says-three-tankers-hit-mines-hormuz"
+          "outlet": "NBC News",
+          "url": "https://nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385"
         },
         {
-          "outlet": "The National (citing Reuters)",
-          "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+          "outlet": "The Irish Times",
+          "url": "https://www.irishtimes.com/world/europe/2026/12/25/zelenskiy-and-european-leaders-call-for-russia-ukraine-ceasefire-extension/"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
         }
       ]
     },
     {
       "slot": 6,
-      "category": "Wildcard - Economics",
-      "headline": "The US and China extended their tariff truce by six months",
-      "body": "Treasury Secretary Scott Bessent announced on December 23 that the United States and China had agreed to extend their trade truce by six months, to July 10, 2027, and China's Ministry of Commerce confirmed it the next day. Bessent and US Trade Representative Jamieson Greer said the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries\". The arrangement, agreed at Busan in late 2025 and already extended once to January 10, holds tariff rates down and keeps Chinese export curbs eased, including on rare earths, which Beijing has warned it may reimpose if Trump signs the chip export bill.",
-      "plain": "A tariff is a tax on imports. Washington and Beijing spent 2025 raising them on each other, then agreed at a summit in Busan, South Korea, to freeze the rates rather than keep escalating. That freeze was due to expire on January 10 and now runs to July. Rare earths are the quiet half of the deal: metals China refines most of the world's supply of, used in the magnets inside electric motors, wind turbines and guided weapons. The catch is that Congress passed a chip export bill the same week, and Beijing says that could undo this.",
-      "why": "The extension and the chip bill pull in opposite directions, so Trump's signature on one is now effectively a decision about whether the other survives.",
+      "category": "Wildcard - International Affairs",
+      "headline": "Trump says a decision on military action against Cuba will come within weeks",
+      "body": "Asked in a Christmas Eve phone call with NBC News about possible military operations against Cuba, Trump said: \"We don't know, but over the next couple of weeks we'll figure it out.\" He called Cuba \"a little bit early on the schedule,\" said the island cannot hold weapons that threaten the United States, and said \"nobody knows\" whether US military action would precipitate a change in its Communist leadership. He said Secretary of State Marco Rubio \"has been speaking to Cuba a lot,\" and the Pentagon is sending additional troops to Guantanamo Bay for exercises. Washington sanctioned most dealings with the Cuban state earlier this year, months after the removal of Venezuelan president Nicolas Maduro. Senate Democrats said they will oppose action, one saying there is \"no imminent threat from Cuba.\"",
+      "plain": "Cuba is an island of about 11 million people 90 miles from Florida, governed by a Communist party since 1959 and now cut off from most of its foreign earnings by US sanctions. The president is saying publicly that he will decide within a few weeks whether to attack it, while also saying he does not know whether an attack would change who runs the country. The US already holds a naval base on the island, at Guantanamo Bay, and is adding troops there for exercises. Nothing has been ordered yet.",
+      "why": "Trump is describing an invasion decision as a scheduling question, which puts the burden on Congress to decide whether it asserts a war-powers role before an order is given rather than after.",
       "sources": [
         {
-          "outlet": "NPR (AP)",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/politics/donald-trump/trump-decide-military-action-cuba-weapons-rcna616313"
         },
         {
-          "outlet": "Washington Times",
-          "url": "https://www.washingtontimes.com/news/2026/dec/23/trump-administration-says-us-china-agree-extend-trade-truce-6-months/"
+          "outlet": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/93897"
+        },
+        {
+          "outlet": "Turkiye Today",
+          "url": "https://www.turkiyetoday.com/world/us-to-decide-on-cuba-military-action-in-coming-weeks-trump-says-3235202"
         }
       ]
     },
     {
       "slot": 7,
-      "category": "Wildcard - AI Industry",
-      "headline": "The chip export bill passed unanimously and is sitting unsigned",
-      "body": "The Export Controls Modernization Act of 2026, S.6088, passed the House 331-0 on December 21, a day after the Senate cleared it by unanimous consent, and has sat with President Trump since. It writes AI chip export limits into statute: Commerce must deny licences for chips above a set performance threshold to recipients in China and other countries of concern, gets a year to build a diversion-verification system, and can levy civil penalties of four times the transaction value rather than twice. Asked on December 22 whether he would sign, Trump said, \"We'll see, I'm looking at it now,\" citing Beijing's likely reaction; chip stocks rallied on that doubt, with Nvidia up 4.4 percent on December 23.",
-      "plain": "Export controls are rules about what American companies may sell abroad. Until now the limits on selling advanced AI chips to China have mostly been written by the executive branch, so a president can loosen them. This bill puts them in law, where changing them takes an act of Congress, and makes breaking them far more expensive. It also gives Commerce a year to work out how to tell whether a chip legally sold to one buyer has quietly ended up somewhere else. Not one member of Congress voted against it; the holdout is the president who has to sign it.",
-      "why": "A unanimous vote in both chambers is veto-proof arithmetic on paper, but with the session ending the practical question is whether Trump signs, vetoes, or simply lets the clock run out.",
+      "category": "Wildcard - Healthcare",
+      "headline": "The 340B rebate pilot starts January 1 with hospitals' emergency appeal unanswered",
+      "body": "On January 1 the federal 340B drug discount program switches, for selected medicines, from upfront discounts to rebates paid after a drug is dispensed. The American Hospital Association and four hospitals asked the First Circuit on December 18 for an injunction pending appeal, postponement of the effective date, or at minimum a temporary administrative stay, after the District of Maine denied a preliminary injunction on December 4 and then declined to pause the pilot; no ruling had been reported as of December 21. The hospitals argue HHS understated implementation costs and ignored providers' reliance on upfront discounts; HHS says the pilot changes only the mechanism and timing of the discount, not the ceiling price or eligibility. The 340B Rebate Model Delay Act, introduced this month, would postpone it through 2028.",
+      "plain": "340B is a 1992 program that requires drug companies to sell medicines cheaply to hospitals and clinics serving many low-income patients. Today the hospital simply pays the low price. From January 1, for the drugs in the pilot, it pays full price first and claims the difference back afterwards, so the money leaves the hospital before it comes back, if it comes back on time. For a safety-net hospital running on a few weeks of cash, that gap is the whole problem. No court has stopped it.",
+      "why": "Even if the discount survives intact on paper, moving it from the point of sale to a rebate transfers the cash-flow risk and the paperwork burden onto the hospitals with the least cash to absorb either.",
       "sources": [
         {
-          "outlet": "Manufacturing Dive",
-          "url": "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/"
+          "outlet": "American Hospital Association",
+          "url": "https://www.aha.org/news/headline/2026-12-18-aha-hospitals-seek-appeals-court-intervention-halt-340b-rebate-model"
         },
         {
-          "outlet": "SCMP",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature"
+          "outlet": "Healthcare Dive",
+          "url": "https://www.healthcaredive.com/news/aha-hospitals-file-emergency-motion-to-stop-340b-rebate-model/886571/"
+        },
+        {
+          "outlet": "Becker's Hospital Review",
+          "url": "https://www.beckershospitalreview.com/pharmacy/hospitals-make-last-ditch-bid-to-stop-340b-rebate-pilot/"
         }
       ]
     },
     {
       "slot": 8,
-      "category": "Wildcard - Healthcare",
-      "headline": "A cyber event has kept Orlando Health on handwritten records for four days",
-      "body": "Orlando Health, which runs hospitals and clinics across central Florida, has been operating without much of its electronic infrastructure since a \"cyber event\" overnight on December 21, with internal messaging, email, outside phone lines and the MyChart patient portal down. Staff have reverted to handwritten documentation, some surgical procedures have been postponed and some visits moved to January, though emergency services and 911 routing are unaffected. The system has published no restoration timeline, has not said whether patient data was accessed, and has not used the word ransomware; WFTV reported internal group chats in which managers called the outage a cyberattack and told staff not to tell patients, which Orlando Health has not confirmed.",
-      "plain": "A hospital runs on its records system the way a bank runs on its ledger: what drug you take, what you are allergic to, what your last scan showed. Take it away and care does not stop, but it slows to the speed of paper, which is why non-urgent operations get pushed back rather than attempted blind. The telling detail is what has not been said. Four days in, Orlando Health still calls this a \"cyber event\" rather than an attack, and has not said whether anyone reached patient data.",
-      "why": "Hospital outages are measured in weeks rather than hours, so the postponements announced so far are a floor and not a ceiling on the disruption.",
+      "category": "Wildcard - International Affairs",
+      "headline": "The US-led Board of Peace says Hamas must be disarmed \"one way or another\"",
+      "body": "After Trump met Israeli Prime Minister Gadi Eisenkot in Florida, the Board of Peace said on December 23 that Hamas must be disarmed \"fully and verifiably\" and \"one way or another,\" and that Trump made it \"unequivocally clear\" that disarmament would happen voluntarily or by force, with diplomacy the preferred route. The Board said Eisenkot told it that if Hamas fails to meet its obligations under the US plan, Israel will \"act accordingly to ensure its full disarmament.\" Israeli television reported the government plans to give Hamas four months before launching another major campaign, a press account rather than an announced decision. Hamas called the statement a ceasefire violation and conditions any handover of weapons on a full Israeli withdrawal. Gaza's health ministry said Israeli strikes killed at least five people on December 23.",
+      "plain": "Hamas is the armed group that has governed Gaza. The ceasefire that began in October 2025 was supposed to end with it giving up its weapons, and it has not. The \"Board of Peace\" is the US-led body set up to oversee that deal, and it has now put in writing that the disarmament will happen by force if not by agreement. Hamas's answer is that it will hand over weapons only after Israel withdraws entirely, which is the same deadlock as before, now with a reported four-month clock attached.",
+      "why": "Putting \"or by force\" into an official statement turns the ceasefire's unresolved clause into a deadline and gives Israel a documented international basis for resuming operations when it passes.",
       "sources": [
         {
-          "outlet": "WFTV",
-          "url": "https://www.wftv.com/news/local/cyber-incident-disables-orlando-health-network-forcing-manual-record-keeping/7T4JAMP22RGVDEIOSFGAZ7IP6A/"
+          "outlet": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/board-of-peace-hamas-must-be-disarmed-one-way-or-another-trump-made-this-clear-in-eisenkot-meeting/"
         },
         {
-          "outlet": "WFLA",
-          "url": "https://www.wfla.com/news/pinellas-county/outages-caused-by-cyber-event-impacting-patients-at-orlando-health/"
+          "outlet": "JNS",
+          "url": "https://www.jns.org/news/israel-news/israel-will-act-to-ensure-hamas-disarmament-if-it-does-not-lay-down-arms-eisenkot-tells-board-of-peace"
+        },
+        {
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/world/gaza/israeli-strikes-kill-5-gaza-health-ministry-says-trump-warns-hamas-dis-rcna616107"
         }
       ]
     },
     {
       "slot": 9,
       "category": "Tech",
-      "headline": "SpaceX caught both Starship stages from a single flight for the first time",
-      "body": "On Starship's sixteenth flight test, SpaceX caught the Super Heavy booster with the launch tower's arms minutes after liftoff on December 21, then caught the returning upper stage, Ship 43, on the same tower more than 22 hours later, after it reached orbit and deployed 24 Starlink V3 satellites. It was the fourth Super Heavy catch, the first since March 2025 and the first of a Version 3 booster. SpaceX called it the \"first full recovery of an orbital launch system\", and Elon Musk said both stages \"are in good shape and will be reflown\".",
-      "plain": "Rockets are normally thrown away, or at best the bottom half lands on legs. SpaceX has the launch tower itself catch the rocket out of the air with a pair of arms, which saves the weight of landing gear. The tower had caught a booster before and an upper stage once before, but never both halves of the same rocket. The upper stage is the harder catch because it returns from orbital speed and must survive re-entry heating first. The word that makes this a milestone rather than a stunt is \"reflown\".",
-      "why": "Full reuse is the precondition for the launch cadence that Starlink expansion, lunar landings and anything resembling cheap orbital mass all depend on.",
+      "headline": "A failed ammonia pump leaves the space station running on one cooling loop",
+      "body": "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk began a spacewalk at 7:22 a.m. Eastern on December 24 to replace a failed ammonia pump on the International Space Station's external cooling Loop B, which shut down unexpectedly on December 21. After 6 hours and 20 minutes they had prepared the failed unit but could not disconnect all of its ammonia lines, which Interesting Engineering attributed to a stuck clamp engineers must resolve before the pump can come off. NASA said the crew is safe and the station is stable with Loop A operating normally. A second spacewalk is set for December 26 to remove the failed pump and install the spare, with a third on December 29 to stow the old unit if needed.",
+      "plain": "There is no air in orbit to carry heat away, so the space station pumps liquid ammonia through external radiators to dump the heat its equipment makes. It has two such loops, and one died on December 21, leaving no backup if the other fails. Replacing the pump means going outside in a suit and unbolting plumbing full of toxic ammonia. On the first attempt a clamp would not release, so the astronauts came back inside having prepared the job rather than finished it. Two more spacewalks are planned.",
+      "why": "Running a station at the end of its service life on a single cooling loop turns one routine hardware failure into a single point of failure, which is the kind of margin NASA has been trying to retire before the planned deorbit.",
       "sources": [
         {
-          "outlet": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
+          "outlet": "France 24",
+          "url": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump"
         },
         {
-          "outlet": "Teslarati",
-          "url": "https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/"
+          "outlet": "Phys.org",
+          "url": "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html"
+        },
+        {
+          "outlet": "UPI",
+          "url": "https://www.upi.com/Top_News/US/2026/12/24/nasa-spacewalk-repair-cooling-loop/9291798131786"
+        },
+        {
+          "outlet": "Interesting Engineering",
+          "url": "https://interestingengineering.com/space/nasa-astronauts-iss-pump-replacement-spacewalk"
         }
       ]
     },
     {
       "slot": 10,
       "category": "Trump News",
-      "headline": "The Emirati royal investor behind a $500 million stake in the Trump family's crypto firm gave it away",
-      "body": "Aryam Investment 1, the vehicle tied to Sheikh Tahnoon bin Zayed al Nahyan of the United Arab Emirates ruling family, has given up the stake it bought in World Liberty Financial, the Trump family's cryptocurrency company, for a reported $500 million in January 2025, shortly before Trump's second inauguration; the Wall Street Journal reported it on December 23 and the Associated Press confirmed it. The UAE government said the investors acted at its \"encouragement\" and that the stake was donated rather than sold, to a new US charitable trust overseen by former Senator Tom Harkin. Senators Elizabeth Warren and Andy Kim had asked Treasury Secretary Scott Bessent, who chairs the Committee on Foreign Investment in the United States, in a letter dated February 13, 2026 to determine whether the position required a national security review, and requested an answer by March 5; no response has been reported, and Representative Ro Khanna has opened a House inquiry.",
-      "plain": "World Liberty Financial is a crypto venture the Trump family holds a large stake in. Days before Trump returned to office in January 2025, an investment vehicle belonging to the UAE's national security adviser, a member of its ruling family, put a reported $500 million into it. CFIUS is the US panel that screens foreign investments for security risk; two senators asked in February whether this one should have been screened, and no answer has surfaced. Now the stake is gone, given away to a charity rather than sold, with the UAE saying it encouraged the exit. What has not been explained is the timing.",
-      "why": "An investor who gives away half a billion dollars rather than sell it is buying something other than a return, and the thing most obviously on the calendar is the oversight the incoming Congress has said it intends to conduct.",
+      "headline": "Trump says a 100% coal tariff will make US mines \"BOOM.\" Last year's imports were $43 million.",
+      "body": "In a Truth Social post timestamped 7:07 p.m. on December 24, Trump said he had signed documents imposing \"a 100% Tariff on Anthracite Coal Imports\" that \"will make our coal mines BOOM,\" and wished \"our great U.S. Coal Miners\" a happy holiday. The proclamation was signed December 21 under Section 232 of the Trade Expansion Act of 1962, takes effect January 11, 2027, and rests on national security grounds, describing anthracite as \"an integral component used in the steelmaking industry to produce munitions, ships\" and other defense products. Census figures put 2025 anthracite imports at about 215,000 metric tons worth $43 million, with Peru the largest supplier at 134,000 tons and China at 54,000. Anthracite is roughly 1% of US coal production and the United States is a net exporter of it. Imports have climbed from a small base - 121,000 tons in 2024, and 261,294 tons in the first nine months of 2026 - and EU, Japanese, South Korean, Taiwanese and Swiss shipments are capped at a combined 15% rate, the UK at 10%.",
+      "plain": "Anthracite is the hardest, highest-carbon grade of coal. Steelmakers use some of it, and American mines produce far more of it than the country buys from abroad. A 100% tariff doubles the price of the imported version, so the question is how much is actually imported, and the answer is about $43 million worth last year, against a US coal industry that ships hundreds of millions of tons. Imports have been climbing, but from a very small base. The buyers most likely to feel the new price are American steel mills.",
+      "why": "The proclamation's own rationale is that anthracite is a defense-industrial input, which means the tariff raises the price of a material the administration says the country needs more of.",
       "sources": [
         {
-          "outlet": "Washington Times (AP)",
-          "url": "https://www.washingtontimes.com/news/2026/dec/23/uae-investors-pulling-stake-trump-family-linked-crypto-firm/"
+          "outlet": "S&P Global Commodity Insights",
+          "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/122226-us-to-impose-100-tariff-on-anthracite-coal-imports"
         },
         {
-          "outlet": "Al-Monitor",
-          "url": "https://www.al-monitor.com/originals/2026/12/uae-royal-pulls-49-stake-trumps-crypto-firm"
+          "outlet": "Quartz",
+          "url": "https://qz.com/trump-anthracite-coal-tariff-100-percent-national-security-122226"
         },
         {
-          "outlet": "Senate Banking (letter, Feb 13 2026)",
-          "url": "https://www.banking.senate.gov/imo/media/doc/letter_to_bessent_re_cfius_wlf.pdf"
+          "outlet": "Washington Trade & Tariff Letter",
+          "url": "https://www.wttlonline.com/stories/trump-imposes-100-tariff-on-anthracite-coal-imports,16083"
+        },
+        {
+          "outlet": "News24",
+          "url": "https://www.news24.com/business/markets/commodities/us-imposes-100-tariff-on-import-of-anthracite-coal-on-national-security-grounds-20261222/"
         }
       ]
     }
