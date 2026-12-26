@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-26",
+  "dateLabel": "Saturday, December 26, 2026",
+  "generated": "2026-12-26T13:14:16Z",
+  "tldr": [
+    "Trump said he will sign the Export Controls Modernization Act, the unanimous congressional bill restricting AI chip sales to China.",
+    "Russian ballistic missiles hit Kyiv about an hour after the 48-hour Christmas truce expired, killing one and wounding 13.",
+    "The United States and China extended their Busan trade truce by six months, to July 10, 2027.",
+    "Congo's Ebola outbreak passed 7,021 deaths, making it the second-deadliest on record.",
+    "November core PCE inflation hit 3.4%, a three-year high, and futures now price an 85% chance of a Fed rate hike in January.",
+    "ByteDance, Alibaba and Tencent committed to more than 2 million Intel Crescent Island AI chips, worth $16 billion to $22 billion.",
+    "Boko Haram fighters killed 56 Chadian soldiers and wounded 145 in a Lake Chad ambush.",
+    "A federal court declined to block the 340B rebate pilot, which on January 1 switches hospitals to paying full price up front for 21 drugs.",
+    "The Justice Department issued a second request on DoorDash's $17 billion Instacart acquisition, adding months to the review.",
+    "Trump's Christmas Day post claimed Washington crime is down 'over 90%'; D.C. police data through December 23 show overall crime down 9% and violent crime up 12%."
+  ],
+  "items": [
+    {
+      "slot": 1,
+      "category": "AI Industry",
+      "headline": "Trump says he will sign the bill stripping his own discretion over AI chip sales to China",
+      "body": "Trump told NBC News on Christmas Eve he will sign the Export Controls Modernization Act of 2026, saying \"I think it's a bill that can cause lots of problems but I'm going to sign it.\" Two days earlier he had said only \"we'll see.\" The Senate passed it unanimously and the House 331-0. It bars export licenses for Nvidia's Blackwell chips and successors to China, caps H200 sales, and requires 15 days' notice to Congress before licensing decisions.",
+      "plain": "Advanced AI chips are the engines that train and run systems like ChatGPT, and the best ones are designed in America. Until now the White House decided case by case what China could buy. Congress has voted, with nobody against, to write those limits into law instead. The interesting part: Trump spent weeks hinting he might veto it, warning it would hurt US chipmakers, then agreed to sign a bill that cuts his own power.",
+      "why": "A unanimous Congress overriding the president on his signature trade lever means China chip policy is no longer negotiable through the White House, removing the main thing Nvidia's lobbying could move.",
+      "sources": [
+        {
+          "outlet": "UPI",
+          "url": "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013"
+        },
+        {
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "category": "International Affairs",
+      "headline": "Russia struck Kyiv with ballistic missiles an hour after the Christmas truce expired",
+      "body": "The 48-hour US-brokered ceasefire lapsed at 11:01 p.m. Kyiv time Friday, and Mayor Vitali Klitschko reported missile strikes on the capital about an hour later. Officials said one person was killed and at least 13 wounded, with energy infrastructure hit and parts of the city losing power and water. Russia had rejected Ukrainian and European appeals to extend it. Both sides agreed neither had fired long-range missiles while the truce held.",
+      "plain": "A ceasefire is a promise to stop shooting, and this one was written to last only 48 hours, with two more pauses planned for New Year and Orthodox Christmas. It expired at one minute past eleven on Friday night; missiles were falling on Kyiv about sixty minutes later. The target was the power grid, which in a Ukrainian winter means no heat and no pumped water, not just no lights.",
+      "why": "The pause held exactly where it was easiest to verify and collapsed the moment it expired, which marks it as a scheduling exercise rather than the start of a negotiation.",
+      "sources": [
+        {
+          "outlet": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "category": "Economics",
+      "headline": "Washington and Beijing extended the Busan trade truce by six months",
+      "body": "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on December 24 that the US-China Busan Agreement will run to July 10, 2027, instead of expiring January 10. China's Commerce Ministry confirmed it the same day and promised implementation details later. It follows Trump's meeting with Xi Jinping at the G20 summit in Florida. Wendy Cutler of the Asia Society Policy Institute warned tensions could still escalate in 2027 as Congress asserts itself on China.",
+      "plain": "A trade truce is an agreement to leave tariffs and export bans where they are rather than raising them again. This one was signed in Busan, South Korea, and was due to lapse on January 10, which would have let both sides snap their penalties back. Moving the deadline to July removes that cliff. The catch is the timing: it landed the same week Congress voted to tighten chip exports.",
+      "why": "Six months of tariff certainty lets importers plan through the spring ordering season, but it also puts the next expiry inside the 2027 pre-election window, when neither side will want to look accommodating.",
+      "sources": [
+        {
+          "outlet": "Fortune",
+          "url": "https://fortune.com/2026/12/24/us-china-trade-truce-extended-july-2027-congress-chip-bills"
+        },
+        {
+          "outlet": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "category": "Healthcare",
+      "headline": "Congo's Ebola outbreak passed 7,000 deaths, the second-deadliest on record",
+      "body": "Congo's health ministry reported 7,021 deaths from 13,946 confirmed cases on December 26, up from 6,635 deaths and 13,278 cases on December 15. Only the 2014-2016 West African epidemic, with more than 11,000 deaths, has killed more. The case fatality ratio exceeds 50%, and 60% around Beni. The strain is Bundibugyo ebolavirus, for which no vaccine or treatment is approved. More than 130 attacks on health facilities have been recorded since May.",
+      "plain": "Ebola spreads through contact with a visibly sick person's body fluids, so outbreaks are stopped by tracing and isolating everyone a patient touched. That needs health workers who can move safely, and armed groups have attacked clinics more than 130 times since May. There is a second problem: the licensed vaccine was built against the Zaire strain, and this is Bundibugyo, so the shot that worked in 2019 does not apply. More than half of those infected are dying.",
+      "why": "An outbreak outrunning contact tracing, in a strain with no licensed vaccine and no secure corridor for health workers, is how a regional epidemic becomes an exported one.",
+      "sources": [
+        {
+          "outlet": "The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/26/congo-ebola-outbreak/1b0cb306-0111-11f2-80de-af242cb53285_story.html"
+        },
+        {
+          "outlet": "Reuters via U.S. News",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-26/congo-ebola-death-toll-surpasses-7-000-government-data-shows"
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "category": "Wildcard - Economics",
+      "headline": "Core inflation hit a three-year high and markets moved to price a January rate hike",
+      "body": "The November PCE report, released December 23, put core inflation at 3.4% year over year, the highest since late 2023 and a fourth straight monthly rise, with headline PCE at 3.8%. Both beat consensus. CME FedWatch showed an 85% chance of a quarter-point increase at the January 26-27 meeting, up from 63.2% a month earlier. The Fed's target range is 4.00%-4.25% after a December 9 hike, and the 10-year Treasury yield held near 5.02%.",
+      "plain": "PCE is the inflation gauge the Federal Reserve actually watches, and the core version strips out food and fuel because those swing for reasons the Fed cannot control. It has risen four months running. The Fed is no longer debating how fast to cut; it raised rates on December 9 and traders put the odds of another January increase near 85%. Higher policy rates lift the 10-year Treasury yield, which is what mortgages and car loans are priced off.",
+      "why": "A central bank tightening into a fourth straight month of rising core inflation is pricing persistence rather than a bump, the scenario in which the 10-year yield stays above 5%.",
+      "sources": [
+        {
+          "outlet": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/feds-preferred-core-inflation-metric-192015343.html"
+        },
+        {
+          "outlet": "Yahoo Finance (Bond Spread)",
+          "url": "https://finance.yahoo.com/economy/policy/articles/weekly-bond-spread-sticky-inflation-002228363.html"
+        }
+      ]
+    },
+    {
+      "slot": 6,
+      "category": "Wildcard - AI Industry",
+      "headline": "China's three biggest cloud providers committed to more than two million Intel AI chips",
+      "body": "Reuters reported on December 22 that ByteDance, Alibaba and Tencent have made potential commitments for more than 2 million of Intel's Crescent Island AI accelerators, worth $16 billion to $22 billion. The chip targets inference rather than training and is priced at roughly $8,000 to $11,000, below Nvidia's RTX Pro 5500 at about $11,400. The figures come from people familiar with the talks, not from Intel or the buyers, and are not firm orders. Nvidia's China shipments are suspended.",
+      "plain": "An AI chip does one of two jobs. Training builds the model and needs the fastest hardware. Inference answers each user's question once the model exists, and that is most of the work by volume. Intel's new chip targets the second job and undercuts Nvidia on price. Chinese cloud firms are signing up because Nvidia cannot ship to them at all right now. Two cautions: these are commitments, not purchase orders, and export rules just got tighter.",
+      "why": "Intel's route back into AI runs through the one customer base Nvidia is barred from serving, which makes its upside directly dependent on export controls staying strict.",
+      "sources": [
+        {
+          "outlet": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators"
+        },
+        {
+          "outlet": "Quartz",
+          "url": "https://qz.com/intel-china-ai-chip-commitments-bytedance-alibaba-tencent-122226"
+        }
+      ]
+    },
+    {
+      "slot": 7,
+      "category": "Wildcard - International Affairs",
+      "headline": "Boko Haram killed 56 Chadian soldiers in a Lake Chad ambush",
+      "body": "Chad's army said late Friday that Boko Haram fighters attacked a military patrol in the Lake Chad region near the Niger border on December 24, killing 56 soldiers and wounding 145 in a battle lasting close to five hours. The army also claimed more than 200 militants killed, including four senior commanders, a figure not independently verified. President Mahamat Idriss Deby vowed to continue operations. A May assault in the same region killed 23 Chadian soldiers.",
+      "plain": "Lake Chad sits where Chad, Niger, Nigeria and Cameroon meet, and its marshes and islands are hard for any army to patrol, which is why Boko Haram has based itself there for over a decade. Fifty-six soldiers killed in one engagement is more than double the last big attack there in May, and 145 wounded points to a sustained firefight. Treat the claim of 200-plus militants killed carefully: it comes from the side that lost the engagement.",
+      "why": "Chad fields the Lake Chad coalition's most capable army, so losses on this scale raise the question of whether the regional force can hold the basin at all.",
+      "sources": [
+        {
+          "outlet": "CBC News",
+          "url": "https://www.cbc.ca/news/world/boko-haram-attack-chad-9.7474969"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+        }
+      ]
+    },
+    {
+      "slot": 8,
+      "category": "Wildcard - Healthcare",
+      "headline": "A court declined to stop the 340B rebate pilot, which starts January 1",
+      "body": "On December 4 the US District Court for the District of Maine denied a request by the American Hospital Association, the Maine Hospital Association and four hospitals to block HRSA's revised 340B Rebate Model Pilot Program before it takes effect January 1, 2027; the case is on appeal. Under the pilot, hospitals pay full list price up front for covered drugs and claim a rebate afterward. HRSA approved plans from ten manufacturers covering 21 drugs, under 5.5% of 2025 340B volume.",
+      "plain": "The 340B program lets hospitals treating many poor patients buy certain drugs at a steep discount, and many run on the margin between that price and what insurers pay. What changes is not the discount's size but its timing: a hospital now pays full price at the till and waits for the manufacturer to send money back. For a safety-net hospital with weeks of cash on hand, the delay is itself the cost. The drug list is deliberately small.",
+      "why": "A rebate model shifts who holds the cash and who must chase it, the mechanism by which a discount can be narrowed without its headline percentage ever changing.",
+      "sources": [
+        {
+          "outlet": "HRSA",
+          "url": "https://www.hrsa.gov/about/news/press-releases/revised-340b-program-2026"
+        },
+        {
+          "outlet": "K&L Gates",
+          "url": "https://www.klgates.com/thought-leadership/Federal-Court-Declines-to-Block-HRSAs-340B-Rebate-Model-Pilot-Program-The-Ruling-Appeal-Request-for-Relief-Pending-Appeal-and-Stakes-12-16-2026"
+        }
+      ]
+    },
+    {
+      "slot": 9,
+      "category": "Tech",
+      "headline": "The Justice Department opened a deeper review of DoorDash's $17 billion Instacart deal",
+      "body": "DoorDash disclosed on December 22 that the Justice Department issued a second request for information on its $17 billion acquisition of Instacart, suspending the 30-day waiting period that began when the companies filed on November 19. DoorDash said it expected the request and still projects closing by late 2027 or the first half of 2028. It would owe Instacart a $1.25 billion termination fee if the deal collapses on antitrust grounds. California's attorney general plans a separate state review.",
+      "plain": "When two companies merge in the United States they file with regulators and wait 30 days. A second request is the government demanding documents instead of waving it through, and it stops that clock, usually for most of a year. DoorDash delivers restaurant meals; Instacart delivers groceries. The companies argue those are separate markets. Regulators are asking whether they are separate at all, since both run the same machinery: an app, a courier fleet and a pricing engine.",
+      "why": "The $1.25 billion breakup fee is the price DoorDash agreed to pay for this risk, which tells you both sides thought a serious challenge was plausible when they signed.",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/doordash-gets-doj-request-for-more-information-on-instacart-deal"
+        },
+        {
+          "outlet": "Quartz",
+          "url": "https://qz.com/doordash-instacart-doj-second-request-antitrust-review-122226"
+        }
+      ]
+    },
+    {
+      "slot": 10,
+      "category": "Trump News",
+      "headline": "Trump's Christmas post put D.C. crime down 90 percent; his own police department's data says 9 percent",
+      "body": "In a Truth Social post on Christmas Day, Trump wrote that crime in Washington is down over 90% and declared \"America is Great Again.\" Metropolitan Police Department year-to-date figures through December 23 show overall reported crime down 9%, homicides down 27% and violent crime up 12% against the same period in 2025; the figures are preliminary. The White House has not said which measure the 90% came from. In the same post he attributed November's midterm results to his absence from the ballot, writing Republicans \"would have won, just like we did with the House and Senate ALL THREE TIMES when I was on the Ballot.\" He was on the ballot in 2020 and lost.",
+      "plain": "Two claims in one post can be checked against documents. The first is Washington crime, and the city's own police publish the numbers: through December 23 reported crime was down 9%, not 90%, and violent crime was up 12%. Homicides did fall 27%, a real result, so the inflated figure was not even needed. The second is that Republicans win whenever his name is on the ballot, which he put at three for three. He lost in 2020.",
+      "why": "The homicide decline was real and verifiable, which is what makes the 90% figure costly: it invites a fact-check that ends up disputing a statistic he could have claimed accurately.",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "url": "https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/"
+        },
+        {
+          "outlet": "Latin Times",
+          "url": "https://www.latintimes.com/trump-washington-crime-claim-police-data-603443"
+        }
+      ]
+    }
+  ]
+}
