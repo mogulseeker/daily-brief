@@ -1,197 +1,233 @@
 {
-  "date": "2026-12-26",
-  "dateLabel": "Saturday, December 26, 2026",
-  "generated": "2026-12-26T13:14:16Z",
+  "date": "2026-12-27",
+  "dateLabel": "Sunday, December 27, 2026",
+  "generated": "2026-12-27T13:04:45Z",
   "tldr": [
-    "Trump said he will sign the Export Controls Modernization Act, the unanimous congressional bill restricting AI chip sales to China.",
-    "Russian ballistic missiles hit Kyiv about an hour after the 48-hour Christmas truce expired, killing one and wounding 13.",
-    "The United States and China extended their Busan trade truce by six months, to July 10, 2027.",
-    "Congo's Ebola outbreak passed 7,021 deaths, making it the second-deadliest on record.",
-    "November core PCE inflation hit 3.4%, a three-year high, and futures now price an 85% chance of a Fed rate hike in January.",
-    "ByteDance, Alibaba and Tencent committed to more than 2 million Intel Crescent Island AI chips, worth $16 billion to $22 billion.",
-    "Boko Haram fighters killed 56 Chadian soldiers and wounded 145 in a Lake Chad ambush.",
-    "A federal court declined to block the 340B rebate pilot, which on January 1 switches hospitals to paying full price up front for 21 drugs.",
-    "The Justice Department issued a second request on DoorDash's $17 billion Instacart acquisition, adding months to the review.",
-    "Trump's Christmas Day post claimed Washington crime is down 'over 90%'; D.C. police data through December 23 show overall crime down 9% and violent crime up 12%."
+    "SoftBank paused the stock listing meant to raise $5-7 billion of equity for the Ohio campus OpenAI has leased for $430 billion over 20 years.",
+    "Israel killed Hezbollah's chief of staff outside Beirut, the closest strike to the capital since June's ceasefire; Hezbollah confirmed the death.",
+    "China's industrial profits grew 4.9% in November, down from 20.1% in October and the weakest month since August.",
+    "Orlando Health says the attack that has disrupted its hospitals since December 21 is contained, and blames an AI-powered intrusion tool called Artex.",
+    "Trump said he will decide on military action against Cuba within weeks as senators in both parties warned a strike without Congress would be unlawful.",
+    "Singapore attributed breaches affecting 1.1 million people to AI agentic offensive frameworks, naming Artex as the main tool.",
+    "The Wall Street Journal reported North Korean operatives used ChatGPT, Claude, Gemini and Grok at nearly every stage of a $400 million crypto theft ring.",
+    "Iran said tankers exploded on naval mines near the Strait of Hormuz; its own counts range from three to twelve and nobody outside Iran has confirmed it.",
+    "SK hynix began mass production of HBM4E memory months early, an 8-high 32GB stack running above 16 gigabits per second per pin.",
+    "The Pentagon told a court Judge Ana Reyes had modified her transgender troops injunction; she replied that she had not and that the reading was arguably in bad faith."
   ],
   "items": [
     {
       "slot": 1,
       "category": "AI Industry",
-      "headline": "Trump says he will sign the bill stripping his own discretion over AI chip sales to China",
-      "body": "Trump told NBC News on Christmas Eve he will sign the Export Controls Modernization Act of 2026, saying \"I think it's a bill that can cause lots of problems but I'm going to sign it.\" Two days earlier he had said only \"we'll see.\" The Senate passed it unanimously and the House 331-0. It bars export licenses for Nvidia's Blackwell chips and successors to China, caps H200 sales, and requires 15 days' notice to Congress before licensing decisions.",
-      "plain": "Advanced AI chips are the engines that train and run systems like ChatGPT, and the best ones are designed in America. Until now the White House decided case by case what China could buy. Congress has voted, with nobody against, to write those limits into law instead. The interesting part: Trump spent weeks hinting he might veto it, warning it would hurt US chipmakers, then agreed to sign a bill that cuts his own power.",
-      "why": "A unanimous Congress overriding the president on his signature trade lever means China chip policy is no longer negotiable through the White House, removing the main thing Nvidia's lobbying could move.",
+      "headline": "SoftBank pauses the stock listing meant to fund OpenAI's Ohio campus",
+      "body": "Bloomberg reported on December 25 that SoftBank has paused the US listing of SB Energy, the subsidiary building the Piketon, Ohio campus that OpenAI has leased for $430 billion over 20 years. The offering was to raise $5 billion to $7 billion at a $50 billion to $60 billion valuation, supplying the equity for a structure in which SB Energy told regulators on November 19 it intends to borrow up to 90% of each building's cost. Nvidia's second $1.5 billion equity purchase and its credit backstop of up to $105 billion both depend on the listing completing.",
+      "plain": "Building a data center this size takes two kinds of money: borrowed money, and the owner's own money, which lenders insist on seeing first. Selling shares was how SoftBank planned to raise its share. Investors balked at the price, so the borrowing it was meant to unlock is now harder to arrange. Nvidia wrote its support the same way, so most of that arrives only once the share sale is done.",
+      "why": "The largest commitment in the AI buildout now rests on debt markets accepting a project whose equity investors have twice declined to price it.",
       "sources": [
         {
-          "outlet": "UPI",
-          "url": "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013"
+          "outlet": "Bloomberg (via Dealroom)",
+          "url": "https://dealroom.co/news/184874-softbank-s-sb-energy-ipo-pause-tests-500b-ohio-data-center-plan/"
         },
         {
-          "outlet": "ABC News",
-          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+          "outlet": "TheStreet",
+          "url": "https://www.thestreet.com/latest-news/softbank-paused-ipo-ohio-funding-gap"
+        },
+        {
+          "outlet": "Infraday",
+          "url": "https://infraday.com/2026/12/25/softbank-sb-energy-ipo-pause-ohio-ai-campus/"
         }
       ]
     },
     {
       "slot": 2,
       "category": "International Affairs",
-      "headline": "Russia struck Kyiv with ballistic missiles an hour after the Christmas truce expired",
-      "body": "The 48-hour US-brokered ceasefire lapsed at 11:01 p.m. Kyiv time Friday, and Mayor Vitali Klitschko reported missile strikes on the capital about an hour later. Officials said one person was killed and at least 13 wounded, with energy infrastructure hit and parts of the city losing power and water. Russia had rejected Ukrainian and European appeals to extend it. Both sides agreed neither had fired long-range missiles while the truce held.",
-      "plain": "A ceasefire is a promise to stop shooting, and this one was written to last only 48 hours, with two more pauses planned for New Year and Orthodox Christmas. It expired at one minute past eleven on Friday night; missiles were falling on Kyiv about sixty minutes later. The target was the power grid, which in a Ukrainian winter means no heat and no pumped water, not just no lights.",
-      "why": "The pause held exactly where it was easiest to verify and collapsed the moment it expired, which marks it as a scheduling exercise rather than the start of a negotiation.",
+      "headline": "Israel kills Hezbollah's chief of staff in the closest strike to Beirut since June's ceasefire",
+      "body": "Hezbollah confirmed on December 27 that its chief of staff was killed the day before by an Israeli strike on an apartment in Dohat al-Hoss, just south of Beirut. Israel identified him as Bilal Abu Issa and Hezbollah as Mohammad Ali Sharaf; the IDF said he had been deputy commander of the Radwan Force and took the top military job in November 2025 after his predecessor was assassinated. It was the closest strike to the capital since the US-brokered ceasefire of June, which Lebanon says the operation violated.",
+      "plain": "Hezbollah is an armed movement in Lebanon that fights Israel and also holds seats in parliament. Its chief of staff runs the fighting force day to day, which makes him among the hardest people in it to replace, and this is the second holder of that job Israel has killed in about a year. The location is the point: June's ceasefire was supposed to stop strikes near Beirut, and this one landed just outside it.",
+      "why": "Israel has shown it will strike the Beirut area to stop Hezbollah rebuilding, leaving the June ceasefire intact on paper and unenforced in practice.",
       "sources": [
         {
-          "outlet": "The Kyiv Independent",
-          "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+          "outlet": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
         },
         {
-          "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+          "outlet": "The Jerusalem Post",
+          "url": "https://www.jpost.com/israel-news/defense-news/article-919420"
+        },
+        {
+          "outlet": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/27/hezbollah-confirms-its-military-chief-was-killed-in-israeli-strike-near-beirut/"
         }
       ]
     },
     {
       "slot": 3,
       "category": "Economics",
-      "headline": "Washington and Beijing extended the Busan trade truce by six months",
-      "body": "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on December 24 that the US-China Busan Agreement will run to July 10, 2027, instead of expiring January 10. China's Commerce Ministry confirmed it the same day and promised implementation details later. It follows Trump's meeting with Xi Jinping at the G20 summit in Florida. Wendy Cutler of the Asia Society Policy Institute warned tensions could still escalate in 2027 as Congress asserts itself on China.",
-      "plain": "A trade truce is an agreement to leave tariffs and export bans where they are rather than raising them again. This one was signed in Busan, South Korea, and was due to lapse on January 10, which would have let both sides snap their penalties back. Moving the deadline to July removes that cliff. The catch is the timing: it landed the same week Congress voted to tighten chip exports.",
-      "why": "Six months of tariff certainty lets importers plan through the spring ordering season, but it also puts the next expiry inside the 2027 pre-election window, when neither side will want to look accommodating.",
+      "headline": "China's industrial profit growth falls to a three-month low outside electronics",
+      "body": "China's National Bureau of Statistics reported on December 27 that profits at large industrial firms rose 4.9% year on year in November, down from 20.1% in October and the slowest month since August. For the first eleven months profits were up 14.8%, at 7.45 trillion yuan, on an operating margin of 5.68%. The growth is narrow: electronics profits roughly doubled over those eleven months and high-tech manufacturing rose 51.3%, while utilities fell 17.6% and furniture manufacturing fell 41.7%.",
+      "plain": "Each month China publishes how much its big factories earned. The yearly figure looks strong, but nearly all the strength is in one place: the chips, servers and electronics that go into AI equipment, where profits doubled. Factories making things for ordinary Chinese buyers went the other way, with furniture profits down more than a third. November is the first month the AI surge stopped covering for the rest.",
+      "why": "China's recovery is one industry deep, so any slowdown in global AI hardware orders hits the only part of its industrial economy that is growing.",
       "sources": [
         {
-          "outlet": "Fortune",
-          "url": "https://fortune.com/2026/12/24/us-china-trade-truce-extended-july-2027-congress-chip-bills"
+          "outlet": "Reuters (via New Straits Times)",
+          "url": "https://www.nst.com.my/business/economy/2026/12/1607138/chinas-industrial-profit-growth-slows-three-month-low-november"
         },
         {
-          "outlet": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting"
+          "outlet": "Xinhua",
+          "url": "https://english.news.cn/20261227/2f43929b76a84e3583f09df94fb11d4f/c.html"
+        },
+        {
+          "outlet": "CGTN",
+          "url": "https://news.cgtn.com/news/2026-12-27/China-s-industrial-profits-rise-14-8-year-on-year--1Td5PoZE0ec/p.html"
         }
       ]
     },
     {
       "slot": 4,
       "category": "Healthcare",
-      "headline": "Congo's Ebola outbreak passed 7,000 deaths, the second-deadliest on record",
-      "body": "Congo's health ministry reported 7,021 deaths from 13,946 confirmed cases on December 26, up from 6,635 deaths and 13,278 cases on December 15. Only the 2014-2016 West African epidemic, with more than 11,000 deaths, has killed more. The case fatality ratio exceeds 50%, and 60% around Beni. The strain is Bundibugyo ebolavirus, for which no vaccine or treatment is approved. More than 130 attacks on health facilities have been recorded since May.",
-      "plain": "Ebola spreads through contact with a visibly sick person's body fluids, so outbreaks are stopped by tracing and isolating everyone a patient touched. That needs health workers who can move safely, and armed groups have attacked clinics more than 130 times since May. There is a second problem: the licensed vaccine was built against the Zaire strain, and this is Bundibugyo, so the shot that worked in 2019 does not apply. More than half of those infected are dying.",
-      "why": "An outbreak outrunning contact tracing, in a strain with no licensed vaccine and no secure corridor for health workers, is how a regional epidemic becomes an exported one.",
+      "headline": "Orlando Health blames an AI-powered intrusion tool for a week of hospital disruption",
+      "body": "Orlando Health, which runs hospitals in Florida and Alabama, says the cyberattack that forced it to take systems offline on December 21 is now contained, and has attributed it to an AI-powered intrusion tool called Artex. Staff reverted to paper charting, surgeries and appointments slipped into January, and the MyChart patient portal is only partly back, with scheduling, bill payment and refills still down; emergency rooms and 911 routing stayed up. The group Vortex claims 10.91 GB across more than 21,000 files, which the health system has not confirmed.",
+      "plain": "Hospitals run on a shared electronic record. Switch it off and nurses go back to clipboards, pharmacists lose the list of what each patient takes, and operations get postponed because nobody can safely check who is allergic to what. Orlando Health shut its own systems down deliberately, the standard way to stop an intruder spreading. The new part is the tool named: Artex wires an AI model into hacking tools so it hunts for weak passwords largely on its own.",
+      "why": "A large hospital system can survive six days on paper, but the tool used against it is now available to organizations with far thinner security budgets.",
       "sources": [
         {
-          "outlet": "The Washington Post",
-          "url": "https://www.washingtonpost.com/world/2026/12/26/congo-ebola-outbreak/1b0cb306-0111-11f2-80de-af242cb53285_story.html"
+          "outlet": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
         },
         {
-          "outlet": "Reuters via U.S. News",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-26/congo-ebola-death-toll-surpasses-7-000-government-data-shows"
+          "outlet": "Fox 35 Orlando",
+          "url": "https://www.fox35orlando.com/news/orlando-health-restores-some-patient-portal-services-after-cyberattack"
+        },
+        {
+          "outlet": "HIPAA Journal",
+          "url": "https://www.hipaajournal.com/orlando-health-cyber-incident/"
         }
       ]
     },
     {
       "slot": 5,
-      "category": "Wildcard - Economics",
-      "headline": "Core inflation hit a three-year high and markets moved to price a January rate hike",
-      "body": "The November PCE report, released December 23, put core inflation at 3.4% year over year, the highest since late 2023 and a fourth straight monthly rise, with headline PCE at 3.8%. Both beat consensus. CME FedWatch showed an 85% chance of a quarter-point increase at the January 26-27 meeting, up from 63.2% a month earlier. The Fed's target range is 4.00%-4.25% after a December 9 hike, and the 10-year Treasury yield held near 5.02%.",
-      "plain": "PCE is the inflation gauge the Federal Reserve actually watches, and the core version strips out food and fuel because those swing for reasons the Fed cannot control. It has risen four months running. The Fed is no longer debating how fast to cut; it raised rates on December 9 and traders put the odds of another January increase near 85%. Higher policy rates lift the 10-year Treasury yield, which is what mortgages and car loans are priced off.",
-      "why": "A central bank tightening into a fourth straight month of rising core inflation is pricing persistence rather than a bump, the scenario in which the 10-year yield stays above 5%.",
+      "category": "Wildcard - International Affairs",
+      "headline": "Trump puts a Cuba decision weeks away as senators in his own party warn it needs Congress",
+      "body": "Trump told NBC News he will decide in the next couple of weeks whether to use military force against Cuba, and said nobody knows whether an operation would topple the island's leadership; officials say none has been ordered. At least 16 aerial-refueling aircraft arrived at two Florida installations, which the Pentagon called a routine part of maintaining military readiness. Senators Bill Cassidy, Jerry Moran and Rand Paul and House Minority Leader Hakeem Jeffries all objected on December 26, saying a strike without congressional authorization would violate the War Powers Resolution, which the administration argues is itself unconstitutional.",
+      "plain": "The Constitution gives Congress the power to declare war and the president command of the military, and the line between them has been argued over for 250 years. A 1973 law tried to settle it by requiring authorization for sustained fighting. The administration's position is that the law is invalid, which is why the objections came from Republicans too. Watch the refueling planes rather than the statements: aircraft whose job is extending the range of other aircraft are a precondition for operations.",
+      "why": "The objection is coming from the president's own party, so a Cuba operation would open a constitutional fight in Congress as well as a military one.",
       "sources": [
         {
-          "outlet": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/economy/policy/articles/feds-preferred-core-inflation-metric-192015343.html"
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569"
         },
         {
-          "outlet": "Yahoo Finance (Bond Spread)",
-          "url": "https://finance.yahoo.com/economy/policy/articles/weekly-bond-spread-sticky-inflation-002228363.html"
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
+        },
+        {
+          "outlet": "Rep. Velazquez",
+          "url": "https://velazquez.house.gov/media-center/press-releases/velazquez-introduces-cuba-war-powers-resolution"
         }
       ]
     },
     {
       "slot": 6,
       "category": "Wildcard - AI Industry",
-      "headline": "China's three biggest cloud providers committed to more than two million Intel AI chips",
-      "body": "Reuters reported on December 22 that ByteDance, Alibaba and Tencent have made potential commitments for more than 2 million of Intel's Crescent Island AI accelerators, worth $16 billion to $22 billion. The chip targets inference rather than training and is priced at roughly $8,000 to $11,000, below Nvidia's RTX Pro 5500 at about $11,400. The figures come from people familiar with the talks, not from Intel or the buyers, and are not firm orders. Nvidia's China shipments are suspended.",
-      "plain": "An AI chip does one of two jobs. Training builds the model and needs the fastest hardware. Inference answers each user's question once the model exists, and that is most of the work by volume. Intel's new chip targets the second job and undercuts Nvidia on price. Chinese cloud firms are signing up because Nvidia cannot ship to them at all right now. Two cautions: these are commitments, not purchase orders, and export rules just got tighter.",
-      "why": "Intel's route back into AI runs through the one customer base Nvidia is barred from serving, which makes its upside directly dependent on export controls staying strict.",
+      "headline": "Singapore blames AI attack frameworks for breaches affecting 1.1 million people",
+      "body": "Singapore's police and its Cyber Security Agency said in a joint statement on December 27 that overseas threat actors used agentic offensive frameworks, software that connects AI models to hacking tools, in the country's recent wave of data breaches, naming Artex as the main one. The breaches exposed personal information on about 1.1 million people held in NHG Health's customer management system, and also hit MoneyMax, Koufu and Aspial Lifestyle. Police said they have identified individuals potentially linked to the breaches and sought foreign law-enforcement assistance.",
+      "plain": "Breaking into a network used to take a skilled person working through it step by step. These frameworks hand most of those steps to an AI model, which can try thousands of passwords and probe thousands of machines without being told what to do next. This is the first time a government has named that kind of tool as the cause of a specific breach wave, and it is the same tool a large American hospital system named this week.",
+      "why": "Naming the framework turns AI-assisted intrusion from a predicted risk into an attributed cause, which is what regulators need before they can require anything.",
       "sources": [
         {
-          "outlet": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators"
+          "outlet": "Malay Mail",
+          "url": "https://www.malaymail.com/news/singapore/2026/12/27/ai-tools-used-in-recent-singapore-data-breaches-police-identify-linked-suspects/248657"
         },
         {
-          "outlet": "Quartz",
-          "url": "https://qz.com/intel-china-ai-chip-commitments-bytedance-alibaba-tencent-122226"
+          "outlet": "AsiaOne",
+          "url": "https://www.asiaone.com/singapore/data-breaches-ai-tools-police-csa"
         }
       ]
     },
     {
       "slot": 7,
-      "category": "Wildcard - International Affairs",
-      "headline": "Boko Haram killed 56 Chadian soldiers in a Lake Chad ambush",
-      "body": "Chad's army said late Friday that Boko Haram fighters attacked a military patrol in the Lake Chad region near the Niger border on December 24, killing 56 soldiers and wounding 145 in a battle lasting close to five hours. The army also claimed more than 200 militants killed, including four senior commanders, a figure not independently verified. President Mahamat Idriss Deby vowed to continue operations. A May assault in the same region killed 23 Chadian soldiers.",
-      "plain": "Lake Chad sits where Chad, Niger, Nigeria and Cameroon meet, and its marshes and islands are hard for any army to patrol, which is why Boko Haram has based itself there for over a decade. Fifty-six soldiers killed in one engagement is more than double the last big attack there in May, and 145 wounded points to a sustained firefight. Treat the claim of 200-plus militants killed carefully: it comes from the side that lost the engagement.",
-      "why": "Chad fields the Lake Chad coalition's most capable army, so losses on this scale raise the question of whether the regional force can hold the basin at all.",
+      "category": "Wildcard - AI Industry",
+      "headline": "North Korean crypto thieves used four American chatbots, Wall Street Journal finds",
+      "body": "A Wall Street Journal investigation published December 25 reported that the North Korean operatives behind the FBI-named FaceStealer scheme used OpenAI's ChatGPT, Anthropic's Claude, Google's Gemini and xAI's Grok at nearly every stage of a crypto-theft operation the FBI ties to more than $400 million in losses and over 1,400 victims. More than 30,000 server access records reviewed by the Journal showed Gemini accessed on 121 days, ChatGPT on 107, Claude on 49 and Grok on 39, for tasks including writing malware, sorting stolen files for crypto wallets and profiling victims to decide whom to impersonate.",
+      "plain": "North Korea funds part of its government by stealing cryptocurrency, which is attractive because it moves across borders without a bank's permission. What the Journal documents is not a new kind of theft but a cheaper one: the chatbots did the writing, sorting and research a larger team of people would otherwise have done. The access logs are the evidence, and they show the work split across four rival American companies, so no single firm's safety rules would have stopped it.",
+      "why": "Four separate firms' safeguards failed against the same customer, which is the argument for screening at the account level rather than inside each model.",
       "sources": [
         {
-          "outlet": "CBC News",
-          "url": "https://www.cbc.ca/news/world/boko-haram-attack-chad-9.7474969"
+          "outlet": "The Wall Street Journal (via Seoul Economic Daily)",
+          "url": "https://en.sedaily.com/business/2026/12/26/north-korean-hackers-used-chatgpt-gemini-to-steal-crypto"
         },
         {
-          "outlet": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+          "outlet": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/north-korean-hackers-ai-chatbots-crypto-theft/"
+        },
+        {
+          "outlet": "The Express Tribune",
+          "url": "https://tribune.com.pk/story/2647524/north-korean-hackers-use-us-ai-tools-to-steal-over-400m-in-crypto-report"
         }
       ]
     },
     {
       "slot": 8,
-      "category": "Wildcard - Healthcare",
-      "headline": "A court declined to stop the 340B rebate pilot, which starts January 1",
-      "body": "On December 4 the US District Court for the District of Maine denied a request by the American Hospital Association, the Maine Hospital Association and four hospitals to block HRSA's revised 340B Rebate Model Pilot Program before it takes effect January 1, 2027; the case is on appeal. Under the pilot, hospitals pay full list price up front for covered drugs and claim a rebate afterward. HRSA approved plans from ten manufacturers covering 21 drugs, under 5.5% of 2025 340B volume.",
-      "plain": "The 340B program lets hospitals treating many poor patients buy certain drugs at a steep discount, and many run on the margin between that price and what insurers pay. What changes is not the discount's size but its timing: a hospital now pays full price at the till and waits for the manufacturer to send money back. For a safety-net hospital with weeks of cash on hand, the delay is itself the cost. The drug list is deliberately small.",
-      "why": "A rebate model shifts who holds the cash and who must chase it, the mechanism by which a discount can be narrowed without its headline percentage ever changing.",
+      "category": "Wildcard - International Affairs",
+      "headline": "Iran says tankers are exploding on mines in the Strait of Hormuz, and nobody else can confirm it",
+      "body": "Iran's Revolutionary Guards and regular navy said across December 26 and 27 that oil tankers struck naval mines and caught fire east of the Strait of Hormuz, describing the vessels as smuggling oil inside a forbidden zone, and warned they would punish ships using an alternative southern route. Iran's own counts conflict: Iran International reported three tankers, the Guards put Friday's toll at four, Xinhua reported four on Sunday, and the regular navy gave a two-day tally of twelve. An AFP review of roughly 200 attacks on shipping in the area found no evidence of any vessel striking a mine.",
+      "plain": "The Strait of Hormuz is a narrow channel at the mouth of the Persian Gulf carrying about a fifth of the world's seaborne oil. Mines are explosives that sit in the water and detonate on contact, so unlike a missile they threaten whatever ship arrives. Treat these as claims, not events: they come only from Iranian military statements, they disagree with each other on how many ships were hit, and reporters examining attacks here have found missile and drone damage but no mines.",
+      "why": "Whether the mines exist matters less to oil prices than whether shipowners believe they do, and the warnings alone raise insurance costs on a fifth of the world's oil.",
       "sources": [
         {
-          "outlet": "HRSA",
-          "url": "https://www.hrsa.gov/about/news/press-releases/revised-340b-program-2026"
+          "outlet": "Iran International",
+          "url": "https://www.iranintl.com/en/202612260274"
         },
         {
-          "outlet": "K&L Gates",
-          "url": "https://www.klgates.com/thought-leadership/Federal-Court-Declines-to-Block-HRSAs-340B-Rebate-Model-Pilot-Program-The-Ruling-Appeal-Request-for-Relief-Pending-Appeal-and-Stakes-12-16-2026"
+          "outlet": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/middle-east/iran-says-4-oil-tankers-hit-naval-mines-near-strait-of-hormuz/4172207"
+        },
+        {
+          "outlet": "Xinhua (via China Daily)",
+          "url": "https://www.chinadaily.com.cn/a/202612/27/WS6b30f97ae4b03ebf851a4988.html"
         }
       ]
     },
     {
       "slot": 9,
-      "category": "Tech",
-      "headline": "The Justice Department opened a deeper review of DoorDash's $17 billion Instacart deal",
-      "body": "DoorDash disclosed on December 22 that the Justice Department issued a second request for information on its $17 billion acquisition of Instacart, suspending the 30-day waiting period that began when the companies filed on November 19. DoorDash said it expected the request and still projects closing by late 2027 or the first half of 2028. It would owe Instacart a $1.25 billion termination fee if the deal collapses on antitrust grounds. California's attorney general plans a separate state review.",
-      "plain": "When two companies merge in the United States they file with regulators and wait 30 days. A second request is the government demanding documents instead of waving it through, and it stops that clock, usually for most of a year. DoorDash delivers restaurant meals; Instacart delivers groceries. The companies argue those are separate markets. Regulators are asking whether they are separate at all, since both run the same machinery: an app, a courier fleet and a pricing engine.",
-      "why": "The $1.25 billion breakup fee is the price DoorDash agreed to pay for this risk, which tells you both sides thought a serious challenge was plausible when they signed.",
+      "category": "Technology",
+      "headline": "SK hynix starts making its next AI memory chip months ahead of schedule",
+      "body": "SK hynix announced on December 27 that it has finished developing HBM4E and begun mass production, ahead of an original target of early 2027. The first product is an 8-high stack of eight 32-gigabit DRAM dies giving 32 gigabytes, running above 16 gigabits per second per pin with roughly 20% better power efficiency than HBM4. Reports describe long-term supply agreements with 14 major customers covering more than half of the company's planned 2027 and 2028 capacity; Samsung's competing effort is focused on 12-high parts.",
+      "plain": "An AI chip computes only as fast as it can be fed data, and high-bandwidth memory is the stack of memory chips bolted beside the processor to feed it. Each generation moves data faster and wastes less electricity, and power is the real limit once tens of thousands of these run in one building. Buyers sign supply contracts years ahead, so arriving months early is how you take the orders before a rival can bid.",
+      "why": "Memory, not processors, is where one company has pulled clearly ahead in the AI supply chain, and that concentration now extends through 2028.",
       "sources": [
         {
-          "outlet": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/doordash-gets-doj-request-for-more-information-on-instacart-deal"
+          "outlet": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e"
         },
         {
-          "outlet": "Quartz",
-          "url": "https://qz.com/doordash-instacart-doj-second-request-antitrust-review-122226"
+          "outlet": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/business/sk-hynix-begins-hbm4e-mass-productionnbsp/13041265"
+        },
+        {
+          "outlet": "SK hynix newsroom",
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
         }
       ]
     },
     {
       "slot": 10,
       "category": "Trump News",
-      "headline": "Trump's Christmas post put D.C. crime down 90 percent; his own police department's data says 9 percent",
-      "body": "In a Truth Social post on Christmas Day, Trump wrote that crime in Washington is down over 90% and declared \"America is Great Again.\" Metropolitan Police Department year-to-date figures through December 23 show overall reported crime down 9%, homicides down 27% and violent crime up 12% against the same period in 2025; the figures are preliminary. The White House has not said which measure the 90% came from. In the same post he attributed November's midterm results to his absence from the ballot, writing Republicans \"would have won, just like we did with the House and Senate ALL THREE TIMES when I was on the Ballot.\" He was on the ballot in 2020 and lost.",
-      "plain": "Two claims in one post can be checked against documents. The first is Washington crime, and the city's own police publish the numbers: through December 23 reported crime was down 9%, not 90%, and violent crime was up 12%. Homicides did fall 27%, a real result, so the inflated figure was not even needed. The second is that Republicans win whenever his name is on the ballot, which he put at three for three. He lost in 2020.",
-      "why": "The homicide decline was real and verifiable, which is what makes the 90% figure costly: it invites a fact-check that ends up disputing a statistic he could have claimed accurately.",
+      "headline": "A judge told the Pentagon it had misread her own order, and called the reading arguably in bad faith",
+      "body": "On December 26 Judge Ana Reyes denied the government's motion to stay her injunction in Talbott v. United States, the challenge to Executive Order 14183 barring transgender people from military service, after it told the court she had modified that injunction at a December 17 hearing and that it was appealing the modification. In a 17-page memorandum she wrote that 'The Court made no modification and issued no new ruling' and 'But there is nothing to appeal,' called the government's reading 'erroneous' and, per reporting on the order, described the interpretation its attorneys advanced as arguably in bad faith. The dispute began with a December 15 Army memorandum telling a returning plaintiff to serve under birth-sex standards.",
+      "plain": "You can appeal a ruling you lost, but only an actual ruling. The government told the appeals court that Reyes had changed her order at a hearing and that it was appealing the change. She answered that she had changed nothing, so there was nothing to appeal, and that her words had been read wrongly. The sharpest line is procedural: she suggested the lawyers' reading may have been advanced in bad faith, and noted in a footnote that ignoring a court order can bring contempt proceedings.",
+      "why": "Contempt remains a warning and not a finding, but the judge hearing the case has now told the government its account of what she ruled was not accurate.",
       "sources": [
         {
-          "outlet": "The Hill",
-          "url": "https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/"
+          "outlet": "Mediaite",
+          "url": "https://www.mediaite.com/media/news/there-is-nothing-to-appeal-judge-gives-scathing-rebuke-to-trump-administration-on-transgender-soldiers-order/"
         },
         {
-          "outlet": "Latin Times",
-          "url": "https://www.latintimes.com/trump-washington-crime-claim-police-data-603443"
+          "outlet": "Forbes",
+          "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/26/judge-blocks-trumps-effort-to-pause-ruling-against-transgender-troop-ban/"
+        },
+        {
+          "outlet": "The Advocate",
+          "url": "https://www.advocate.com/politics/national/talbott-emergency-hearing-ana-reyes"
         }
       ]
     }
