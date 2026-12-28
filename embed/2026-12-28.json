@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-28",
+  "dateLabel": "Monday, December 28, 2026",
+  "generated": "2026-12-28T13:18:36Z",
+  "tldr": [
+    "Trump refused to sign the unanimous AI chip export bill but will let it become law anyway, four days after saying he would sign it.",
+    "US F-35s bombed a military facility and naval shipyard in Havana's port; Trump says 32 precision-guided bombs were dropped and no further strikes are planned.",
+    "The yen fell past 162 per dollar, its weakest since July, ten days after the Bank of Japan raised rates to 1.5%, the highest since 1995.",
+    "Congo's health ministry put the Ebola outbreak at 14,001 confirmed cases and 7,066 deaths, with no licensed vaccine for this species of the virus.",
+    "Beijing promised \"resolute countermeasures\" over the chip law and is weighing wider rare-earth curbs, five days after pledging not to expand them.",
+    "A student movement's candidate won Serbia's presidency with about 84.7% of the vote on 33.2% turnout, after the ruling party boycotted.",
+    "Oil barely moved on the Havana strike because Cuba produces no oil; the dollar rose and chip stocks fell on the export law instead.",
+    "Slovakia's Robert Fico met Putin at the Kremlin and told him the EU's 2027 cutoff of Russian energy is the wrong decision.",
+    "Vodafone UK says fewer than 25,000 customers had data taken in a December 22 breach, including bank account numbers and sort codes.",
+    "The Justice Department missed Congress's December 24 Epstein deadline under a law enacted over Trump's veto, offering a reading room instead of copies."
+  ],
+  "items": [
+    {
+      "slot": 1,
+      "category": "AI Industry",
+      "headline": "Trump lets the AI chip export law take effect without signing it",
+      "body": "Trump said on December 27 that he will not sign the Export Controls Modernization Act of 2026 but will let it become law unsigned, reversing a December 24 statement to NBC that he would sign it. The bill passed the House 331-0 and cleared the Senate without objection. It requires the Commerce Department to deny every license to export the most advanced AI chips, including Nvidia's Blackwell line, to China and other countries of concern. Trump wrote that it \"does serious damage\" to relations with Beijing. AP puts the effective date at January 1, France 24 at January 2.",
+      "plain": "An export license is government permission to sell something abroad. Until now the White House decided case by case which American AI chips Chinese buyers could get, and was granting some. This law removes that discretion: Commerce must refuse the top tier outright. A president has ten days, Sundays excluded, to sign or veto; let the clock run out while Congress sits and the bill becomes law anyway. Trump chose that, registering his objection without spending a veto he would lose.",
+      "why": "Congress, not the White House, now sets the ceiling on AI chip exports, and it set it by a margin no future president can loosen with a pen.",
+      "sources": [
+        {
+          "outlet": "France 24 (AFP)",
+          "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions"
+        },
+        {
+          "outlet": "AP (via US News)",
+          "url": "https://www.usnews.com/news/politics/articles/2026-12-27/trump-says-he-will-let-export-control-bill-become-law-without-his-signature"
+        },
+        {
+          "outlet": "Fortune",
+          "url": "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "category": "International Affairs",
+      "headline": "The US bombs Havana's port and Trump says Cuba's drone and missile program is destroyed",
+      "body": "Trump announced on Truth Social early Monday that US F-35s under Southern Command struck a military facility and a naval shipyard in the Port of Havana, targeting what he called Cuba's offensive drone and missile program. He later said 32 precision-guided bombs were dropped. A US official told NBC News no further strikes are planned. Cuba called the attack a violation of international law and said it wants to avoid escalation. The AP reported it is not clear Cuba has such a program. No casualty figures were released.",
+      "plain": "Cuba is an island about 90 miles from Florida, under US embargo for sixty years and in that time never struck militarily by the United States. Southern Command is the Pentagon branch covering Latin America. The stated reason, a drone and missile program aimed at America, is the part no one has confirmed beyond Trump's own post; the AP notes his military has not described such a threat before. Congress was not asked to authorize it.",
+      "why": "A Democratic-controlled Congress convenes on January 3, and the strike has already produced war-powers objections from Republicans as well as Democrats.",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+        },
+        {
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+        },
+        {
+          "outlet": "Axios",
+          "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions"
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "category": "Economics",
+      "headline": "The yen hits a five-month low despite Japan's highest interest rate since 1995",
+      "body": "The yen weakened past 162 per dollar on Monday, trading between roughly 162.4 and 162.9, its weakest since late July, when Tokyo and Washington intervened jointly to support it. The slide came ten days after the Bank of Japan raised its policy rate to 1.5% in a 7-2 vote, the highest since 1995. The summary of that meeting showed members warning that a weak yen pushes domestic prices up. Thin year-end liquidity amplified the move, and Japan's finance ministry has renewed warnings that it may act.",
+      "plain": "Money chases the better return, so a currency usually strengthens when its central bank raises rates. Japan's did not, because what matters is the gap: 1.5% in Tokyo against 4.00-4.25% in Washington still pays far more in dollars. A weak yen makes Japanese exports cheaper abroad and everything Japan imports, including all its fuel, dearer at home. The finance ministry can buy yen directly to prop it up, but that works for days, not years.",
+      "why": "The Bank of Japan has now raised rates to a 31-year high and still cannot hold its currency, which leaves imported inflation as the problem Japan carries into 2027.",
+      "sources": [
+        {
+          "outlet": "Reuters (via Investing.com)",
+          "url": "https://za.investing.com/news/economy-news/stocks-falter-on-chip-worries-yen-hits-fivemonth-low-4643904"
+        },
+        {
+          "outlet": "AP (via WLKY)",
+          "url": "https://www.wlky.com/article/stocks-us-cuba-strike/74801357"
+        }
+      ]
+    },
+    {
+      "slot": 4,
+      "category": "Healthcare",
+      "headline": "Congo's Ebola outbreak passes 14,000 confirmed cases",
+      "body": "Congo's health ministry said on Sunday that the outbreak declared in May has reached 14,001 confirmed cases and 7,066 deaths, a fatality rate near 50%. The ECDC counted 13,759 cases as of December 22. Eight of the country's 26 provinces are affected, Ituri worst. The pathogen is Bundibugyo ebolavirus, for which no vaccine or treatment is licensed. The WHO says insecurity in Ituri and North Kivu is obstructing the response, and more than 130 attacks on health facilities have been reported since May. Uganda has 20 cases, Kenya nine, Nigeria one.",
+      "plain": "Ebola is not one virus but several close relatives, and Ervebo, the vaccine that worked in past outbreaks, protects only against the Zaire species. This outbreak is a different species, Bundibugyo, so that vaccine is no help and nothing licensed replaces it. Without a vaccine, containment means finding everyone an infected patient touched and watching them for 21 days, which takes clinics and health workers who can work safely. That is what 130 attacks on health facilities have taken away.",
+      "why": "This is already the second-deadliest Ebola outbreak on record, and what is driving it is not a gap in medicine but armed attacks on the clinics doing the containment.",
+      "sources": [
+        {
+          "outlet": "AP (via OPB)",
+          "url": "https://www.opb.org/article/2026/12/27/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says/"
+        },
+        {
+          "outlet": "ECDC",
+          "url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda"
+        },
+        {
+          "outlet": "WHO",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+        }
+      ]
+    },
+    {
+      "slot": 5,
+      "category": "Wildcard - International Affairs",
+      "headline": "Beijing weighs wider rare-earth curbs over the chip law, five days after pledging not to",
+      "body": "China's Commerce Ministry said on December 25 that Beijing would take \"resolute countermeasures\" over the Export Controls Modernization Act, which it said severely undermines bilateral relations. Reuters reported that China is weighing broader rare-earth export restrictions, up to an outright ban, and whether to extend controls to foreign-made chipmaking equipment containing Chinese rare earths. On December 23 the two countries extended their trade truce through July 10, under which China pledged not to expand rare-earth controls. Beijing has not said what it will do, and the Reuters account rests on unnamed sources.",
+      "plain": "Rare earths are seventeen metals used in magnets, and magnets are what make motors, guidance fins and radar work. They are not geologically rare; refining them is the hard part, and China does most of the world's refining. Note what each side is aiming at. The US law blocks chip sales to China; the threatened reply would squeeze the materials American weapons are built from. Both are reaching for the chokepoint the other cannot quickly replace.",
+      "why": "The truce signed five days ago was supposed to take exactly this weapon off the table, which tells you how little either side now expects it to hold.",
+      "sources": [
+        {
+          "outlet": "Reuters (via Taipei Times)",
+          "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869994"
+        },
+        {
+          "outlet": "Reuters (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/politics/articles/china-could-turn-us-chip-193036020.html"
+        }
+      ]
+    },
+    {
+      "slot": 6,
+      "category": "Wildcard - International Affairs",
+      "headline": "A student movement's candidate wins Serbia's presidency as two-thirds of voters stay home",
+      "body": "Radomir Saicic, a 65-year-old chemistry professor backed by the student-led Student List movement, won Sunday's Serbian presidential election with about 84.7% of the vote to Socialist Party leader Ivica Dacic's 8.5%, on preliminary results covering 98.5% of polling stations. Aleksandar Vucic's Serbian Progressive Party boycotted. Turnout was 33.2%, per the monitoring group Crta, against about 69% in the parliamentary vote. The election came two months after the student movement brought down Vucic's government. Saicic said he would be \"president for all.\"",
+      "plain": "A boycott pushes a result two ways at once. With the largest party telling its voters to stay home, the winner's share climbs toward 85% while the number who actually voted falls to a third of the electorate. The margin is enormous and the mandate thin, and the party that stayed away will point at that gap for years. Saicic is a chemist, not a politician, carried in by the protests that toppled the last government.",
+      "why": "Serbia's new president takes office with a near-unanimous result that the country's biggest party will treat as evidence of nothing.",
+      "sources": [
+        {
+          "outlet": "AP (via WTOP)",
+          "url": "https://wtop.com/national/2026/12/early-official-tally-confirms-student-candidate-saicic-won-serbia-presidency/"
+        },
+        {
+          "outlet": "Euronews",
+          "url": "https://euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+        }
+      ]
+    },
+    {
+      "slot": 7,
+      "category": "Wildcard - Economics",
+      "headline": "Markets shrugged off the Havana strike and sold chipmakers instead",
+      "body": "Brent crude rose less than 0.1% to $88.23 a barrel and US benchmark crude 0.1% to $80.96 after the Havana strike, though FXStreet reported WTI above $81 earlier in the session. Cuba produces almost no oil and exports none. The dollar strengthened instead, its Bloomberg index up 0.2%. S&P 500 futures slipped 0.3% to 0.6% as Nvidia, AMD, Intel and Micron fell premarket on the export law. Hong Kong's Hang Seng lost 1%, the KOSPI more than 1%, the Nikkei 0.1% and Taiwan's Taiex 0.4%.",
+      "plain": "Oil prices move on supply, not on drama. Fighting in the Gulf matters because a fifth of the world's oil ships through one narrow strait there; fighting in Cuba does not, because Cuba pumps almost nothing and sells none. What did move was the dollar, which strengthens when investors want somewhere safe, and chipmakers' shares, which fell because the new law permanently closes part of their largest foreign market.",
+      "why": "The market read the day's two events and judged the export-control law, not the first US strike on Cuba in sixty years, to be the bigger economic event.",
+      "sources": [
+        {
+          "outlet": "AP (via WLKY)",
+          "url": "https://www.wlky.com/article/stocks-us-cuba-strike/74801357"
+        },
+        {
+          "outlet": "Rigzone",
+          "url": "https://www.rigzone.com/news/oil_prices_shrug_off_cuba_strikes-28-dec-2026-185408-article/"
+        },
+        {
+          "outlet": "FXStreet",
+          "url": "https://www.fxstreet.com/news/wti-rallies-beyond-8100-as-trump-confirms-precision-strike-against-cuba-202612280747"
+        }
+      ]
+    },
+    {
+      "slot": 8,
+      "category": "Wildcard - International Affairs",
+      "headline": "Slovakia's prime minister goes to the Kremlin to argue against the EU's Russian energy cutoff",
+      "body": "Robert Fico met Vladimir Putin at the Kremlin on Monday for informal talks on trade, energy and security, after a Slovak government jet landed in Moscow on Sunday and Bratislava declined to confirm the trip. Fico told Putin he does not consider the EU's decision to stop buying Russian energy from 2027 to be right, and expects a similar decision on oil that he also opposes. Putin said the visit could help lay groundwork for restoring Russia's relations with Europe. No supply agreement was announced.",
+      "plain": "The EU has agreed to stop buying Russian gas, which for landlocked Slovakia means replacing decades of pipeline supply with gas shipped in by sea and hauled overland, at higher cost. That is the grievance Fico carried to Moscow, and he came home without a deal: the trip produced a photograph and a Russian line about repairing ties with Europe, not gas. Slovakia's Russian gas imports still rose 40% over the first ten months of 2026, per the research group CREA.",
+      "why": "Fico has also ruled out new EU loans to Ukraine, and that bloc's funding decisions need unanimity.",
+      "sources": [
+        {
+          "outlet": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/28/slovak-pm-fico-putin-discuss-ukraine-and-energy-supplies-in-moscow-a812627"
+        },
+        {
+          "outlet": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/94103"
+        }
+      ]
+    },
+    {
+      "slot": 9,
+      "category": "Technology",
+      "headline": "Vodafone says a pre-Christmas breach exposed bank details for under 25,000 UK customers",
+      "body": "Vodafone UK confirmed that an intrusion detected on December 22 exposed data belonging to fewer than 25,000 of its roughly 28 to 30 million UK customers, and began emailing those affected on Sunday, five days later. What was taken varies by customer and includes email addresses, contact details, bank account numbers and sort codes, plus some partial card details and purchase history. Vodafone says passwords and PINs were not taken and services were not disrupted. It has not said how the attackers got in.",
+      "plain": "A sort code and account number are the two numbers on a British bank statement, and together they are what someone needs to set up a direct debit against an account. They are not secret the way a password is, which is why Vodafone can truthfully say no passwords were taken while the loss still matters. The real risk is fraud by persuasion: a caller who already knows your bank details and recent purchases sounds exactly like Vodafone.",
+      "why": "Vodafone still has not said how the attackers got in, which means other customers cannot be told the exposure is closed.",
+      "sources": [
+        {
+          "outlet": "TechRadar Pro",
+          "url": "https://www.techradar.com/pro/vodafone-says-some-customer-details-exposed-in-hack-around-25-000-uk-users-affected-heres-what-we-know"
+        },
+        {
+          "outlet": "Business Today",
+          "url": "https://www.businesstoday.in/technology/news/story/vodafone-data-breach-customer-information-accessed-in-cyberattack-company-confirms-575891-2026-12-28"
+        }
+      ]
+    },
+    {
+      "slot": 10,
+      "category": "Trump News",
+      "headline": "The Justice Department missed Congress's Epstein deadline under a law passed over Trump's veto",
+      "body": "Rep. Robert Garcia, the Oversight Committee's ranking Democrat and incoming chair, wrote to Attorney General Todd Blanche on December 17 requesting all documents, communications and recordings \"referencing and involving Donald Trump,\" with a December 24 deadline. The Epstein Files Transparency Act II, enacted that day when the House voted 415-5 and the Senate 98-1 to override Trump's veto, gives any member of Congress \"full, unredacted access\" within seven days of a written request. The department produced no copies, offering in-person review instead. Rep. Madeleine Dean says that on her fifth reading-room visit, December 21, she was held up two and a half hours despite written confirmation of her appointment and still did not see the 86-page memo she sought. DOJ spokesman Stanley Woodward called the withholding claim \"categorically and unequivocally false.\" Democrats put the withheld total near 2.5 million pages. In November Trump praised his department's \"Herculean Effort\" on the first transparency act; he calls the continuing push a \"Democrat hoax.\" Trump has not been charged with any crime connected to Epstein.",
+      "plain": "A veto override means two-thirds of both chambers made the bill law over the president's objection, so this is not a request the department can negotiate down. The fight is over one word. The law says access must be full and unredacted; the department says a lawmaker may read pages in a secure room, with a minder, and take no copies. Whether that satisfies a statute written to force disclosure is a question for a judge: the law's remedy is a lawsuit, not a penalty.",
+      "why": "Garcia can send a formal notice of illegal withholding that starts a 30-day clock on Blanche, and he takes the committee gavel, and its subpoena power, on January 3.",
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/politics/congress/new-epstein-files-law-democrats-doj-robert-garcia-stanley-woodward-rcna616414"
+        },
+        {
+          "outlet": "The Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/27/congress-justice-department-standoff-release-epstein-files/"
+        },
+        {
+          "outlet": "Rep. Dean's office",
+          "url": "https://dean.house.gov/2026/12/congresswoman-dean-on-not-being-able-to-view-the-epstein-files-at-the-doj"
+        }
+      ]
+    }
+  ]
+}

@@ -1,233 +1,217 @@
 {
-  "date": "2026-12-27",
-  "dateLabel": "Sunday, December 27, 2026",
-  "generated": "2026-12-27T13:04:45Z",
+  "date": "2026-12-28",
+  "dateLabel": "Monday, December 28, 2026",
+  "generated": "2026-12-28T13:18:36Z",
   "tldr": [
-    "SoftBank paused the stock listing meant to raise $5-7 billion of equity for the Ohio campus OpenAI has leased for $430 billion over 20 years.",
-    "Israel killed Hezbollah's chief of staff outside Beirut, the closest strike to the capital since June's ceasefire; Hezbollah confirmed the death.",
-    "China's industrial profits grew 4.9% in November, down from 20.1% in October and the weakest month since August.",
-    "Orlando Health says the attack that has disrupted its hospitals since December 21 is contained, and blames an AI-powered intrusion tool called Artex.",
-    "Trump said he will decide on military action against Cuba within weeks as senators in both parties warned a strike without Congress would be unlawful.",
-    "Singapore attributed breaches affecting 1.1 million people to AI agentic offensive frameworks, naming Artex as the main tool.",
-    "The Wall Street Journal reported North Korean operatives used ChatGPT, Claude, Gemini and Grok at nearly every stage of a $400 million crypto theft ring.",
-    "Iran said tankers exploded on naval mines near the Strait of Hormuz; its own counts range from three to twelve and nobody outside Iran has confirmed it.",
-    "SK hynix began mass production of HBM4E memory months early, an 8-high 32GB stack running above 16 gigabits per second per pin.",
-    "The Pentagon told a court Judge Ana Reyes had modified her transgender troops injunction; she replied that she had not and that the reading was arguably in bad faith."
+    "Trump refused to sign the unanimous AI chip export bill but will let it become law anyway, four days after saying he would sign it.",
+    "US F-35s bombed a military facility and naval shipyard in Havana's port; Trump says 32 precision-guided bombs were dropped and no further strikes are planned.",
+    "The yen fell past 162 per dollar, its weakest since July, ten days after the Bank of Japan raised rates to 1.5%, the highest since 1995.",
+    "Congo's health ministry put the Ebola outbreak at 14,001 confirmed cases and 7,066 deaths, with no licensed vaccine for this species of the virus.",
+    "Beijing promised \"resolute countermeasures\" over the chip law and is weighing wider rare-earth curbs, five days after pledging not to expand them.",
+    "A student movement's candidate won Serbia's presidency with about 84.7% of the vote on 33.2% turnout, after the ruling party boycotted.",
+    "Oil barely moved on the Havana strike because Cuba produces no oil; the dollar rose and chip stocks fell on the export law instead.",
+    "Slovakia's Robert Fico met Putin at the Kremlin and told him the EU's 2027 cutoff of Russian energy is the wrong decision.",
+    "Vodafone UK says fewer than 25,000 customers had data taken in a December 22 breach, including bank account numbers and sort codes.",
+    "The Justice Department missed Congress's December 24 Epstein deadline under a law enacted over Trump's veto, offering a reading room instead of copies."
   ],
   "items": [
     {
       "slot": 1,
       "category": "AI Industry",
-      "headline": "SoftBank pauses the stock listing meant to fund OpenAI's Ohio campus",
-      "body": "Bloomberg reported on December 25 that SoftBank has paused the US listing of SB Energy, the subsidiary building the Piketon, Ohio campus that OpenAI has leased for $430 billion over 20 years. The offering was to raise $5 billion to $7 billion at a $50 billion to $60 billion valuation, supplying the equity for a structure in which SB Energy told regulators on November 19 it intends to borrow up to 90% of each building's cost. Nvidia's second $1.5 billion equity purchase and its credit backstop of up to $105 billion both depend on the listing completing.",
-      "plain": "Building a data center this size takes two kinds of money: borrowed money, and the owner's own money, which lenders insist on seeing first. Selling shares was how SoftBank planned to raise its share. Investors balked at the price, so the borrowing it was meant to unlock is now harder to arrange. Nvidia wrote its support the same way, so most of that arrives only once the share sale is done.",
-      "why": "The largest commitment in the AI buildout now rests on debt markets accepting a project whose equity investors have twice declined to price it.",
+      "headline": "Trump lets the AI chip export law take effect without signing it",
+      "body": "Trump said on December 27 that he will not sign the Export Controls Modernization Act of 2026 but will let it become law unsigned, reversing a December 24 statement to NBC that he would sign it. The bill passed the House 331-0 and cleared the Senate without objection. It requires the Commerce Department to deny every license to export the most advanced AI chips, including Nvidia's Blackwell line, to China and other countries of concern. Trump wrote that it \"does serious damage\" to relations with Beijing. AP puts the effective date at January 1, France 24 at January 2.",
+      "plain": "An export license is government permission to sell something abroad. Until now the White House decided case by case which American AI chips Chinese buyers could get, and was granting some. This law removes that discretion: Commerce must refuse the top tier outright. A president has ten days, Sundays excluded, to sign or veto; let the clock run out while Congress sits and the bill becomes law anyway. Trump chose that, registering his objection without spending a veto he would lose.",
+      "why": "Congress, not the White House, now sets the ceiling on AI chip exports, and it set it by a margin no future president can loosen with a pen.",
       "sources": [
         {
-          "outlet": "Bloomberg (via Dealroom)",
-          "url": "https://dealroom.co/news/184874-softbank-s-sb-energy-ipo-pause-tests-500b-ohio-data-center-plan/"
+          "outlet": "France 24 (AFP)",
+          "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions"
         },
         {
-          "outlet": "TheStreet",
-          "url": "https://www.thestreet.com/latest-news/softbank-paused-ipo-ohio-funding-gap"
+          "outlet": "AP (via US News)",
+          "url": "https://www.usnews.com/news/politics/articles/2026-12-27/trump-says-he-will-let-export-control-bill-become-law-without-his-signature"
         },
         {
-          "outlet": "Infraday",
-          "url": "https://infraday.com/2026/12/25/softbank-sb-energy-ipo-pause-ohio-ai-campus/"
+          "outlet": "Fortune",
+          "url": "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/"
         }
       ]
     },
     {
       "slot": 2,
       "category": "International Affairs",
-      "headline": "Israel kills Hezbollah's chief of staff in the closest strike to Beirut since June's ceasefire",
-      "body": "Hezbollah confirmed on December 27 that its chief of staff was killed the day before by an Israeli strike on an apartment in Dohat al-Hoss, just south of Beirut. Israel identified him as Bilal Abu Issa and Hezbollah as Mohammad Ali Sharaf; the IDF said he had been deputy commander of the Radwan Force and took the top military job in November 2025 after his predecessor was assassinated. It was the closest strike to the capital since the US-brokered ceasefire of June, which Lebanon says the operation violated.",
-      "plain": "Hezbollah is an armed movement in Lebanon that fights Israel and also holds seats in parliament. Its chief of staff runs the fighting force day to day, which makes him among the hardest people in it to replace, and this is the second holder of that job Israel has killed in about a year. The location is the point: June's ceasefire was supposed to stop strikes near Beirut, and this one landed just outside it.",
-      "why": "Israel has shown it will strike the Beirut area to stop Hezbollah rebuilding, leaving the June ceasefire intact on paper and unenforced in practice.",
+      "headline": "The US bombs Havana's port and Trump says Cuba's drone and missile program is destroyed",
+      "body": "Trump announced on Truth Social early Monday that US F-35s under Southern Command struck a military facility and a naval shipyard in the Port of Havana, targeting what he called Cuba's offensive drone and missile program. He later said 32 precision-guided bombs were dropped. A US official told NBC News no further strikes are planned. Cuba called the attack a violation of international law and said it wants to avoid escalation. The AP reported it is not clear Cuba has such a program. No casualty figures were released.",
+      "plain": "Cuba is an island about 90 miles from Florida, under US embargo for sixty years and in that time never struck militarily by the United States. Southern Command is the Pentagon branch covering Latin America. The stated reason, a drone and missile program aimed at America, is the part no one has confirmed beyond Trump's own post; the AP notes his military has not described such a threat before. Congress was not asked to authorize it.",
+      "why": "A Democratic-controlled Congress convenes on January 3, and the strike has already produced war-powers objections from Republicans as well as Democrats.",
       "sources": [
         {
-          "outlet": "The Times of Israel",
-          "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
+          "outlet": "NPR",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
         },
         {
-          "outlet": "The Jerusalem Post",
-          "url": "https://www.jpost.com/israel-news/defense-news/article-919420"
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
         },
         {
-          "outlet": "The Defense Post",
-          "url": "https://thedefensepost.com/2026/12/27/hezbollah-confirms-its-military-chief-was-killed-in-israeli-strike-near-beirut/"
+          "outlet": "Axios",
+          "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions"
         }
       ]
     },
     {
       "slot": 3,
       "category": "Economics",
-      "headline": "China's industrial profit growth falls to a three-month low outside electronics",
-      "body": "China's National Bureau of Statistics reported on December 27 that profits at large industrial firms rose 4.9% year on year in November, down from 20.1% in October and the slowest month since August. For the first eleven months profits were up 14.8%, at 7.45 trillion yuan, on an operating margin of 5.68%. The growth is narrow: electronics profits roughly doubled over those eleven months and high-tech manufacturing rose 51.3%, while utilities fell 17.6% and furniture manufacturing fell 41.7%.",
-      "plain": "Each month China publishes how much its big factories earned. The yearly figure looks strong, but nearly all the strength is in one place: the chips, servers and electronics that go into AI equipment, where profits doubled. Factories making things for ordinary Chinese buyers went the other way, with furniture profits down more than a third. November is the first month the AI surge stopped covering for the rest.",
-      "why": "China's recovery is one industry deep, so any slowdown in global AI hardware orders hits the only part of its industrial economy that is growing.",
+      "headline": "The yen hits a five-month low despite Japan's highest interest rate since 1995",
+      "body": "The yen weakened past 162 per dollar on Monday, trading between roughly 162.4 and 162.9, its weakest since late July, when Tokyo and Washington intervened jointly to support it. The slide came ten days after the Bank of Japan raised its policy rate to 1.5% in a 7-2 vote, the highest since 1995. The summary of that meeting showed members warning that a weak yen pushes domestic prices up. Thin year-end liquidity amplified the move, and Japan's finance ministry has renewed warnings that it may act.",
+      "plain": "Money chases the better return, so a currency usually strengthens when its central bank raises rates. Japan's did not, because what matters is the gap: 1.5% in Tokyo against 4.00-4.25% in Washington still pays far more in dollars. A weak yen makes Japanese exports cheaper abroad and everything Japan imports, including all its fuel, dearer at home. The finance ministry can buy yen directly to prop it up, but that works for days, not years.",
+      "why": "The Bank of Japan has now raised rates to a 31-year high and still cannot hold its currency, which leaves imported inflation as the problem Japan carries into 2027.",
       "sources": [
         {
-          "outlet": "Reuters (via New Straits Times)",
-          "url": "https://www.nst.com.my/business/economy/2026/12/1607138/chinas-industrial-profit-growth-slows-three-month-low-november"
+          "outlet": "Reuters (via Investing.com)",
+          "url": "https://za.investing.com/news/economy-news/stocks-falter-on-chip-worries-yen-hits-fivemonth-low-4643904"
         },
         {
-          "outlet": "Xinhua",
-          "url": "https://english.news.cn/20261227/2f43929b76a84e3583f09df94fb11d4f/c.html"
-        },
-        {
-          "outlet": "CGTN",
-          "url": "https://news.cgtn.com/news/2026-12-27/China-s-industrial-profits-rise-14-8-year-on-year--1Td5PoZE0ec/p.html"
+          "outlet": "AP (via WLKY)",
+          "url": "https://www.wlky.com/article/stocks-us-cuba-strike/74801357"
         }
       ]
     },
     {
       "slot": 4,
       "category": "Healthcare",
-      "headline": "Orlando Health blames an AI-powered intrusion tool for a week of hospital disruption",
-      "body": "Orlando Health, which runs hospitals in Florida and Alabama, says the cyberattack that forced it to take systems offline on December 21 is now contained, and has attributed it to an AI-powered intrusion tool called Artex. Staff reverted to paper charting, surgeries and appointments slipped into January, and the MyChart patient portal is only partly back, with scheduling, bill payment and refills still down; emergency rooms and 911 routing stayed up. The group Vortex claims 10.91 GB across more than 21,000 files, which the health system has not confirmed.",
-      "plain": "Hospitals run on a shared electronic record. Switch it off and nurses go back to clipboards, pharmacists lose the list of what each patient takes, and operations get postponed because nobody can safely check who is allergic to what. Orlando Health shut its own systems down deliberately, the standard way to stop an intruder spreading. The new part is the tool named: Artex wires an AI model into hacking tools so it hunts for weak passwords largely on its own.",
-      "why": "A large hospital system can survive six days on paper, but the tool used against it is now available to organizations with far thinner security budgets.",
+      "headline": "Congo's Ebola outbreak passes 14,000 confirmed cases",
+      "body": "Congo's health ministry said on Sunday that the outbreak declared in May has reached 14,001 confirmed cases and 7,066 deaths, a fatality rate near 50%. The ECDC counted 13,759 cases as of December 22. Eight of the country's 26 provinces are affected, Ituri worst. The pathogen is Bundibugyo ebolavirus, for which no vaccine or treatment is licensed. The WHO says insecurity in Ituri and North Kivu is obstructing the response, and more than 130 attacks on health facilities have been reported since May. Uganda has 20 cases, Kenya nine, Nigeria one.",
+      "plain": "Ebola is not one virus but several close relatives, and Ervebo, the vaccine that worked in past outbreaks, protects only against the Zaire species. This outbreak is a different species, Bundibugyo, so that vaccine is no help and nothing licensed replaces it. Without a vaccine, containment means finding everyone an infected patient touched and watching them for 21 days, which takes clinics and health workers who can work safely. That is what 130 attacks on health facilities have taken away.",
+      "why": "This is already the second-deadliest Ebola outbreak on record, and what is driving it is not a gap in medicine but armed attacks on the clinics doing the containment.",
       "sources": [
         {
-          "outlet": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+          "outlet": "AP (via OPB)",
+          "url": "https://www.opb.org/article/2026/12/27/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says/"
         },
         {
-          "outlet": "Fox 35 Orlando",
-          "url": "https://www.fox35orlando.com/news/orlando-health-restores-some-patient-portal-services-after-cyberattack"
+          "outlet": "ECDC",
+          "url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda"
         },
         {
-          "outlet": "HIPAA Journal",
-          "url": "https://www.hipaajournal.com/orlando-health-cyber-incident/"
+          "outlet": "WHO",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
         }
       ]
     },
     {
       "slot": 5,
       "category": "Wildcard - International Affairs",
-      "headline": "Trump puts a Cuba decision weeks away as senators in his own party warn it needs Congress",
-      "body": "Trump told NBC News he will decide in the next couple of weeks whether to use military force against Cuba, and said nobody knows whether an operation would topple the island's leadership; officials say none has been ordered. At least 16 aerial-refueling aircraft arrived at two Florida installations, which the Pentagon called a routine part of maintaining military readiness. Senators Bill Cassidy, Jerry Moran and Rand Paul and House Minority Leader Hakeem Jeffries all objected on December 26, saying a strike without congressional authorization would violate the War Powers Resolution, which the administration argues is itself unconstitutional.",
-      "plain": "The Constitution gives Congress the power to declare war and the president command of the military, and the line between them has been argued over for 250 years. A 1973 law tried to settle it by requiring authorization for sustained fighting. The administration's position is that the law is invalid, which is why the objections came from Republicans too. Watch the refueling planes rather than the statements: aircraft whose job is extending the range of other aircraft are a precondition for operations.",
-      "why": "The objection is coming from the president's own party, so a Cuba operation would open a constitutional fight in Congress as well as a military one.",
+      "headline": "Beijing weighs wider rare-earth curbs over the chip law, five days after pledging not to",
+      "body": "China's Commerce Ministry said on December 25 that Beijing would take \"resolute countermeasures\" over the Export Controls Modernization Act, which it said severely undermines bilateral relations. Reuters reported that China is weighing broader rare-earth export restrictions, up to an outright ban, and whether to extend controls to foreign-made chipmaking equipment containing Chinese rare earths. On December 23 the two countries extended their trade truce through July 10, under which China pledged not to expand rare-earth controls. Beijing has not said what it will do, and the Reuters account rests on unnamed sources.",
+      "plain": "Rare earths are seventeen metals used in magnets, and magnets are what make motors, guidance fins and radar work. They are not geologically rare; refining them is the hard part, and China does most of the world's refining. Note what each side is aiming at. The US law blocks chip sales to China; the threatened reply would squeeze the materials American weapons are built from. Both are reaching for the chokepoint the other cannot quickly replace.",
+      "why": "The truce signed five days ago was supposed to take exactly this weapon off the table, which tells you how little either side now expects it to hold.",
       "sources": [
         {
-          "outlet": "NBC News",
-          "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569"
+          "outlet": "Reuters (via Taipei Times)",
+          "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869994"
         },
         {
-          "outlet": "CBS News",
-          "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
-        },
-        {
-          "outlet": "Rep. Velazquez",
-          "url": "https://velazquez.house.gov/media-center/press-releases/velazquez-introduces-cuba-war-powers-resolution"
+          "outlet": "Reuters (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/politics/articles/china-could-turn-us-chip-193036020.html"
         }
       ]
     },
     {
       "slot": 6,
-      "category": "Wildcard - AI Industry",
-      "headline": "Singapore blames AI attack frameworks for breaches affecting 1.1 million people",
-      "body": "Singapore's police and its Cyber Security Agency said in a joint statement on December 27 that overseas threat actors used agentic offensive frameworks, software that connects AI models to hacking tools, in the country's recent wave of data breaches, naming Artex as the main one. The breaches exposed personal information on about 1.1 million people held in NHG Health's customer management system, and also hit MoneyMax, Koufu and Aspial Lifestyle. Police said they have identified individuals potentially linked to the breaches and sought foreign law-enforcement assistance.",
-      "plain": "Breaking into a network used to take a skilled person working through it step by step. These frameworks hand most of those steps to an AI model, which can try thousands of passwords and probe thousands of machines without being told what to do next. This is the first time a government has named that kind of tool as the cause of a specific breach wave, and it is the same tool a large American hospital system named this week.",
-      "why": "Naming the framework turns AI-assisted intrusion from a predicted risk into an attributed cause, which is what regulators need before they can require anything.",
+      "category": "Wildcard - International Affairs",
+      "headline": "A student movement's candidate wins Serbia's presidency as two-thirds of voters stay home",
+      "body": "Radomir Saicic, a 65-year-old chemistry professor backed by the student-led Student List movement, won Sunday's Serbian presidential election with about 84.7% of the vote to Socialist Party leader Ivica Dacic's 8.5%, on preliminary results covering 98.5% of polling stations. Aleksandar Vucic's Serbian Progressive Party boycotted. Turnout was 33.2%, per the monitoring group Crta, against about 69% in the parliamentary vote. The election came two months after the student movement brought down Vucic's government. Saicic said he would be \"president for all.\"",
+      "plain": "A boycott pushes a result two ways at once. With the largest party telling its voters to stay home, the winner's share climbs toward 85% while the number who actually voted falls to a third of the electorate. The margin is enormous and the mandate thin, and the party that stayed away will point at that gap for years. Saicic is a chemist, not a politician, carried in by the protests that toppled the last government.",
+      "why": "Serbia's new president takes office with a near-unanimous result that the country's biggest party will treat as evidence of nothing.",
       "sources": [
         {
-          "outlet": "Malay Mail",
-          "url": "https://www.malaymail.com/news/singapore/2026/12/27/ai-tools-used-in-recent-singapore-data-breaches-police-identify-linked-suspects/248657"
+          "outlet": "AP (via WTOP)",
+          "url": "https://wtop.com/national/2026/12/early-official-tally-confirms-student-candidate-saicic-won-serbia-presidency/"
         },
         {
-          "outlet": "AsiaOne",
-          "url": "https://www.asiaone.com/singapore/data-breaches-ai-tools-police-csa"
+          "outlet": "Euronews",
+          "url": "https://euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
         }
       ]
     },
     {
       "slot": 7,
-      "category": "Wildcard - AI Industry",
-      "headline": "North Korean crypto thieves used four American chatbots, Wall Street Journal finds",
-      "body": "A Wall Street Journal investigation published December 25 reported that the North Korean operatives behind the FBI-named FaceStealer scheme used OpenAI's ChatGPT, Anthropic's Claude, Google's Gemini and xAI's Grok at nearly every stage of a crypto-theft operation the FBI ties to more than $400 million in losses and over 1,400 victims. More than 30,000 server access records reviewed by the Journal showed Gemini accessed on 121 days, ChatGPT on 107, Claude on 49 and Grok on 39, for tasks including writing malware, sorting stolen files for crypto wallets and profiling victims to decide whom to impersonate.",
-      "plain": "North Korea funds part of its government by stealing cryptocurrency, which is attractive because it moves across borders without a bank's permission. What the Journal documents is not a new kind of theft but a cheaper one: the chatbots did the writing, sorting and research a larger team of people would otherwise have done. The access logs are the evidence, and they show the work split across four rival American companies, so no single firm's safety rules would have stopped it.",
-      "why": "Four separate firms' safeguards failed against the same customer, which is the argument for screening at the account level rather than inside each model.",
+      "category": "Wildcard - Economics",
+      "headline": "Markets shrugged off the Havana strike and sold chipmakers instead",
+      "body": "Brent crude rose less than 0.1% to $88.23 a barrel and US benchmark crude 0.1% to $80.96 after the Havana strike, though FXStreet reported WTI above $81 earlier in the session. Cuba produces almost no oil and exports none. The dollar strengthened instead, its Bloomberg index up 0.2%. S&P 500 futures slipped 0.3% to 0.6% as Nvidia, AMD, Intel and Micron fell premarket on the export law. Hong Kong's Hang Seng lost 1%, the KOSPI more than 1%, the Nikkei 0.1% and Taiwan's Taiex 0.4%.",
+      "plain": "Oil prices move on supply, not on drama. Fighting in the Gulf matters because a fifth of the world's oil ships through one narrow strait there; fighting in Cuba does not, because Cuba pumps almost nothing and sells none. What did move was the dollar, which strengthens when investors want somewhere safe, and chipmakers' shares, which fell because the new law permanently closes part of their largest foreign market.",
+      "why": "The market read the day's two events and judged the export-control law, not the first US strike on Cuba in sixty years, to be the bigger economic event.",
       "sources": [
         {
-          "outlet": "The Wall Street Journal (via Seoul Economic Daily)",
-          "url": "https://en.sedaily.com/business/2026/12/26/north-korean-hackers-used-chatgpt-gemini-to-steal-crypto"
+          "outlet": "AP (via WLKY)",
+          "url": "https://www.wlky.com/article/stocks-us-cuba-strike/74801357"
         },
         {
-          "outlet": "Crypto Briefing",
-          "url": "https://cryptobriefing.com/north-korean-hackers-ai-chatbots-crypto-theft/"
+          "outlet": "Rigzone",
+          "url": "https://www.rigzone.com/news/oil_prices_shrug_off_cuba_strikes-28-dec-2026-185408-article/"
         },
         {
-          "outlet": "The Express Tribune",
-          "url": "https://tribune.com.pk/story/2647524/north-korean-hackers-use-us-ai-tools-to-steal-over-400m-in-crypto-report"
+          "outlet": "FXStreet",
+          "url": "https://www.fxstreet.com/news/wti-rallies-beyond-8100-as-trump-confirms-precision-strike-against-cuba-202612280747"
         }
       ]
     },
     {
       "slot": 8,
       "category": "Wildcard - International Affairs",
-      "headline": "Iran says tankers are exploding on mines in the Strait of Hormuz, and nobody else can confirm it",
-      "body": "Iran's Revolutionary Guards and regular navy said across December 26 and 27 that oil tankers struck naval mines and caught fire east of the Strait of Hormuz, describing the vessels as smuggling oil inside a forbidden zone, and warned they would punish ships using an alternative southern route. Iran's own counts conflict: Iran International reported three tankers, the Guards put Friday's toll at four, Xinhua reported four on Sunday, and the regular navy gave a two-day tally of twelve. An AFP review of roughly 200 attacks on shipping in the area found no evidence of any vessel striking a mine.",
-      "plain": "The Strait of Hormuz is a narrow channel at the mouth of the Persian Gulf carrying about a fifth of the world's seaborne oil. Mines are explosives that sit in the water and detonate on contact, so unlike a missile they threaten whatever ship arrives. Treat these as claims, not events: they come only from Iranian military statements, they disagree with each other on how many ships were hit, and reporters examining attacks here have found missile and drone damage but no mines.",
-      "why": "Whether the mines exist matters less to oil prices than whether shipowners believe they do, and the warnings alone raise insurance costs on a fifth of the world's oil.",
+      "headline": "Slovakia's prime minister goes to the Kremlin to argue against the EU's Russian energy cutoff",
+      "body": "Robert Fico met Vladimir Putin at the Kremlin on Monday for informal talks on trade, energy and security, after a Slovak government jet landed in Moscow on Sunday and Bratislava declined to confirm the trip. Fico told Putin he does not consider the EU's decision to stop buying Russian energy from 2027 to be right, and expects a similar decision on oil that he also opposes. Putin said the visit could help lay groundwork for restoring Russia's relations with Europe. No supply agreement was announced.",
+      "plain": "The EU has agreed to stop buying Russian gas, which for landlocked Slovakia means replacing decades of pipeline supply with gas shipped in by sea and hauled overland, at higher cost. That is the grievance Fico carried to Moscow, and he came home without a deal: the trip produced a photograph and a Russian line about repairing ties with Europe, not gas. Slovakia's Russian gas imports still rose 40% over the first ten months of 2026, per the research group CREA.",
+      "why": "Fico has also ruled out new EU loans to Ukraine, and that bloc's funding decisions need unanimity.",
       "sources": [
         {
-          "outlet": "Iran International",
-          "url": "https://www.iranintl.com/en/202612260274"
+          "outlet": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/28/slovak-pm-fico-putin-discuss-ukraine-and-energy-supplies-in-moscow-a812627"
         },
         {
-          "outlet": "Anadolu Agency",
-          "url": "https://www.aa.com.tr/en/middle-east/iran-says-4-oil-tankers-hit-naval-mines-near-strait-of-hormuz/4172207"
-        },
-        {
-          "outlet": "Xinhua (via China Daily)",
-          "url": "https://www.chinadaily.com.cn/a/202612/27/WS6b30f97ae4b03ebf851a4988.html"
+          "outlet": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/94103"
         }
       ]
     },
     {
       "slot": 9,
       "category": "Technology",
-      "headline": "SK hynix starts making its next AI memory chip months ahead of schedule",
-      "body": "SK hynix announced on December 27 that it has finished developing HBM4E and begun mass production, ahead of an original target of early 2027. The first product is an 8-high stack of eight 32-gigabit DRAM dies giving 32 gigabytes, running above 16 gigabits per second per pin with roughly 20% better power efficiency than HBM4. Reports describe long-term supply agreements with 14 major customers covering more than half of the company's planned 2027 and 2028 capacity; Samsung's competing effort is focused on 12-high parts.",
-      "plain": "An AI chip computes only as fast as it can be fed data, and high-bandwidth memory is the stack of memory chips bolted beside the processor to feed it. Each generation moves data faster and wastes less electricity, and power is the real limit once tens of thousands of these run in one building. Buyers sign supply contracts years ahead, so arriving months early is how you take the orders before a rival can bid.",
-      "why": "Memory, not processors, is where one company has pulled clearly ahead in the AI supply chain, and that concentration now extends through 2028.",
+      "headline": "Vodafone says a pre-Christmas breach exposed bank details for under 25,000 UK customers",
+      "body": "Vodafone UK confirmed that an intrusion detected on December 22 exposed data belonging to fewer than 25,000 of its roughly 28 to 30 million UK customers, and began emailing those affected on Sunday, five days later. What was taken varies by customer and includes email addresses, contact details, bank account numbers and sort codes, plus some partial card details and purchase history. Vodafone says passwords and PINs were not taken and services were not disrupted. It has not said how the attackers got in.",
+      "plain": "A sort code and account number are the two numbers on a British bank statement, and together they are what someone needs to set up a direct debit against an account. They are not secret the way a password is, which is why Vodafone can truthfully say no passwords were taken while the loss still matters. The real risk is fraud by persuasion: a caller who already knows your bank details and recent purchases sounds exactly like Vodafone.",
+      "why": "Vodafone still has not said how the attackers got in, which means other customers cannot be told the exposure is closed.",
       "sources": [
         {
-          "outlet": "The Korea Times",
-          "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e"
+          "outlet": "TechRadar Pro",
+          "url": "https://www.techradar.com/pro/vodafone-says-some-customer-details-exposed-in-hack-around-25-000-uk-users-affected-heres-what-we-know"
         },
         {
-          "outlet": "Korea JoongAng Daily",
-          "url": "https://www.koreajoongangdaily.com/business/sk-hynix-begins-hbm4e-mass-productionnbsp/13041265"
-        },
-        {
-          "outlet": "SK hynix newsroom",
-          "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+          "outlet": "Business Today",
+          "url": "https://www.businesstoday.in/technology/news/story/vodafone-data-breach-customer-information-accessed-in-cyberattack-company-confirms-575891-2026-12-28"
         }
       ]
     },
     {
       "slot": 10,
       "category": "Trump News",
-      "headline": "A judge told the Pentagon it had misread her own order, and called the reading arguably in bad faith",
-      "body": "On December 26 Judge Ana Reyes denied the government's motion to stay her injunction in Talbott v. United States, the challenge to Executive Order 14183 barring transgender people from military service, after it told the court she had modified that injunction at a December 17 hearing and that it was appealing the modification. In a 17-page memorandum she wrote that 'The Court made no modification and issued no new ruling' and 'But there is nothing to appeal,' called the government's reading 'erroneous' and, per reporting on the order, described the interpretation its attorneys advanced as arguably in bad faith. The dispute began with a December 15 Army memorandum telling a returning plaintiff to serve under birth-sex standards.",
-      "plain": "You can appeal a ruling you lost, but only an actual ruling. The government told the appeals court that Reyes had changed her order at a hearing and that it was appealing the change. She answered that she had changed nothing, so there was nothing to appeal, and that her words had been read wrongly. The sharpest line is procedural: she suggested the lawyers' reading may have been advanced in bad faith, and noted in a footnote that ignoring a court order can bring contempt proceedings.",
-      "why": "Contempt remains a warning and not a finding, but the judge hearing the case has now told the government its account of what she ruled was not accurate.",
+      "headline": "The Justice Department missed Congress's Epstein deadline under a law passed over Trump's veto",
+      "body": "Rep. Robert Garcia, the Oversight Committee's ranking Democrat and incoming chair, wrote to Attorney General Todd Blanche on December 17 requesting all documents, communications and recordings \"referencing and involving Donald Trump,\" with a December 24 deadline. The Epstein Files Transparency Act II, enacted that day when the House voted 415-5 and the Senate 98-1 to override Trump's veto, gives any member of Congress \"full, unredacted access\" within seven days of a written request. The department produced no copies, offering in-person review instead. Rep. Madeleine Dean says that on her fifth reading-room visit, December 21, she was held up two and a half hours despite written confirmation of her appointment and still did not see the 86-page memo she sought. DOJ spokesman Stanley Woodward called the withholding claim \"categorically and unequivocally false.\" Democrats put the withheld total near 2.5 million pages. In November Trump praised his department's \"Herculean Effort\" on the first transparency act; he calls the continuing push a \"Democrat hoax.\" Trump has not been charged with any crime connected to Epstein.",
+      "plain": "A veto override means two-thirds of both chambers made the bill law over the president's objection, so this is not a request the department can negotiate down. The fight is over one word. The law says access must be full and unredacted; the department says a lawmaker may read pages in a secure room, with a minder, and take no copies. Whether that satisfies a statute written to force disclosure is a question for a judge: the law's remedy is a lawsuit, not a penalty.",
+      "why": "Garcia can send a formal notice of illegal withholding that starts a 30-day clock on Blanche, and he takes the committee gavel, and its subpoena power, on January 3.",
       "sources": [
         {
-          "outlet": "Mediaite",
-          "url": "https://www.mediaite.com/media/news/there-is-nothing-to-appeal-judge-gives-scathing-rebuke-to-trump-administration-on-transgender-soldiers-order/"
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/politics/congress/new-epstein-files-law-democrats-doj-robert-garcia-stanley-woodward-rcna616414"
         },
         {
-          "outlet": "Forbes",
-          "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/26/judge-blocks-trumps-effort-to-pause-ruling-against-transgender-troop-ban/"
+          "outlet": "The Washington Times",
+          "url": "https://www.washingtontimes.com/news/2026/dec/27/congress-justice-department-standoff-release-epstein-files/"
         },
         {
-          "outlet": "The Advocate",
-          "url": "https://www.advocate.com/politics/national/talbott-emergency-hearing-ana-reyes"
+          "outlet": "Rep. Dean's office",
+          "url": "https://dean.house.gov/2026/12/congresswoman-dean-on-not-being-able-to-view-the-epstein-files-at-the-doj"
         }
       ]
     }
