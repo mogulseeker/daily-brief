@@ -1,213 +1,233 @@
 {
-  "date": "2026-12-29",
-  "dateLabel": "Tuesday, December 29, 2026",
-  "generated": "2026-12-29T13:17:17Z",
+  "date": "2026-12-30",
+  "dateLabel": "Wednesday, December 30, 2026",
+  "generated": "2026-12-30T13:14:55Z",
   "tldr": [
-    "Chip export limits on China become law without Trump's signature; the Blackwell ban starts January 1.",
-    "US aircraft bomb a military site in Havana; Cuba severs diplomatic ties and the House readies a war powers vote.",
-    "Oil nears $91 as tanker attacks continue in the Strait of Hormuz and the US emergency reserve hits a 44-year low.",
-    "Twenty insurers are now suing CMS over 2027 Medicare Advantage ratings worth $4.4 billion to them.",
-    "China's 81-article draft Artificial Intelligence Law gets its first reading in the National People's Congress.",
-    "Taiwan publicly corrects Trump after he described the island as part of China.",
-    "Russian strikes kill four in Ukraine and darken Kyiv; Zelenskyy warns of a 70-missile attack this week.",
-    "Surgery Partners opens talks with UnitedHealth over a bid topping its agreed $6 billion sale.",
-    "The Pentagon drops China's largest memory chipmaker from its military-linked list after a court ruling.",
-    "A judge Trump called a \"crazed lunatic\" refuses his Justice Department's bid to move her case."
+    "Alphabet tells the SEC an attacker copied code from two Gemini 4 models over Christmas, and classifies the breach as financially material.",
+    "Britain and France refuse to back the US strikes on Cuba at an emergency Security Council meeting that ends without a vote.",
+    "The year's final Treasury auction goes badly: $44 billion of seven-year notes clear at 4.985% with the weakest indirect demand since 2021.",
+    "Trump signs the Health Care Extenders and Improvement Act, writing hospital price disclosure into statute and banning PBM spread pricing in Medicaid.",
+    "Russia fires about 55 missiles and 350 drones hours before a 48-hour New Year truce, as 1,400 prisoners are exchanged in Belarus.",
+    "Seven current and former OpenAI, Anthropic and Meta researchers swear in court filings that safety testing was cut short before model launches.",
+    "Oracle is borrowing up to $15.7 billion from Broadcom to buy OpenAI's custom chips and lease them back to OpenAI.",
+    "AdventHealth's Florida hospitals go out of network for UnitedHealthcare Medicare Advantage on January 1 with no deal in place.",
+    "Apple accepts a roughly 30% increase in what it pays Samsung for phone memory as chipmakers shift capacity to AI servers.",
+    "A federal judge rules that selling Wall Street early access to Trump's Truth Social posts for up to $100,000 a month is likely unconstitutional."
   ],
   "items": [
     {
       "slot": 1,
       "category": "AI Industry",
-      "headline": "Chip export limits on China become law without Trump's signature",
-      "body": "The Export Controls Modernization Act of 2026 (S. 6088) becomes law without President Trump's signature, after he posted on December 27 that he would neither sign nor veto it, reversing a pledge made three days earlier. Congress passed it without a dissenting vote: unanimous consent in the Senate on December 20, then 331-0 in the House on December 21. From January 1 the Commerce Department may not license the most advanced AI chips, including Nvidia's Blackwell line, for sale into China, and exporters must verify where data-center chips physically end up.",
-      "plain": "Advanced AI chips are the processors that train and run large AI systems, and Nvidia's Blackwell is the most powerful line sold commercially. Congress banned selling them to Chinese buyers and required exporters to prove where each data-center chip ends up, because chips have been reaching China through third countries. Trump said the ban hurts US business, but vetoing a bill with zero opposing votes would almost certainly have been overridden. Letting it pass unsigned registers the objection while the ban takes effect anyway.",
-      "why": "Chip access to China had been presidential discretion Trump used as trade leverage; it is now statute, so the next concession to Beijing would require an act of Congress rather than a decision at the White House.",
+      "headline": "Alphabet tells investors a hacker stole code from two Gemini models",
+      "body": "Alphabet filed a Form 8-K on December 29 disclosing that an attacker exploited a vulnerability involving an employee credential to copy code from two AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, during a December 24-25 intrusion into a standalone cloud testing environment. Google says it cut off the access, found no evidence of model tampering or of access to customer, user or training data, and is working with law enforcement. The filing does not say whether model weights were taken. Cybersecurity stocks rose: Fortinet 3.8%, CrowdStrike and Palo Alto Networks 3.7% each.",
+      "plain": "An 8-K is the form a public company files when investors need to know something immediately, and Item 1.05 of it is reserved for hacks the company itself judges financially material. What was taken is source code, the instructions describing how a model is built and run, not the weights, the vast table of numbers that is the trained model. Code without weights is a blueprint without the building. Google has not said whether the weights are safe, and that silence is the part worth watching.",
+      "why": "A company only files under Item 1.05 when it expects the incident to matter to the share price, so Alphabet's own lawyers have classified an AI code theft as a financial event rather than an IT problem.",
       "sources": [
         {
-          "outlet": "NBC News",
-          "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+          "outlet": "SEC EDGAR (Alphabet Form 8-K)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm"
         },
         {
-          "outlet": "ABC News",
-          "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+        },
+        {
+          "outlet": "DQ India",
+          "url": "https://www.dqindia.com/cybersecurity/alphabet-discloses-gemini-4-code-theft-as-a-material-cybersecurity-incident-12963851"
         }
       ]
     },
     {
       "slot": 2,
       "category": "International Affairs",
-      "headline": "US strikes Havana and Cuba severs diplomatic relations",
-      "body": "US aircraft struck four warehouse units at a military facility and naval shipyard in the Port of Havana at about 2:57 a.m. local time on December 28, in what the White House called a precision strike on Cuba's drone and missile program. President Miguel Diaz-Canel said one person was injured, called the attack \"entirely unjustified,\" and then cut diplomatic relations with Washington and suspended deportation flights. Trump said \"Phase 1\" was \"not the end,\" while telling reporters at Mar-a-Lago the same day that he had seen no direct evidence Cuba was planning an attack.",
-      "plain": "Cuba is an island about 90 miles from Florida that Washington has treated as an adversary since 1960. The administration says Cuba was building attack drones and torpedoes, and bombed the warehouses it says held them. Trump then said he had no specific evidence of a planned attack; researchers who examined the images the administration released said the drones appeared to pose little threat. Cutting diplomatic relations means the two governments no longer have embassies talking to each other, which removes the usual way of defusing whatever happens next.",
-      "why": "Strikes on a neighboring capital without congressional authorization set up a war powers fight that will test whether a Congress under divided control can still constrain military action.",
+      "headline": "Britain and France decline to back the US at the Security Council over Cuba",
+      "body": "At an emergency UN Security Council meeting on December 29, the United Kingdom and France, both permanent members and NATO allies, refused to back Washington's December 28 strikes on four warehouse units in the Port of Havana. The UK ambassador said she had seen no evidence the attack was lawful; France's envoy relayed President Macron's statement that it violated international law. China and Russia condemned the strikes, and Cuba's ambassador Ernesto Soberon Guzman called them illegal and unprovoked. The council adjourned its 10,314th meeting without putting any resolution to a vote.",
+      "plain": "The Security Council is the UN body that can authorize force or sanctions, and five countries hold permanent vetoes: the US, UK, France, Russia and China. Usually the Western three line up together, which is why this was unusual. Britain and France did not vote against the US, since nothing was voted on; they said publicly they saw no legal basis for bombing Cuba. Washington relies on allies for the cover that makes military action defensible, and the two whose word carries most at the UN withheld it.",
+      "why": "Washington can still act without allied endorsement, but losing it at the Security Council raises the diplomatic price of a second round of strikes that Trump has said is coming.",
       "sources": [
         {
-          "outlet": "NBC News",
-          "url": "https://www.nbcnews.com/world/latin-america/live-blog/live-updates-trump-cuba-attack-scrutiny-congress-world-havana-strikes-rcna616873"
+          "outlet": "Reuters (via U.S. News)",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-29/un-chief-calls-for-restraint-at-security-council-meeting-on-cuba-strikes"
         },
         {
-          "outlet": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/show/trump-defends-cuba-strikes-but-critics-question-evidence-of-weapons-threat"
+          "outlet": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/world/2026-12-29-watch-uk-and-france-break-with-us-at-security-council-over-cuba-strikes/"
         },
         {
-          "outlet": "MPR News",
-          "url": "https://www.mprnews.org/story/2026/12/29/trump-officials-give-reasons-to-justify-cuban-airstrikes-drones-monroe-doctrine"
+          "outlet": "Swarajya",
+          "url": "https://swarajyamag.com/world/un-security-council-holds-emergency-meeting-over-us-strikes-on-cuba-britain-france-break-ranks-with-washington"
         }
       ]
     },
     {
       "slot": 3,
       "category": "Economics",
-      "headline": "Oil climbs toward $91 as tanker attacks continue in the Strait of Hormuz",
-      "body": "Brent crude traded near $90.95 a barrel on Tuesday morning, after settling at $90.15 on Monday, following UK Maritime Trade Operations reports that two tankers were struck near Oman in the Strait of Hormuz. At least nine vessels have been attacked in the Gulf region since December 24, and the US military said it destroyed an Iranian sea drone suspected of laying mines. Brent is up roughly 50% across 2026, and Strategic Petroleum Reserve stocks fell last week to 255.7 million barrels, the lowest in records going back to 1982.",
-      "plain": "The Strait of Hormuz is a narrow sea passage at the mouth of the Persian Gulf that about a fifth of the world's oil travels through, with no alternative route. When ships there are hit, war-risk insurance premiums rise and some owners refuse the passage, so the same oil costs more before anything is actually destroyed. The Strategic Petroleum Reserve is the emergency stockpile a president can release to push pump prices down; at its lowest level since 1982, that tool is close to spent.",
-      "why": "Energy feeds into nearly every other price, so a sustained oil rise lands on an inflation rate already above target and makes the two further Fed rate increases implied by its own December projections more likely rather than less.",
+      "headline": "The last Treasury auction of 2026 draws the weakest foreign demand since 2021",
+      "body": "The Treasury sold $44 billion of seven-year notes on December 29 at a high yield of 4.985%, up from 4.708% at the prior auction and about 1.5 basis points above the 4.970% the market expected, the widest such gap for this maturity since December 2023. Bid-to-cover fell to 2.296 from 2.430. Indirect bidders, mostly foreign central banks and institutions, took 50.53% against 58.20% previously, their smallest share since February 2021, leaving primary dealers with 15.5% of competitive awards versus 8.6% in November. The 10-year yield rose about 6 basis points to roughly 5.10%.",
+      "plain": "The government borrows by auctioning notes, and the interest it pays is set by how many buyers turn up. Bid-to-cover is dollars bid per dollar offered, so 2.3 means demand was just over twice the supply. Indirect bidders are mostly foreign buyers, and their share fell to the lowest in nearly five years, leaving Wall Street dealers stuck with more of the paper than they wanted. Thin year-end trading exaggerates this, so one weak auction is a signal, not proof.",
+      "why": "The government has to refinance trillions in 2027 at whatever rate buyers demand, so softer demand at the long end raises the interest bill for the federal budget and for every mortgage and corporate loan priced off it.",
       "sources": [
         {
-          "outlet": "Reuters (via Arab News)",
-          "url": "https://www.arabnews.pk/business/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern-3011343"
+          "outlet": "Longbridge",
+          "url": "https://longbridge.com/en/news/310008294"
         },
         {
-          "outlet": "OilPrice.com",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html"
+          "outlet": "TokenPost",
+          "url": "https://www.tokenpost.com/news/investing/83718"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
         }
       ]
     },
     {
       "slot": 4,
       "category": "Healthcare",
-      "headline": "Twenty insurers now suing CMS over 2027 Medicare Advantage quality ratings",
-      "body": "At least 20 health insurers have now sued the Centers for Medicare & Medicaid Services over their 2027 Medicare Advantage star ratings, arguing the agency graded them on quality measures it never put through formal rulemaking; the plans say the ratings cost them more than $4.4 billion in rebates and bonus payments. Centene, Elevance Health and UPMC Health Plan have added First Amendment retaliation claims over a November 25 CMS memo warning that a court-ordered recalculation could leave ratings higher, unchanged or lower. The suits follow Clover Health's win in May 2026, now on appeal to the Eleventh Circuit.",
-      "plain": "Medicare Advantage is the private-insurer version of Medicare, now covering more than half of everyone on Medicare. CMS grades each plan from one to five stars, and plans at four or better collect large bonus payments, so half a star can be worth hundreds of millions of dollars. The insurers are not arguing they deserve better grades; they say CMS changed the measuring stick without the public rule-writing process the law requires. Three now also claim CMS threatened their ratings because they sued.",
-      "why": "If the courts agree, CMS loses the ability to tighten Medicare Advantage quality standards quickly, and billions of dollars in bonus payments end up being set by judges rather than by the agency that writes the measures.",
+      "headline": "Trump signs the bipartisan health package into law",
+      "body": "President Trump signed the Health Care Extenders and Improvement Act on December 29, after the House passed it 358-6 on December 14 and the Senate cleared it by voice vote on December 20. The law moves hospital and insurer price disclosure from regulation into statute and adds penalties for non-compliance, requiring hospitals to post prices for at least 300 shoppable services from January 1, 2028. It extends temporary Medicare physician fee relief through 2027, delays Medicaid disproportionate share and clinical lab cuts to 2028, and bans pharmacy benefit manager spread pricing in Medicaid managed care. It omits a $35 monthly insulin cap.",
+      "plain": "Prices for the same procedure can differ several-fold between two hospitals in one city, and the rule requiring hospitals to publish them was until now a regulation any administration could rewrite alone. In statute, it takes an act of Congress to undo. Spread pricing is when the middleman handling drug coverage for an insurer bills it more than it pays the pharmacy and quietly keeps the difference; that is now banned in Medicaid. The catch is timing: the hard requirements do not bite until 2028.",
+      "why": "Congress wrote price transparency and PBM limits into law while declining to cap insulin costs, which marks where the bipartisan consensus on health care currently stops.",
       "sources": [
         {
-          "outlet": "Becker's Payer Issues",
-          "url": "https://www.beckerspayer.com/payer/medicare-advantage/5-payers-suing-over-2027-medicare-advantage-star-ratings/"
+          "outlet": "Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-signs-sweeping-bipartisan-health-220915836.html"
         },
         {
-          "outlet": "Healthcare Dive",
-          "url": "https://www.healthcaredive.com/news/medicare-advantage-star-ratings-lawsuits-tracker/875839/"
+          "outlet": "Becker's Hospital Review",
+          "url": "https://www.beckershospitalreview.com/hospital-management-administration/trump-signs-healthcare-package-into-law-6-things-to-know/"
+        },
+        {
+          "outlet": "Fierce Healthcare",
+          "url": "https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements"
         }
       ]
     },
     {
       "slot": 5,
-      "category": "Wildcard - AI Industry",
-      "headline": "China's draft Artificial Intelligence Law gets its first reading",
-      "body": "China's State Council submitted a draft Artificial Intelligence Law to the Standing Committee of the National People's Congress, which gave it a first reading on December 28 at a session running through December 31. The draft runs to six chapters and 81 articles, sets up a tiered system in which oversight intensity tracks an application's assessed risk level, assigns liability for unmet safety duties, and would consolidate a patchwork of ministerial rules on recommendation algorithms, deep synthesis, generative AI and AI companions. The full text has not been published and the draft was not adopted at this reading.",
-      "plain": "China has regulated AI through separate rules from individual ministries, each covering one use such as recommendation feeds or deepfakes. This draft would replace that with one national law sorting AI uses into risk tiers and applying heavier obligations to riskier ones, broadly the approach the European Union took. A first reading is the opening step, not passage, and the text is still not public, so the detail that matters most is unknown. What is clear is the direction: Beijing wants a single comprehensive statute.",
-      "why": "A single Chinese AI statute gives Beijing a framework it can promote to other countries, competing with the EU's AI Act at a moment when the US approach to AI governance runs mainly through export controls rather than domestic law.",
+      "category": "Wildcard - International Affairs",
+      "headline": "Russia hits Ukraine's power grid hours before a New Year truce as 1,400 prisoners change hands",
+      "body": "President Zelenskyy said Russia launched about 55 missiles, 15 of them ballistic, and nearly 350 drones overnight into December 30, hours before a US-brokered 48-hour New Year ceasefire was due to start. The strikes hit energy and water infrastructure, cutting power in ten regions and disrupting heating and water in parts of Kyiv and across large areas of Odesa in midwinter. Russia's Defence Ministry said it targeted drone assembly sites and downed at least 69 Ukrainian drones. Separately, the two sides began exchanging 1,400 prisoners of war, 700 each, in Belarus, the largest swap of the nearly five-year war.",
+      "plain": "Power stations are the target because electricity runs the heating in a country where winter sits well below freezing, so wrecking the grid attacks civilians without attacking them directly. A 48-hour ceasefire ends nothing; it pauses the shooting over a holiday. The sequencing is deliberate: strike the grid just before the truce starts and the damage is done, then the pause shields you from retaliation. The swap is the one concrete result of the US-led peace effort.",
+      "why": "The largest prisoner swap of the war and the heaviest strike wave in weeks arrived in the same 24 hours, which is the clearest measure yet of how little the ceasefire track has constrained the fighting.",
       "sources": [
         {
-          "outlet": "CGTN",
-          "url": "https://news.cgtn.com/news/2026-12-24/China-s-top-legislature-to-review-draft-AI-law-financial-bills-1T8LvEZj2mI/p.html"
+          "outlet": "ABC (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466"
         },
         {
-          "outlet": "Shanghai Centre for Legal Affairs",
-          "url": "https://scla.world/legal-observatory/chinas-top-legislature-to-review-draft-ai-finance-and-criminal-procedure-bills-a/"
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019"
+        },
+        {
+          "outlet": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-russia-intensifies-attacks-on-ukraine-ahead-of-2nd-holiday-ceasefire"
         }
       ]
     },
     {
       "slot": 6,
-      "category": "Wildcard - International Affairs",
-      "headline": "Taiwan rebukes Trump after he described the island as part of China",
-      "body": "Taiwan's Foreign Ministry rejected Trump's characterization of the island as part of China, after he wrote on Truth Social on December 27, in a post attacking the chip export bill, that \"almost all Chips are made in China (Taiwan!).\" The ministry said \"Taiwan is Taiwan\" and that the People's Republic of China has never governed the island. Reuters reported the remarks raised alarm in Taipei about a shift in US policy, and the opposition Kuomintang demanded on Tuesday that President Lai Ching-te explain what assurances he has had from Washington.",
-      "plain": "Taiwan is a self-governing democracy of about 23 million people that China claims as its territory. For decades the US has held a deliberately ambiguous line: it does not say Taiwan is an independent country, and it does not say Taiwan belongs to China. Trump's post resolved that ambiguity inside a parenthesis, and was also wrong about manufacturing, since the most advanced chips are made in Taiwan rather than China. Taiwan's government answered unusually bluntly for an ally that normally avoids correcting Washington in public.",
-      "why": "That studied ambiguity is what simultaneously deters a Chinese invasion and a Taiwanese declaration of independence, so an offhand presidential sentence that erodes it carries more risk than a deliberate policy change would.",
+      "category": "Wildcard - AI Industry",
+      "headline": "Researchers swear in court that safety testing was shortened before model launches",
+      "body": "Seven current and former researchers at OpenAI, Anthropic and Meta filed sworn declarations backing a four-state lawsuit that seeks to pause advanced AI releases until independent review certifies them safe, Reuters reported December 29. Former OpenAI researcher Jasmine Wang declared management repeatedly asked to shorten external safety testing windows, in some cases to a few days. Former Anthropic researcher Mrinank Sharma declared the company narrowed which risks had to be guarded against before releasing Claude Opus 4. Former OpenAI researcher Tomek Korbak declared safety staff were asked to support risk assessments only after a release decision was made. Both companies dispute the accounts.",
+      "plain": "A sworn declaration is signed under penalty of perjury, which is why it carries more weight than an anonymous leak: the signer can be prosecuted for lying. The claim is about sequence, not outcome. Normally you test a model, read the results, then decide whether to ship. These declarations describe the decision coming first and the paperwork assembled afterwards to match it. No court has ruled on any of this, both companies dispute it, and Reuters could not independently verify the accounts.",
+      "why": "The states' case no longer rests on outside inference about how safety testing works inside these labs, because people who ran that testing have now described it on the record.",
       "sources": [
         {
-          "outlet": "NBC News",
-          "url": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707"
+          "outlet": "The Next Web",
+          "url": "https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations"
         },
         {
-          "outlet": "The Washington Post",
-          "url": "https://www.washingtonpost.com/world/2026/12/28/taiwan-rebukes-trump-over-remarks-suggesting-island-is-part-china/"
+          "outlet": "International Business Times UK",
+          "url": "https://www.ibtimes.co.uk/openai-researcher-promotion-ai-safety-concerns-1841697"
         },
         {
-          "outlet": "Forbes",
-          "url": "https://www.forbes.com/sites/conormurray/2026/12/28/trump-shocks-by-calling-taiwan-part-of-china-diplomatic-malpractice/"
+          "outlet": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/openai-anthropic-researchers-allege-safety-cuts-in-court-filings"
         }
       ]
     },
     {
       "slot": 7,
-      "category": "Wildcard - International Affairs",
-      "headline": "Russian strikes kill four in Ukraine as Kyiv warns of a larger attack",
-      "body": "Russian strikes on Monday killed four people in Ukraine, three in a house in Zaporizhzhia and one in an attack on transport infrastructure in Zhytomyr region, and caused new blackouts in Kyiv that DTEK, Ukraine's largest private energy company, attributed to the attacks. President Volodymyr Zelenskyy said intelligence shows Russia preparing \"a new massive strike\" this week, which Ukraine's General Staff said could involve as many as 70 missiles. The Christmas truce expired December 25; further pauses are planned for December 31 to January 2 and January 6 to 8.",
-      "plain": "The two sides agreed to a series of short holiday pauses rather than a real ceasefire, and the gaps between them are being used for heavy attacks. Russia's main target is Ukraine's electricity grid in midwinter, because destroying power plants and substations makes cities hard to live in without having to capture them. The warning about 70 missiles matters because air defenses hold a limited number of interceptors, so a large enough salvo gets weapons through by arithmetic alone.",
-      "why": "Agreeing to truces while preparing a mass strike for the intervals between them indicates Moscow is treating the holiday pauses as cover rather than as a first step toward a settlement.",
+      "category": "Wildcard - AI Industry",
+      "headline": "Oracle is borrowing from Broadcom to buy OpenAI's chips and rent them back",
+      "body": "The Information reported on December 29, citing two people familiar with the deal, that Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy the custom AI chip OpenAI and Broadcom developed, codenamed Jalapeno, with Oracle owning the chips and leasing them to OpenAI. Reuters relayed the report and said it could not immediately verify it. The structure matches two December filings in which neither company named the other: Oracle disclosed a loan of up to $15.7 billion from a supplier, and Broadcom a credit facility of the same size for an unnamed customer.",
+      "plain": "Follow the money in a circle. Broadcom helps build the chip, lends Oracle the money to buy it, and Oracle rents it to OpenAI, which co-designed it but cannot easily fund it. A seller financing the purchase of its own product is called vendor financing, and it flatters the seller: the sale books now while the repayment risk sits years out. The $15.7 billion is the figure in the filings; the quoted $16 billion is a rounded headline.",
+      "why": "When the chip vendor, the cloud landlord and the model developer are each lending the next one the money to keep buying, an AI slowdown stops being one company's problem.",
       "sources": [
         {
-          "outlet": "AP (via PBS NewsHour)",
-          "url": "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire"
+          "outlet": "The Information",
+          "url": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips"
         },
         {
-          "outlet": "The Washington Times",
-          "url": "https://www.washingtontimes.com/news/2026/dec/28/russian-strikes-ukraine-kill-four-bring-new-blackouts-ahead-planned/"
+          "outlet": "Reuters (via Investing.com)",
+          "url": "https://www.investing.com/news/stock-market-news/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports-5107061"
+        },
+        {
+          "outlet": "Verdict",
+          "url": "https://www.verdict.co.uk/oracle-16bn-broadcom-loan-openai/"
         }
       ]
     },
     {
       "slot": 8,
       "category": "Wildcard - Healthcare",
-      "headline": "Surgery Partners opens talks over a rival bid for its surgery centers",
-      "body": "Surgery Partners' special committee determined on December 28 that an unsolicited offer of $28 a share in cash, plus up to $2 a share contingent, would reasonably be expected to result in a \"superior proposal,\" which lets the company negotiate with the bidder. Fierce Healthcare and other trade press identify the bidder as UnitedHealth Group, following Bloomberg's November reporting; the company's own filings describe it only as a third party. The finding does not let Surgery Partners, which operates more than 200 surgical facilities, terminate its $25-a-share agreement with HealthSpan Partners, an affiliate of Bon Secours Mercy Health, valued at up to about $6 billion.",
-      "plain": "Surgery Partners runs outpatient surgery centers, where procedures such as knee scopes and cataract surgery happen outside a hospital at lower cost. Two very different buyers want it: a Catholic hospital system, and the largest health insurer in the country, which already employs or affiliates with tens of thousands of doctors. A \"superior proposal\" finding is a contractual step, not a decision; it only unlocks permission to talk. The same committee rejected the same bid in November, citing the antitrust risk.",
-      "why": "If the insurer wins, it would own a large share of the surgery centers whose claims it also approves, which is precisely the vertical-integration question antitrust regulators have been circling around UnitedHealth for years.",
+      "headline": "AdventHealth's Florida hospitals leave UnitedHealthcare's Medicare Advantage network on January 1",
+      "body": "AdventHealth's Florida hospitals, physicians and services go out of network for UnitedHealthcare Medicare Advantage members on January 1, 2027, with no replacement contract reported as of December 30. AdventHealth said UnitedHealthcare had not agreed to fair terms. Neither company has said how many members are affected; the Ocala Gazette puts UnitedHealthcare at roughly 27,000 Medicare Advantage members in Marion County alone. It is part of a wider wave of January 1 terminations: White River Health in Arkansas leaves UnitedHealthcare, Vanderbilt Health leaves Aetna, and Ascension's Texas contract with UnitedHealthcare expires the same day.",
+      "plain": "Medicare Advantage is Medicare run by private insurers, which take a fixed payment per enrollee and decide what care to approve. Hospitals say the payments are too low and the approvals too slow, so more are refusing to renew. Patients keep their insurance but lose the negotiated rate at that hospital, meaning higher bills or a longer drive. A hospital leaving a network is not a plan shutting down, so the guaranteed right to buy a supplemental Medigap policy does not apply.",
+      "why": "Hospitals walking away from the largest Medicare Advantage insurer is the clearest evidence that the programme's payment rates have fallen below what providers will accept, and the patients absorb the gap.",
       "sources": [
         {
-          "outlet": "Fierce Healthcare",
-          "url": "https://www.fiercehealthcare.com/providers/bon-secours-mercy-health-acquire-majority-stake-surgery-partners"
+          "outlet": "WFLA",
+          "url": "https://www.wfla.com/news/hillsborough-county/unitedhealthcare-ends-contract-with-adventhealth/"
         },
         {
-          "outlet": "Becker's ASC Review",
-          "url": "https://www.beckersasc.com/asc-transactions-and-valuation-issues/healthspan-raises-surgery-partners-offer-to-up-to-6b-after-rival-bid-8-things-to-know/"
-        },
-        {
-          "outlet": "SEC EDGAR",
-          "url": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926124236/tm2629312d1_ex99-1.htm"
+          "outlet": "Goodsurance",
+          "url": "https://www.goodsurance.com/news/2026-12-26-adventhealth-uhc-florida-medicare-advantage-contract-ends-january-1"
         }
       ]
     },
     {
       "slot": 9,
-      "category": "Tech",
-      "headline": "Pentagon drops China's largest memory chipmaker from its military-linked list",
-      "body": "The Defense Department filed a notice on December 28, for publication December 29, removing Changxin Memory Technologies, China's largest maker of DRAM memory, from its Section 1260H list of Chinese military companies. The notice cites the D.C. Circuit's August 18, 2026 ruling in Hesai's case, which held the Constitution required the Pentagon to disclose the unclassified material behind a designation and let the company respond before finalizing it. It makes no finding about whether CXMT has military ties and says the removal is \"without prejudice\" to relisting; Commerce export controls remain, and Micron shares fell more than 3%.",
-      "plain": "DRAM is the working memory inside phones, laptops and servers, holding whatever a machine is using right now rather than storing it long term. The 1260H list names Chinese companies the Pentagon says support China's military; being on it carries reputational weight and blocks some federal business. A US appeals court ruled in August that the Pentagon cannot list a company without showing it the unclassified evidence and letting it answer. CXMT came off on that procedure, not because it was cleared.",
-      "why": "A due-process ruling, not a policy decision, is now unwinding part of the Pentagon's blacklist, which gives every other listed Chinese company a tested template for getting itself removed.",
+      "category": "Technology",
+      "headline": "Apple agrees to pay Samsung about 30% more for phone memory",
+      "body": "Apple has accepted a roughly 30% increase in what it pays Samsung Electronics for mobile DRAM, the research firm Sigmaintell told the Seoul Economic Daily in a December 30 report. Samsung pushed for it after memory makers shifted capacity toward high-bandwidth memory and server-grade DDR5 for AI data centres, cutting the output available for phone chips; SK hynix is negotiating on similar terms. Sigmaintell expects LPDDR4X 4GB prices to rise another 21% in the first quarter of 2027. It follows Samsung's roughly 20% fourth-quarter contract increase, its fourth consecutive quarterly hike. Neither company has confirmed the figure.",
+      "plain": "DRAM is the working memory a device uses while running, as distinct from storage, which holds data when the power is off. The same factories make memory for phones and for AI servers, and server memory now sells for more, so the production lines moved. Phones are getting pricier not because demand for phones rose but because the AI industry outbid everyone for the same silicon. One research firm has this figure, so treat it as unconfirmed.",
+      "why": "This is where the AI buildout stops being an abstraction on a balance sheet and starts showing up in the retail price of a phone.",
       "sources": [
         {
-          "outlet": "Engadget",
-          "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/"
+          "outlet": "Reuters (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/technology/articles/apple-pay-samsung-30-more-092432762.html"
         },
         {
-          "outlet": "International Business Times UK",
-          "url": "https://www.ibtimes.co.uk/pentagon-remove-cxmt-military-companies-list-1841451"
+          "outlet": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/business/2026/12/30/smartphone-memory-splits-mobile-dram-up-21-percent-nand"
+        },
+        {
+          "outlet": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/apple-to-pay-samsung-about-30-more-for-mobile-dram-as-supply-tightens--report-5107147"
         }
       ]
     },
     {
       "slot": 10,
       "category": "Trump News",
-      "headline": "Judge Trump called a \"crazed lunatic\" refuses to give up his D.C. projects case",
-      "body": "US District Judge Ana Reyes ruled in a docket order on Monday, December 28, that a lawsuit over the National Capital Planning Commission's December 31 meeting will stay with her, rejecting a Justice Department motion to reassign it away from the judge already hearing the East Potomac Golf Links case. Reyes wrote that it is \"indisputably true\" that the two suits share common facts and arose from the same events, and that local rules send a related case to the judge holding the older one; hers was filed four months earlier. Trump called Reyes a \"crazed lunatic\" in an October 19 Truth Social post, after she blocked the closure of the public course on findings that the administration's stated reasons were \"transparently pretextual.\"",
-      "plain": "Trump wants to convert East Potomac Golf Links, a public course on federal parkland in Washington, into a championship venue. Judge Reyes found the administration's reasons for closing the park did not hold up and stopped it. A second suit was then filed over a related approval meeting, and the Justice Department asked that it be moved away from her. The rule it ran into is short and written down: when two suits cover the same events, both go to whichever judge got the first one.",
-      "why": "Each attempt to get the case away from Reyes adds to a record she controls, including her open question of whether the administration's own officials misled her court.",
+      "headline": "Judge finds selling early access to Trump's posts is likely unconstitutional",
+      "body": "US District Judge J. Paul Oetken ruled in Manhattan on December 29 that Truth API, which sells faster access to President Trump's Truth Social posts for $100,000 a month or $60,000 on a three-year commitment, likely violates the First and Fifth Amendment rights of The Intercept and the Freedom of the Press Foundation, and denied the motion to dismiss their suit. Oetken found the Constitution applies because the White House sends government announcements to Truth Social first and the company acts jointly with the administration. He noted Trump holds about 115 million shares of Trump Media through a trust, roughly 41.4%. The White House said it will appeal.",
+      "plain": "The government must treat news organisations alike, which is why it cannot charge one outlet for a press release and hand it to another free. The judge found that is effectively what happened: official announcements go out on Truth Social first, a company Trump owns about 41% of charges up to $100,000 a month to see them seconds sooner, and traders pay because the posts move markets. Nothing is shut down yet; Oetken ruled only that the plaintiffs are likely to win.",
+      "why": "The ruling turns on the finding that Truth Social functions as a government channel rather than a private platform, which exposes every other arrangement routing official business through a company the president owns.",
       "sources": [
         {
-          "outlet": "NBC News",
-          "url": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530"
+          "outlet": "Courthouse News Service",
+          "url": "https://www.courthousenews.com/judge-trump-plan-to-sell-early-truth-social-access-to-wall-street-likely-unconstitutional"
         },
         {
-          "outlet": "Benzinga",
-          "url": "https://www.benzinga.com/news/legal/26/12/64442347/doj-seeks-judge-reassignment-trump-washington-construction-lawsuit"
+          "outlet": "Fox News",
+          "url": "https://www.foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional"
         },
         {
-          "outlet": "The Washington Post",
-          "url": "https://www.washingtonpost.com/politics/2026/10/20/what-know-about-ana-c-reyes-judge-clashing-with-trump-administration/"
+          "outlet": "The Hill",
+          "url": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/"
         }
       ]
     }
