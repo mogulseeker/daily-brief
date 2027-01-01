@@ -1,93 +1,93 @@
 {
-  "date": "2026-12-31",
-  "dateLabel": "Thursday, December 31, 2026",
-  "generated": "2026-12-31T13:15:54Z",
+  "date": "2027-01-01",
+  "dateLabel": "Friday, January 1, 2027",
+  "generated": "2027-01-01T13:21:26Z",
   "tldr": [
-    "Musk says he cut off Anthropic at SpaceX and Tesla after a report that engineers used Claude to train Grok.",
-    "Trump weighs resuming major strikes on Iran; Tehran says its forces are \"locked and loaded\" and oil jumps 5%.",
-    "A signed proclamation puts a 15% tariff on refined copper imports from tomorrow, doubling to 30% in 2028.",
-    "Medicaid work requirements start January 1 with the rule on who counts as too sick to work partly struck down.",
-    "Fed minutes show nearly all officials expect further rate rises in 2027; stocks fall for a third straight day.",
-    "Turkey says its Russian S-400 missile systems have left the country, and will not say where they went.",
-    "An appeals court clears the 340B rebate pilot to start January 1 over hospital objections.",
-    "Five AI chief executives agree to testify before House Energy and Commerce on February 9.",
-    "Trump signs a law barring Chinese-linked cars from the US market for at least 15 years.",
-    "Reuters: US intelligence has not found the Cuban missile program Trump gave as his reason for bombing Havana."
+    "A wave of state AI laws takes effect today, led by New York's 72-hour deadline for reporting critical safety incidents.",
+    "Russia and Ukraine's New Year truce held through a 700-prisoner swap, with both sides alleging thousands of violations.",
+    "Trump raised tariffs on Canadian cars and auto parts to 35% from 25%; Carney called the move “entirely unjustified.”",
+    "Medicaid work requirements begin for about 24 million adults, with the rule on who counts as too sick to work partly struck down.",
+    "The S&P 500 closed 2026 up 6.1%, its weakest year since 2022, after falling in each of the last four months.",
+    "An avalanche buried a village in Indian Kashmir, killing at least 65, with 25 to 28 people still missing.",
+    "Sixteen states raised their minimum wages today, lifting pay for more than 6.6 million workers.",
+    "Iranian commanders called revenge for Khamenei's killing “certain” as Iran reported seven more tankers mined in Hormuz.",
+    "SpaceX asked the FCC to license Lunarlink, a 605-satellite network to carry data to and from the Moon.",
+    "Trump's letter to Congress named Cuba's drone program as the reason for the strikes; the CIA had assessed the drones could not reach the US."
   ],
   "items": [
     {
       "slot": 1,
       "category": "AI Industry",
-      "headline": "Musk says he cut off Anthropic's models after a report that SpaceX used Claude to train Grok",
-      "body": "The New York Times reported on December 30 that SpaceX engineers spent more than a year feeding Claude's output into Grok's training, including a project to collect about a million examples of Claude completing coding tasks, and that Anthropic revoked access for SpaceX and Tesla staff in November. Musk disputed the framing on Thursday: \"To be clear, they did not cut us off, I cut them off.\" Engineers working directly on Grok remain permanently blocked, SpaceX agreed to let Anthropic audit its use, and the two companies' compute deal, worth up to $120.5 billion through 2029, stands.",
-      "plain": "Anthropic makes Claude; Musk's xAI makes Grok, a direct competitor. Training one model on another model's answers is called distillation, and it is a shortcut: instead of working out good answers yourself, you copy a rival's and teach your model to imitate them. Anthropic's contract forbids that for building competitors. The odd part is that these two are also each other's biggest customers, because Anthropic rents its computing power from SpaceX. Musk and the Times disagree about who cut off whom, and the Times account rests on unnamed sources.",
-      "why": "The remedy was an audit right rather than a lawsuit, which suggests frontier labs would rather police each other by contract than in court while continuing to sell each other compute.",
+      "headline": "State AI laws take effect, starting a 72-hour incident reporting clock in New York",
+      "body": "New York's Responsible AI Safety and Education Act took effect today. Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX have registered with the state, CNBC reported. Developers above a training threshold of 10^26 operations must report critical safety incidents within 72 hours to a new Department of Financial Services office, or 24 hours where there is imminent risk of death or serious injury, with penalties up to $1 million for a first violation. Illinois's SB 315, Colorado's automated-decision law and California's SB 574, on attorneys disclosing generative-AI use in filings, also took effect.",
+      "plain": "A “frontier” model is one of the handful of largest AI systems, identified here by how much computation went into training it. These laws do not say what companies may build; they say what must be disclosed when something goes wrong. California already required incident reports but allowed 15 days. New York allows 72 hours, and the reports go to a state financial regulator rather than a technology agency.",
+      "why": "Four states now impose different duties on the same six companies, which is the concrete version of the “patchwork” the administration has cited in pressing for one federal standard.",
       "sources": [
         {
-          "outlet": "The Hill",
-          "url": "https://thehill.com/business/6309133-musk-says-spacex-anthropic-dispute-resolved-after-cut-off/"
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
         },
         {
-          "outlet": "Fortune",
-          "url": "https://finance.yahoo.com/technology/article/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html"
+          "outlet": "Davis Polk",
+          "url": "https://www.davispolk.com/insights/client-update/new-york-joins-california-regulating-development-frontier-ai-models"
         },
         {
-          "outlet": "The Next Web",
-          "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+          "outlet": "Shaw Local",
+          "url": "https://shawlocal.com/news/2027/01/01/ai-regulations-consumer-measures-among-new-2027-laws"
         }
       ]
     },
     {
       "slot": 2,
       "category": "International Affairs",
-      "headline": "Trump weighs resuming major strikes on Iran as Tehran says it is ready for war",
-      "body": "The New York Times and Axios reported that Trump met his national security team on Wednesday to weigh resuming large-scale operations against Iran, with a US official telling Axios that \"he hasn't made a decision yet.\" Foreign Minister Abbas Araghchi said in Minab on Thursday that Iran's forces are \"locked and loaded to confront any new aggression\" and called the reports an attempt to undermine diplomacy. Tehran said on December 28 it will not negotiate until Washington lifts sanctions and ends its naval blockade of Iranian ports. Brent crude rose about 5% to roughly $89 a barrel.",
-      "plain": "A naval blockade means warships stopping ships from reaching a country's ports, which in Iran's case cuts off the oil sales that fund its government. Brent is the benchmark most of the world's oil is priced against, so it moves when traders think supply is at risk. Iran sits on the Strait of Hormuz, a narrow sea passage about a fifth of the world's oil travels through. Nothing has been decided: this is reporting on one meeting, sourced to officials who were not named.",
-      "why": "Iran's conditions and Washington's offer of talks without blockade relief leave no overlap, so the pressure track and the negotiating track are now pulling against each other.",
+      "headline": "Russia-Ukraine New Year truce holds as both sides allege thousands of violations",
+      "body": "The second of three US-brokered 48-hour holiday ceasefires held into today, alongside an exchange of 700 prisoners of war, with a 500-for-500 swap planned around January 7. Russia's Defense Ministry claimed 4,007 Ukrainian violations; Ukraine's General Staff counted 3,940 Russian violations and reported six civilians killed and 15 injured. US European Command, monitoring the truce, reported activity near the front but no long-range strikes. Kremlin adviser Yuri Ushakov said talks could resume in January.",
+      "plain": "This is not a peace deal but a scheduled pause, here for 48 hours over a holiday, and each side keeps a tally of the other's breaches to use later. The two tallies are nearly the same size and point in opposite directions, which tells you they are partly negotiating documents. The detail outside both matters more: American monitors say no long-range missiles flew, and that is what decides whether civilians far from the front get a quiet night.",
+      "why": "Halting long-range strikes while frontline fighting continues is the one form of ceasefire both sides have managed to keep, which makes it the likeliest shape of any January deal.",
       "sources": [
         {
-          "outlet": "CBC",
-          "url": "https://www.cbc.ca/news/world/iran-war-trump-strikes-9.7477890"
+          "outlet": "The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2027/01/01/russia-ukraine-war-new-year-ceasefire-kyiv/657869cc-05cf-11f2-8f0a-79edf4db0f21_story.html"
         },
         {
-          "outlet": "The Jerusalem Post",
-          "url": "https://www.jpost.com/middle-east/iran-news/article-919928"
+          "outlet": "The Irish Times",
+          "url": "https://www.irishtimes.com/world/europe/2027/01/01/ukraine-and-russia-accuse-each-other-of-thousands-of-new-year-truce-violations/"
         },
         {
-          "outlet": "RTE",
-          "url": "https://www.rte.ie/news/business/2026/1231/1604391-world-oil-prices/"
+          "outlet": "RTÉ",
+          "url": "https://www.rte.ie/news/2027/0101/1604451-ukraine-russia/"
         }
       ]
     },
     {
       "slot": 3,
       "category": "Economics",
-      "headline": "Trump signs a 15% tariff on refined copper imports, doubling to 30% in 2028",
-      "body": "A proclamation released Wednesday evening imposes a 15% duty on imported refined copper and certain copper alloys from January 1, 2027, rising to 30% on January 1, 2028. It follows the national security investigation into copper imports Trump ordered in February 2025. Chile supplies 46% of US refined copper imports, followed by Canada, the Democratic Republic of Congo, Peru and Mexico. The most-traded copper contract in Shanghai rose nearly 9%. Commerce says it will propose further copper-based products for the tariff within weeks.",
-      "plain": "A tariff is a tax the importer pays at the border, normally passed into the final price. Refined copper is the purified metal drawn into wire, so this reaches anything wired: houses, power grids, data centres, electric cars. The catch is that the US does not refine enough copper to supply itself, and a new refinery takes years to build while the tax starts tomorrow. Analyst Craig Lang of CRU expects Chile and other suppliers to push for exemptions rather than absorb the cost.",
-      "why": "Taxing the metal electrification runs on raises the cost of exactly the grid and data-centre buildout the administration is promoting elsewhere.",
+      "headline": "US raises tariffs on Canadian vehicles and auto parts to 35%",
+      "body": "The White House said today it is raising tariffs on Canadian passenger vehicles and core automotive parts to 35% from 25%. For goods qualifying under the US-Mexico-Canada Agreement, the tariff applies only to non-US content, and a White House fact sheet says it takes effect within one week of the Commerce Department's Federal Register notice. Prime Minister Mark Carney wrote on X that the measures are “entirely unjustified and directly violate US obligations under” the USMCA. Trump had threatened 50% in August.",
+      "plain": "A tariff is a tax the importing country charges at its border, and American carmakers pay this one. Cars are not built in one country: a vehicle can cross the Canada-US border several times as parts are added, so the tax lands partly on American work, which is why it applies only to the non-US portion of qualifying goods. The USMCA is the trade treaty Trump signed in his first term, which is the basis of Carney's complaint.",
+      "why": "It raises input costs for US assembly plants just as Fed officials have named tariffs among the reasons they expect inflation to keep running above target.",
       "sources": [
         {
-          "outlet": "Reuters",
-          "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html"
+          "outlet": "The Irish Times",
+          "url": "https://www.irishtimes.com/business/economy/2027/01/01/trump-raises-us-auto-tariffs-on-canada-in-trade-war-escalation/"
         },
         {
-          "outlet": "The Star",
-          "url": "https://www.thestar.com.my/business/business-news/2026/12/31/trump-imposes-15-tariff-on-refined-copper-imports-from-jan-1"
+          "outlet": "ABC13",
+          "url": "https://abc13.com/story/trump-raises-tariffs-canadian-cars-auto-parts-35/20217220/"
         },
         {
-          "outlet": "Business Recorder",
-          "url": "https://www.brecorder.com/news/40456142/trump-imposes-15-tariff-on-refined-copper-imports-from-january-1"
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-canadian-automotive-steel-tariffs/"
         }
       ]
     },
     {
       "slot": 4,
       "category": "Healthcare",
-      "headline": "Medicaid work requirements take effect January 1 with the exemption rule partly struck down",
-      "body": "A federal judge in Maryland on December 28 vacated four provisions of the CMS interim final rule governing who qualifies as \"medically frail,\" including a 12-month cap on the claims data states may use and a limit of one self-attestation per enrollment period. A Massachusetts court in October vacated the definition itself and stayed enforcement for the plaintiff states for six months; the two rulings conflict on the verification limits. The requirement still starts January 1. CMS's own rule projects 2.3 million people will lose coverage in 2027 and 3.1 million to 3.3 million a year thereafter.",
-      "plain": "Medicaid is public health insurance for people on low incomes. A work requirement means reporting a set number of hours of work, study or volunteering each month or losing coverage. \"Medically frail\" is the carve-out for people too sick or disabled to meet that, and the fight is over proof: whether doctors' records older than a year count, and how often you may simply state your own condition. Most of the projected losses are not people refusing to work, but people who qualify and cannot produce the paperwork in time.",
-      "why": "Two courts have struck down parts of the exemption machinery without moving the start date, so states begin enforcing a rule whose exemption standard is unsettled.",
+      "headline": "Medicaid work requirements begin with the medical-frailty rule partly vacated",
+      "body": "Federal Medicaid work requirements began today, obliging expansion adults to work, study or volunteer 80 hours a month, alongside six-month redeterminations and shorter retroactive coverage. About 24 million people are subject to them, and CMS's own rule projects 2.3 million will lose coverage this year and 3.1 to 3.3 million annually after. On December 28 a federal judge in Maryland vacated four provisions defining who counts as “medically frail,” including limits on self-attestation. States taking CMS's hold-harmless option must assess compliance now but need not disenroll before June 30.",
+      "plain": "Medicaid is government health insurance for people with low incomes. To keep it, working-age adults who gained coverage through the expansion must now document 80 hours a month of work, school or volunteering, and reapply twice a year instead of once. People who are seriously ill are meant to be exempt as “medically frail,” and the court fights are over how hard it is to prove you belong in that group.",
+      "why": "Most of the projected coverage loss is expected to come from paperwork rather than from people failing the work test, which is precisely what the vacated proof provisions governed.",
       "sources": [
         {
           "outlet": "The National Law Review",
@@ -95,127 +95,139 @@
         },
         {
           "outlet": "HFMA",
-          "url": "https://www.hfma.org/payment-reimbursement-and-managed-care/medicaid-work-requirement-medical-frailty-ruling/"
+          "url": "https://www.hfma.org/payment-reimbursement-and-managed-care/medicaid-medical-frailty-exemption-court-ruling-2026/"
+        },
+        {
+          "outlet": "National Health Law Program",
+          "url": "https://healthlaw.org/news/federal-court-blocks-backdoor-medicaid-work-requirements-for-people-with-disabilities-and-chronic-conditions/"
         }
       ]
     },
     {
       "slot": 5,
       "category": "Wildcard - Economics",
-      "headline": "Fed minutes show nearly all officials expect more rate rises in 2027",
-      "body": "Minutes of the December 8-9 meeting, released Wednesday, show nearly all Federal Open Market Committee officials saw inflation risks to the upside and favoured further tightening next year. The committee had voted unanimously to raise the federal funds target range a quarter point to 4.00%-4.25%, its second increase of 2026. The median projection puts the rate at 4.6% by end-2027, implying two more rises; eight of 19 participants expected three. The S&P 500 fell 0.84% to 7,331.44 in a third straight losing session, with the 10-year Treasury yield near 5.06%.",
-      "plain": "The Federal Reserve sets the rate banks charge each other overnight, and every other rate is priced off it, so raising it makes mortgages, car loans and company borrowing dearer. It does that to slow spending when prices rise too fast; the Fed's preferred inflation gauge is running at 3.8% against a 2% target. The minutes are the written record of the meeting, published three weeks later, and they matter because they show how united the committee was. Shares fell because higher rates make future profits worth less today.",
-      "why": "A central bank still raising rates into 2027 while the president demands cuts sets up the year's main institutional fight and prices in a higher cost of capital for anything built on borrowed money.",
+      "headline": "S&P 500 ends 2026 up 6.1%, its weakest year since 2022",
+      "body": "The S&P 500 closed December 31 at 7,265.61, down 0.9% and its fourth straight daily loss, finishing 2026 up about 6.1% on price after 28 record highs and four consecutive losing months. The Dow and Nasdaq posted their smallest annual gains since 2022. Reporting attributes the fourth-quarter decline partly to doubts about whether companies borrowing heavily to build AI infrastructure will earn that money back. The Fed's target range stands at 4.00%-4.25% and the 10-year Treasury yield has traded near 5%.",
+      "plain": "Stocks finished the year up, but fell in each of the last four months, which is the part that matters. Two forces pulled against each other. Higher interest rates make safe government bonds more attractive, and a 10-year Treasury paying about 5% is real competition for stocks. Meanwhile investors began doubting that the enormous borrowing to build AI data centers will earn the money back.",
+      "why": "A year that ends with four down months while the central bank is still raising rates removes the cushion of an expected rate cut if 2027 starts badly.",
       "sources": [
         {
-          "outlet": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+          "outlet": "Stock Analysis",
+          "url": "https://stockanalysis.com/news/sp-500-ends-2026-weakest-year-since-2022/"
         },
         {
-          "outlet": "Federal Reserve",
-          "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf"
-        },
-        {
-          "outlet": "U.S. Bank",
-          "url": "https://www.usbank.com/investing/financial-perspectives/market-news/federal-reserve-interest-rate.html"
+          "outlet": "TradingView News",
+          "url": "https://www.tradingview.com/news/tradingview:bc713da30094b:0-spx-s-p-500-ends-2026-with-6-gain-as-us-equities-deliver-weakest-year-since-2022/"
         }
       ]
     },
     {
       "slot": 6,
       "category": "Wildcard - International Affairs",
-      "headline": "Turkey says its Russian S-400 air defence systems have left the country",
-      "body": "Turkey's defence ministry said on December 30 that the S-400 systems \"have left our country\" and that the minister had written to the US secretary of war to confirm it; shipment reportedly began December 24. On Thursday the ministry declined to say where they went, citing security, after Indonesia denied acquiring them. Removal clears the bar in the 2020 defence authorisation act, which blocks F-35 transfers unless the administration certifies Turkey no longer holds the S-400. CAATSA sanctions remain in force and lifting them needs separate presidential action subject to congressional review.",
-      "plain": "The S-400 is a Russian system that shoots down aircraft. Turkey is in NATO, and Washington argued that parking a Russian radar beside its newest stealth fighter would teach Moscow how to detect it, so it expelled Turkey from the F-35 programme and sanctioned its arms-buying agency in 2020. Shipping the launchers out removes the legal obstacle but does not undo the sanctions, which need a separate presidential decision Congress can review. Turkey will not say which country took the hardware.",
-      "why": "Six years of deadlock ended with the hardware leaving, shifting the question from whether Turkey will give up the S-400 to whether Congress will let Trump reward it.",
+      "headline": "Avalanche buries a village in Indian Kashmir, killing at least 65",
+      "body": "An avalanche struck GG Sheikh village in the Gurez Valley of Indian-administered Kashmir, near the Line of Control. Federal minister Jitendra Singh said Thursday at least 65 people were feared dead. Chief Minister Omar Abdullah said today that about 30 bodies had been recovered and 25 to 28 people remained missing, and that the toll would not be known until recovery finishes. Snow is more than four metres deep in places, and the valley had already been cut off by the heaviest snowfall in a decade.",
+      "plain": "An avalanche is a mass of snow that breaks loose and slides downhill fast enough to bury whatever is below it. Gurez is a high valley close to the disputed line dividing Kashmir between India and Pakistan, reachable by a single road that heavy snow had already closed. That is why the figures keep changing: rescuers are digging through snow deeper than a house is tall, and the recovered and missing counts are being revised as they go.",
+      "why": "Residents say the government was slow to respond to a valley that heavy snow had already cut off, which is the part likely to outlast the rescue.",
       "sources": [
         {
-          "outlet": "Turkish Minute",
-          "url": "https://www.turkishminute.com/2026/12/31/turkey-cites-security-concerns-for-withholding-s-400-destination-urges-us-to-lift-sanctions/"
+          "outlet": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/avalanche-hits-himalayan-village-in-kashmir-after-heavy-snowfall-killing-at-least-65-people"
         },
         {
-          "outlet": "Bianet",
-          "url": "https://bianet.org/haber/turkey-announces-removal-of-s-400-air-defense-systems-from-its-territory-326763"
+          "outlet": "ABC (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572"
         },
         {
-          "outlet": "Turkiye Today",
-          "url": "https://www.turkiyetoday.com/nation/caatsa-f-35-hurdles-to-be-tackled-once-s-400-handover-ends-turkiye-3234718"
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche"
         }
       ]
     },
     {
       "slot": 7,
-      "category": "Wildcard - Healthcare",
-      "headline": "Appeals court lets the 340B rebate pilot start on January 1",
-      "body": "The First Circuit on December 28 denied an emergency motion from the American Hospital Association, the Maine Hospital Association and four safety-net hospitals to halt the federal 340B rebate pilot, holding that they \"have failed to demonstrate that relief pending appeal is in order.\" The appeal itself is unresolved. Under the pilot, covering 18 drugs from 10 manufacturers, hospitals pay the full wholesale price up front and claim a rebate after submitting claims data; the district court acknowledged wholesale price can run 20 to 40 times the discounted 340B price.",
-      "plain": "340B lets hospitals serving many poor patients buy certain drugs at a deep discount, often a small fraction of list price. Until now the discount came off the invoice. Under the pilot the hospital pays full price first and applies for the money back afterwards, which changes nothing about the final cost but a great deal about cash flow, because the hospital must find the money in the meantime. That is the whole dispute: not the size of the discount, but who is out of pocket while the paperwork clears.",
-      "why": "Turning a discount into a reimbursement shifts working capital from drugmakers to safety-net hospitals, the providers least able to carry it.",
+      "category": "Wildcard - Economics",
+      "headline": "Sixteen states raise their minimum wages",
+      "body": "Minimum wages rose in 16 states today, lifting pay for more than 6.6 million workers, the Economic Policy Institute estimates. Michigan's rate climbs $1.27 to $15 an hour under a law passed by its legislature, the largest increase. Washington's rises from $17.13 to $17.73, a 3.5% inflation adjustment and the highest state rate. Nebraska's rises 26 cents to $15.26 under a 2026 state law that replaced the inflation formula voters approved in 2022. California moves to $17.40 and Connecticut to $17.48.",
+      "plain": "Most of these increases are automatic: the state ties its wage floor to inflation, so the rate moves each January without a new vote. That is why the amounts differ so much. Michigan's $1.27 jump comes from a law setting a target figure, while Washington's 60 cents is just an inflation adjustment. Nebraska is the exception in the other direction, where legislators replaced the formula voters had approved with smaller fixed steps.",
+      "why": "About 6.6 million workers get a raise in the same month tariffs and energy costs are pushing the other way, which is the wage-price interaction the Fed says it is watching.",
       "sources": [
         {
-          "outlet": "American Hospital Association",
-          "url": "https://www.aha.org/news/headline/2026-12-18-aha-hospitals-seek-appeals-court-intervention-halt-340b-rebate-model"
+          "outlet": "Economic Policy Institute",
+          "url": "https://www.epi.org/blog/sixteen-states-will-raise-their-minimum-wages-on-january-1-lifting-pay-for-over-6-6-million-workers/"
         },
         {
-          "outlet": "Becker's Hospital Review",
-          "url": "https://www.beckershospitalreview.com/legal-regulatory-issues/hospitals-lose-emergency-bid-to-stop-340b-rebate-pilot/"
+          "outlet": "Fox Business",
+          "url": "https://www.foxbusiness.com/economy/millions-americans-get-pay-bump-days-states-minimum-wage-increases-2027"
+        },
+        {
+          "outlet": "Fisher Phillips",
+          "url": "https://www.fisherphillips.com/en/insights/insights/employer-cheat-sheet-for-workplace-laws-taking-effect-january-1-2027"
         }
       ]
     },
     {
       "slot": 8,
-      "category": "Wildcard - AI Industry",
-      "headline": "Five AI chief executives agree to testify before a House committee on February 9",
-      "body": "Frank Pallone, incoming chair of the House Energy and Commerce Committee, announced on December 29 a February 9 hearing on AI safety, market concentration and regulation, with Sam Altman, Dario Amodei, Sundar Pichai, Mark Zuckerberg and Elon Musk as witnesses. A committee spokesperson said they agreed to appear voluntarily and that no subpoenas were needed. Democrats take the House majority on January 3. Members are expected to press on 48-hour incident reporting and third-party safety audits. The date and witness list come from New York Times reporting, not a published hearing notice.",
-      "plain": "A congressional hearing puts executives in front of lawmakers who can ask whatever they like, and the transcript becomes a public record that can be quoted back at them later. These five run almost every large AI system in the US. What stands out is that they agreed without being subpoenaed, which is a legal order to appear; turning up voluntarily lets a company shape the terms. The specific asks, such as reporting serious incidents within 48 hours, are the shape any US AI law would take.",
-      "why": "Volunteering five weeks before a committee gains subpoena power is a bid to set the agenda for AI legislation rather than respond to it.",
+      "category": "Wildcard - International Affairs",
+      "headline": "Iranian commanders call revenge for Khamenei's killing certain as more tankers are reported mined",
+      "body": "Iranian military leaders said today that revenge for Supreme Leader Ali Khamenei, killed in a joint US-Israeli strike on his Tehran compound in early 2026, is “certain.” Iranian state broadcaster IRIB said seven oil tankers caught fire overnight after striking naval mines in the eastern Strait of Hormuz; Reuters reported it could not verify the claim and the US has not confirmed it. Brent crude rose about 5.6% to roughly $89 a barrel on Thursday. Commercial transits through the strait remain about 80% below pre-war levels.",
+      "plain": "The Strait of Hormuz is a narrow stretch of sea between Iran and Oman that about a fifth of the world's oil must pass through. Naval mines are cheap explosives that sit in the water until a hull touches them, which lets a weaker navy make a shipping lane too dangerous to use without sinking anything itself. The seven-tanker count comes from Iranian state television, and neither Reuters nor the US has confirmed it.",
+      "why": "Traffic through the strait is already down about 80%, so the mines are working as a blockade whether or not any particular tanker strike is confirmed.",
       "sources": [
         {
-          "outlet": "Invezz",
-          "url": "https://invezz.com/news/2026/12/29/ai-giants-face-fresh-scrutiny-as-leading-ceos-called-to-testify-before-congress/"
+          "outlet": "Dawn (Reuters)",
+          "url": "https://www.dawn.com/news/2055145"
         },
         {
-          "outlet": "IT Daily",
-          "url": "https://itdaily.com/news/business/ai-regulation-hearing-us-congress/"
+          "outlet": "The Nation (Reuters)",
+          "url": "https://www.nation.com.pk/01-Jan-2027/oil-prices-extend-gains-5-percent"
+        },
+        {
+          "outlet": "Deccan Herald",
+          "url": "https://www.deccanherald.com/world/west-asia/iran-ready-for-war-foreign-minister-says-as-us-considers-strikes-4273834"
         }
       ]
     },
     {
       "slot": 9,
-      "category": "Technology",
-      "headline": "Trump signs a law barring Chinese-linked cars from the US for at least 15 years",
-      "body": "Trump signed the Connected Vehicle Security Act of 2026 on Wednesday, a White House official told Reuters. It bans the import, manufacture and sale of vehicles, and of covered connected-vehicle software and hardware, linked to China, Russia, Iran or North Korea. Passenger-vehicle restrictions run to at least 2042 and Commerce may extend them indefinitely; heavy trucks and buses are covered to 2032. Vehicle rules begin January 1, software from model year 2027 and connectivity hardware from January 1, 2030. Beijing objected.",
-      "plain": "A connected vehicle is a car with a permanent internet link: it uploads where it has been, what its cameras see and how it is driven, and the maker can change its software remotely from abroad. That is the stated security worry, which is why the ban covers the software and the modem as well as the whole car. In practice almost no Chinese cars were sold here anyway, because tariffs above 100% had priced them out. What the law adds is duration: it locks the market shut for 15 years.",
-      "why": "The cheapest electric cars in the world are now excluded by statute rather than by tariff, removing that price pressure just as domestic makers trim their own EV lines.",
+      "category": "Tech",
+      "headline": "SpaceX asks the FCC to license a 605-satellite network around the Moon",
+      "body": "SpaceX filed an application with the Federal Communications Commission on December 28 for Lunarlink, a 605-satellite network: 288 satellites in lunar orbit and 317 in cislunar space, including positions near the Earth-Moon Lagrange points and up to 47 in distant retrograde orbits around the Moon. Most traffic would reach Earth over optical laser links to Starlink, so the application covers only the radio portion. It gave no cost estimate or launch timeline, and the FCC has not accepted it for filing.",
+      "plain": "Anything working on the Moon has to get its data back to Earth, and today that means taking turns on a handful of big NASA dish antennas. SpaceX proposes to do for the Moon what Starlink did for Earth: enough satellites that a lunar rover always has one overhead. The Lagrange points are spots where Earth's and the Moon's gravity balance, so a satellite can park there without burning fuel. This is an application, not permission.",
+      "why": "Whoever owns the relay owns a toll booth on every lunar mission, and the filing stakes that claim years before there is traffic to carry.",
       "sources": [
         {
-          "outlet": "Reuters",
-          "url": "https://www.yahoo.com/news/politics/articles/trump-signs-bill-banning-chinese-082121511.html"
+          "outlet": "Via Satellite",
+          "url": "https://www.satellitetoday.com/connectivity/2026/12/31/spacex-files-for-605-satellite-lunarlink-constellation-around-the-moon/"
         },
         {
-          "outlet": "Bloomberg",
-          "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-chinese-car-ban-040150133.html"
+          "outlet": "SatNews",
+          "url": "https://satnews.com/2026/12/30/spacex-files-with-fcc-for-605-satellite-lunarlink-communications-network/"
         }
       ]
     },
     {
       "slot": 10,
       "category": "Trump News",
-      "headline": "US intelligence has not found the Cuban missile program Trump gave as his reason for bombing Havana",
-      "body": "Reuters reported on December 31, citing three people familiar with the findings, that US intelligence assessments do not support Trump's assertion that Cuba is developing missiles able to reach the United States, and that agencies have not determined Cuba has a missile development program at all. Trump said he ordered the December 28 strikes on Havana \"in response to threats presented by the Government of Cuba's unmanned weapons systems,\" describing a covert program building drones, missiles and underwater attack systems. Arms-control specialist Jeffrey Lewis told Reuters Cuba's arsenal is mostly obsolete Soviet-made anti-armour and air-defence missiles, and analyst Decker Eveleth said commercial satellite imagery showed no sites resembling missile production facilities. Trump formally notified Congress of the strikes on Thursday.",
-      "plain": "The stated reason for bombing another country's capital was that it was building missiles that could reach America. Intelligence agencies have not found such a program. That is not proof none exists, but it means the claim had no assessment behind it when the strikes were ordered. Two outside specialists examined what Cuba actually has, using satellite photographs anyone can buy, and found old Soviet equipment and no missile factories. The three officials who described the assessments spoke anonymously, so this rests on unnamed sources.",
-      "why": "Notifying Congress of the strikes on the same day the intelligence basis for them is reported as absent sets up a war powers fight as the new Congress is sworn in on January 3.",
+      "headline": "Trump's stated reason for striking Cuba was a drone threat the CIA had assessed could not reach the US",
+      "body": "Trump's War Powers letter to Congress, dated December 29, said US forces struck the Havana naval shipyard, “which serves as Cuba's primary facility for the development and storage” of drone weapons systems, and called the December 28 strikes “limited, measured, planned.” CNN reported a CIA assessment prepared within the prior two months found Cuba's homemade drones could not reach the continental US, which CBS confirmed with two officials. Reuters, citing three people familiar with the findings, reported intelligence does not support his separate claim that Cuba is developing missiles able to hit the US. The administration has acknowledged there was no imminent threat, and the photographs it released showed no missiles. Arriving at Mar-a-Lago on Thursday night, Trump said of the Castro family, “I would think they will be leaving.”",
+      "plain": "The War Powers Resolution of 1973 requires a president to tell Congress in writing, within 48 hours, why he sent forces into hostilities. Trump's letter named Cuba's drone program. The timing is the problem: CNN and CBS report the CIA had already judged those drones could not reach the United States. Those accounts rest on unnamed officials, so treat them as credible but unconfirmed. The acknowledgment that no attack was imminent is on the record.",
+      "why": "The written justification and the intelligence the administration held when it acted point in opposite directions, which is where the House war powers review begins.",
       "sources": [
         {
-          "outlet": "Reuters",
-          "url": "https://english.alarabiya.net/News/united-states/2026/12/31/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say"
+          "outlet": "CNN",
+          "url": "https://edition.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump"
         },
         {
-          "outlet": "The Express Tribune",
-          "url": "https://tribune.com.pk/story/2648276/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say"
+          "outlet": "Reuters (via Deccan Herald)",
+          "url": "https://www.deccanherald.com/world/us/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-4273874"
         },
         {
-          "outlet": "NPR",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+          "outlet": "The Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/12/31/trump-notifies-congress-cuba-strikes-says-attack-was-limited-planned/"
+        },
+        {
+          "outlet": "ThePrint",
+          "url": "https://theprint.in/world/trump-says-he-expects-castro-family-to-leave-cuba-keeps-us-military-options-open/3141757/"
         }
       ]
     }
